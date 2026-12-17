@@ -26,6 +26,7 @@ Determine:
 - **Chart type**: Explicitly requested or needs to be recommended
 - **Purpose**: Exploration, presentation, report, dashboard component
 - **Audience**: Technical team, executives, external stakeholders
+- **Message**: The one finding the chart should make obvious. If the purpose or audience is unclear, ask the user one question before charting (for example, "What decision should this chart support, and who will read it?"). Write the finding as one sentence (finding, evidence, consequence) and use it as the title.
 
 ### 2. Get the Data
 
@@ -113,6 +114,7 @@ plt.show()
 - Descriptive title that states the insight, not just the metric (e.g., "Revenue grew 23% YoY" not "Revenue by Month")
 - Readable axis labels (not rotated 90 degrees if avoidable)
 - Data labels on key points when they add clarity
+- On a trend, label the first and last values. Put any caveat that could change the conclusion (partial period, estimate, small sample) next to the claim, not in a footnote
 
 **Layout:**
 - Appropriate whitespace and margins
