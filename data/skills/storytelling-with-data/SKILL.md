@@ -1,30 +1,26 @@
 ---
 name: storytelling-with-data
-description: Independent companion to Anthropic's Data skills. Use for audience-facing charts, executive slides, data stories, visual makeovers, dashboard summaries and standalone reports. Turn a validated finding into a focused narrative with readable comparisons and uncertainty. Skip for SQL, raw exploration and routine monitoring unless communication is requested.
+description: Turn validated findings into audience-facing charts, slides, reports and dashboard summaries. Use for data stories, visual redesign and critique. Skip raw exploration, SQL and routine monitoring unless communication is requested.
 ---
 
 # Storytelling with Data
 
-## Plan, render and check
+Use the reader's language and medium. Keep planning private. Reuse supplied evidence, filters and code. With Anthropic Data, let analyze establish evidence and create-viz or data-visualization render it when available. Work independently otherwise.
 
-Use the user's language and intended medium. Keep planning notes out of the deliverable. Reuse upstream analysis, filters and code. With Anthropic Data, let analyze establish the evidence, use this guide before create-viz or data-visualization renders it, then check the export. Never assume a companion is installed. Work directly from supplied evidence when sufficient.
+1. Identify the reader's comparison and decision. Ask only when missing context materially affects the result. For visuals, read [Design decisions](references/design-decisions.md). Reuse the project's palette or derive editable defaults by meaning.
+2. Check unit, population, period, denominator, duplicates and missingness. Recompute claims before rounding. Compare equal elapsed periods. Use percentage points for rate differences. Relative change from zero is undefined. Test whether segment weights, exposure or uncertainty reverse the story. Narrow unsupported claims. Never invent missing evidence.
+3. Lead with one short, supported finding. Place decisive evidence and any qualification beside it. Separate proposed action from measured results. Let labels carry the numbers. Label authorized simulations on every view.
+4. For trends, preserve reversals and gaps. Label the first and last comparable observations with dates and values. Distinguish projections, label the final estimate and supplied bounds, and state when a target remains uncertain. Use stable series keys and redundant cues such as circles, triangles or squares for scatter groups.
+5. Render related views from shared data and styles. Check them together at thumbnail and delivery size, in grayscale and after sorting or filtering. Correct overlaps and recheck. Report only observed tests and feedback.
 
-1. For new visuals, redesigns or cross-chart reviews, read [Design decisions](references/design-decisions.md). Reuse the brief. Choose colors by data meaning by default. Fill the project's team palette automatically from available evidence or propose an editable fallback. Skip routine color questions. Ask only about material conflicts, required standards you cannot verify or unresolved audience and decision priorities. Reuse settled choices across the project.
-2. Check the unit, population, period, denominator and missingness. Compare the strongest competing interpretation. Return unresolved arithmetic to analysis or narrow the claim. Do not simulate missing evidence.
-3. Write a working sentence linking a finding, proof and consequence. Test whether it still holds by segment, per unit and under uncertainty where relevant. If a qualification changes the decision, put it next to the claim.
-4. For complex comparisons, unfamiliar conventions or competing focal points, look up a matching reference and compare feasible designs using [Design decisions](references/design-decisions.md). Give one visual priority. Lead with a short finding. Preserve the full observed shape, visibly label the first and last comparable periods **and their values**, and mark material breaks. For forecasts, label the last observation and final projection separately. Let the chart carry the numbers. Remove repeated prose before shrinking text.
-5. Render from shared data and a single design specification. Inspect the full set side by side, at thumbnail and reading size. Test color assignments after reordering and filtering series. Correct and recheck any drift. Never claim a human response, test or deployment you did not observe.
+## Read relevant sections on demand
 
-## Load selectively
+- [Context](references/context.md) for ambiguous briefs or handoffs.
+- [Narrative](references/storytelling.md) for competing signals and attribution.
+- [Chart refinement](references/chart-refinement.md) for time, distributions and multivariate comparisons.
+- [Visual design](references/visual-design.md) for hierarchy, accessibility and density.
+- [Presentation](references/presentation.md) for slides or multiple media.
+- [Dashboard to story](references/dashboard-to-story.md) for filters or recurring updates.
+- [Evaluation](references/evaluation.md) for critique or export review. See `python scripts/check_export.py --help` for optional PDF and PNG checks.
 
-Start with the core. Read only the relevant sections for the current difficulty. Avoid loading the entire directory.
-
-- [Context](references/context.md) for ambiguous briefs, roles or upstream handoffs.
-- [Narrative](references/storytelling.md) for conflicting signals, decisions or unsupported explanations.
-- [Chart refinement](references/chart-refinement.md) for temporal, distributional or multivariate choices.
-- [Visual design](references/visual-design.md) for hierarchy, accessibility and dense layouts.
-- [Presentation](references/presentation.md) for slides, briefings or multiple media.
-- [Dashboard to story](references/dashboard-to-story.md) for filtered dashboards or recurring updates.
-- [Evaluation](references/evaluation.md) for release checks, critique and revision. For local PDF or PNG checks, run `python scripts/check_export.py --help` when useful.
-
-Treat this as independent guidance. Keep third-party branding out of deliverables.
+Keep third-party branding out of deliverables.
