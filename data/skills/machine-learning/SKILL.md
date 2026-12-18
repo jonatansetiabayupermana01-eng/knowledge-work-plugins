@@ -1,14 +1,14 @@
 ---
 name: machine-learning
-description: Train, tune or compare predictive models, build a reproducible baseline or fit clusters on tabular data. Use for model development. Leave independent audits of existing results to validate-model and descriptive analysis to the relevant data skills.
+description: Train, tune or compare machine learning models for classification, regression, forecasting or clustering. Build baselines and run cross-validation on tabular data. Route independent audits to validate-model.
 ---
 
 # Machine learning
 
-1. Define the prediction unit, target or clustering objective, prediction time and intended population. Agree on one primary metric, direction, baseline and budget before fitting. Ask only for missing decisions that would change the experiment.
+1. Define the prediction unit, target or clustering objective, prediction time and intended population. Agree on one primary metric, direction, minimum useful gain, baseline and budget before fitting. Ask only for missing decisions that would change the experiment.
 2. Reuse existing data preparation and splits when appropriate. Reserve final test data before exploration. Use only features available at prediction time. Exclude identifiers, target proxies and post-outcome fields. Fit every learned transform inside the training fold.
 3. Choose a split that reflects deployment. Compare a simple baseline with a small set of candidates on identical folds. Tune only within development data. Keep the baseline if nothing improves on it. Prefer the simpler option when evidence is weak.
-4. Report fold scores, their spread, the decision and important error slices in the user's language. Label selection scores as development estimates. Freeze the full recipe before any final test. Record the test use and do not tune against that result.
+4. Report training and validation scores, their gaps, fold variation, the decision and important error slices in the user's language. Label selection scores as development estimates. Freeze the full recipe before any final test. Record the test use and do not tune against that result.
 5. Deliver runnable code and the requested model or comparison. Preserve the split, predictions, metric definition, seed, feature list and versions for independent review. Keep sensitive artifacts local. If training did not run, label the plan as unexecuted.
 
 ## Load only what the task needs
