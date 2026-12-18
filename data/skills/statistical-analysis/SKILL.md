@@ -8,6 +8,8 @@ user-invocable: false
 
 Descriptive statistics, trend analysis, outlier detection, hypothesis testing, and guidance on when to be cautious about statistical claims.
 
+For predictive training and comparison use [machine-learning](../machine-learning/SKILL.md). For independent evaluation, leakage or overfitting checks use [validate-model](../validate-model/SKILL.md).
+
 ## Descriptive Statistics Methodology
 
 ### Central Tendency

@@ -2,7 +2,9 @@
 
 A data analyst plugin primarily designed for [Cowork](https://claude.com/product/cowork), Anthropic's agentic desktop application — though it also works in Claude Code. SQL queries, data exploration, visualization, dashboards, and insight generation. Works with any data warehouse, any SQL dialect, and any analytics stack.
 
-## Installation
+This fork adds [machine-learning](skills/machine-learning/SKILL.md) for development and [validate-model](skills/validate-model/SKILL.md) for independent review. Use this fork’s Data directory for those commands. The upstream installation below provides the upstream version.
+
+## Upstream installation
 
 ```
 claude plugin marketplace add anthropics/knowledge-work-plugins
@@ -35,18 +37,23 @@ Without a data warehouse connection, paste SQL results or upload CSV/Excel files
 | `/write-query` | Write optimized SQL for your dialect with best practices |
 | `/create-viz` | Create publication-quality visualizations with Python |
 | `/build-dashboard` | Build interactive HTML dashboards with filters and charts |
-| `/validate` | QA an analysis before sharing -- methodology, accuracy, and bias checks |
+| `/validate-data` | Review analysis methodology, accuracy and bias |
+| `/machine-learning` | Train, tune and compare models on development data |
+| `/validate-model` | Check leakage, overfitting, evaluation splits and model metrics without refitting |
+| `/data-context-extractor` | Document warehouse concepts, definitions and metrics |
 
 ## Skills
 
 | Skill | Description |
 |-------|-------------|
 | `sql-queries` | SQL best practices across dialects, common patterns, and performance optimization |
-| `data-exploration` | Data profiling, quality assessment, and pattern discovery |
 | `data-visualization` | Chart selection, Python viz code patterns, and design principles |
 | `statistical-analysis` | Descriptive stats, trend analysis, outlier detection, and hypothesis testing |
-| `data-validation` | Pre-delivery QA, sanity checks, and documentation standards |
-| `interactive-dashboard-builder` | HTML/JS dashboard construction with Chart.js, filters, and styling |
+
+### Local model workflow
+
+1. Reserve a final test set. Use the [comparison runner](skills/machine-learning/references/runner.md) on development rows with an appropriate split.
+2. Give the original development CSV and private evidence JSON to the [replay checker](skills/validate-model/references/replay.md). Never load an untrusted model file. A reproducible score still requires a review of leakage and deployment assumptions.
 
 ## Example Workflows
 
@@ -97,7 +104,7 @@ Claude: [Generates self-contained HTML file]
 ### Pre-Share Validation
 
 ```
-You: /validate [shares analysis document]
+You: /validate-data [shares analysis document]
 
 Claude: [Reviews methodology] → [Checks for survivorship bias in churn analysis]
        → [Verifies aggregation logic] → [Flags: "Denominator excludes trial users
