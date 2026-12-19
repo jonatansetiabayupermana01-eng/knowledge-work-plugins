@@ -1,0 +1,120 @@
+diff --git a/data/skills/create-viz/SKILL.md b/data/skills/create-viz/SKILL.md
+index 54840e6742d5bf4adf27f8fef02c6dc4dd7d76c0..bd4152e65bd8ad4d8a4f1ea1c16e38c3c52f732d 100644
+--- a/data/skills/create-viz/SKILL.md
++++ b/data/skills/create-viz/SKILL.md
+@@ -1,6 +1,6 @@
+ ---
+ name: create-viz
+-description: Create publication-quality visualizations with Python. Use when turning query results or a DataFrame into a chart, selecting the right chart type for a trend or comparison, generating a plot for a report or presentation, or needing an interactive chart with hover and zoom.
++description: Create, revise or code publication-quality Python charts from query results, CSV or DataFrames. Use for static plots, presentations and interactive charts with hover or zoom. Route text-only captions to analyze.
+ argument-hint: "<data source> [chart type]"
+ ---
+ 
+@@ -20,6 +20,8 @@ Create publication-quality data visualizations using Python. Generates charts fr
+ 
+ ### 1. Understand the Request
+ 
++For text-only captions use [analyze](../analyze/SKILL.md). Route full dashboards to `build-dashboard`. Reuse data, filters, audience and purpose from the conversation. Ask one brief question only if missing context changes the chart.
++
+ Determine:
+ 
+ - **Data source**: Query results, pasted data, CSV/Excel file, or data to be queried
+@@ -40,6 +42,8 @@ Determine:
+ **If data is from a previous analysis in the conversation:**
+ 1. Reference the existing data
+ 
++Check types, grain, denominators, mix and cadence. Preserve gaps and zeros.
++
+ ### 3. Select Chart Type
+ 
+ If the user didn't specify a chart type, recommend one based on the data and question:
+@@ -51,13 +55,13 @@ If the user didn't specify a chart type, recommend one based on the data and que
+ | Part-to-whole composition | Stacked bar or area chart (avoid pie charts unless <6 categories) |
+ | Distribution of values | Histogram or box plot |
+ | Correlation between two variables | Scatter plot |
+-| Two-variable comparison over time | Dual-axis line or grouped bar |
+-| Geographic data | Choropleth map |
++| Two-variable comparison over time | Aligned panels or grouped bars in common units |
++| Geographic data | Choropleth for rates, symbols for counts |
+ | Ranking | Horizontal bar chart |
+ | Flow or process | Sankey diagram |
+ | Matrix of relationships | Heatmap |
+ 
+-Explain the recommendation briefly if the user didn't specify.
++Honor sound requests. Briefly explain any choice or change using the comparison it makes visible.
+ 
+ ### 4. Generate the Visualization
+ 
+@@ -66,40 +70,9 @@ Write Python code using one of these libraries based on the need:
+ - **matplotlib + seaborn**: Best for static, publication-quality charts. Default choice.
+ - **plotly**: Best for interactive charts or when the user requests interactivity.
+ 
+-**Code requirements:**
+-
+-```python
+-import matplotlib.pyplot as plt
+-import seaborn as sns
+-import pandas as pd
+-
+-# Set professional style
+-plt.style.use('seaborn-v0_8-whitegrid')
+-sns.set_palette("husl")
+-
+-# Create figure with appropriate size
+-fig, ax = plt.subplots(figsize=(10, 6))
+-
+-# [chart-specific code]
++Apply [storytelling](../data-visualization/SKILL.md#telling-the-story) and use the [chart patterns](../data-visualization/SKILL.md#python-visualization-code-patterns) for shared series, time axes, number formatting and interactive views. Start with the [static example](extensions/static-example.md) for a simple bar chart.
+ 
+-# Always include:
+-ax.set_title('Clear, Descriptive Title', fontsize=14, fontweight='bold')
+-ax.set_xlabel('X-Axis Label', fontsize=11)
+-ax.set_ylabel('Y-Axis Label', fontsize=11)
+-
+-# Format numbers appropriately
+-# - Percentages: '45.2%' not '0.452'
+-# - Currency: '$1.2M' not '1200000'
+-# - Large numbers: '2.3K' or '1.5M' not '2300' or '1500000'
+-
+-# Remove chart junk
+-ax.spines['top'].set_visible(False)
+-ax.spines['right'].set_visible(False)
+-
+-plt.tight_layout()
+-plt.savefig('chart_name.png', dpi=150, bbox_inches='tight')
+-plt.show()
+-```
++Use the user's requested currency and locale. When unspecified, keep the source unit and omit unknown currency prefixes. Require a dated exchange rate for conversion. Match units and precision across axes, labels and hover text. Label simulated data on each view. Preserve uncertainty and supply alt text and a table.
+ 
+ ### 5. Apply Design Best Practices
+ 
+@@ -110,7 +83,7 @@ plt.show()
+ - Grey out less important reference data
+ 
+ **Typography:**
+-- Descriptive title that states the insight, not just the metric (e.g., "Revenue grew 23% YoY" not "Revenue by Month")
++- State the finding in the title. Use neutral titles for monitoring and exploration.
+ - Readable axis labels (not rotated 90 degrees if avoidable)
+ - Data labels on key points when they add clarity
+ 
+@@ -127,10 +100,13 @@ plt.show()
+ 
+ ### 6. Save and Present
+ 
+-1. Save the chart as a PNG file with descriptive name
++Inspect at delivery size and in grayscale. Check units, precision, signs, scale and clipping. If a negative label overlaps a category, move it beside zero or widen the left margin. Recheck the export.
++Follow the [export checks](../data-visualization/SKILL.md#before-delivery). Test interactive controls, empty states and exports. Block stale downloads.
++
++1. Save a named PNG, interactive HTML or requested format in the requested or current folder
+ 2. Display the chart to the user
+ 3. Provide the code used so they can modify it
+-4. Suggest variations (different chart type, different grouping, zoomed time range)
++4. When useful, suggest variations (different chart type, different grouping, zoomed time range)
+ 
+ ## Examples
+ 
+@@ -151,4 +127,3 @@ plt.show()
+ - If you want interactive charts (hover, zoom, filter), mention "interactive" and Claude will use plotly
+ - Specify "presentation" if you need larger fonts and higher contrast
+ - You can request multiple charts at once (e.g., "create a 2x2 grid of charts showing...")
+-- Charts are saved to your current directory as PNG files

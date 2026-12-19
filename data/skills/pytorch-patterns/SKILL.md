@@ -7,6 +7,8 @@ description: Implement or debug PyTorch modules, tensor shapes, datasets, traini
 
 Start with the user's code, input shapes, objective and execution environment. Limit changes to the failing operation or requested feature.
 
+Adapt [ECC’s PyTorch examples](references/ecc-pytorch-patterns.md) for modules, loaders, loops or checkpoints to the installed runtime and the rules below.
+
 ## Establish the batch contract
 
 - Record axes, dtypes, devices and expected output shape at the input, model and loss. For single-label classification use floating logits shaped `[N, C]` and integer targets shaped `[N]` with class IDs from zero through `C - 1`. Pass logits directly to cross-entropy.
@@ -16,35 +18,9 @@ Start with the user's code, input shapes, objective and execution environment. L
 
 ## Check one step before scaling
 
-This synthetic CPU check exercises shape, loss, gradient flow and validation mode. It measures no predictive quality.
+Check shape, finite loss and finite gradients for trainable paths. Take one optimizer step and test single-example inference. See the [synthetic CPU check](extensions/cpu-step.md).
 
-```python
-import torch
-from torch import nn
-
-torch.manual_seed(7)
-model = nn.Sequential(nn.Linear(4, 8), nn.ReLU(), nn.Linear(8, 3))
-optimizer = torch.optim.SGD(model.parameters(), lr=0.01)
-x = torch.randn(5, 4)
-y = torch.tensor([0, 1, 2, 1, 0])
-
-model.train()
-optimizer.zero_grad(set_to_none=True)
-logits = model(x)
-assert logits.shape == (5, 3)
-loss = nn.CrossEntropyLoss()(logits, y)
-assert torch.isfinite(loss)
-loss.backward()
-assert all(p.grad is not None and torch.isfinite(p.grad).all()
-           for p in model.parameters())
-optimizer.step()
-
-model.eval()
-with torch.inference_mode():
-    assert model(x[:1]).shape == (1, 3)
-```
-
-For actual validation, use the held-out development loader with evaluation mode and gradients disabled. Weight batch means by the correct denominator. Compute non-additive metrics such as macro F1 from aligned predictions and labels. Restore training mode before the next training step.
+For actual validation, use the held-out development loader with evaluation mode and gradients disabled. Keep the final partial batch. Weight each batch mean by its loss denominator, even when batch sizes differ. Compute non-additive metrics such as macro F1 from aligned predictions and labels. Restore training mode before the next training step.
 
 ## Preserve a reproducible result
 

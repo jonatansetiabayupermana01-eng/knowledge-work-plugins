@@ -1,0 +1,108 @@
+diff --git a/data/skills/data-context-extractor/scripts/package_data_skill.py b/data/skills/data-context-extractor/scripts/package_data_skill.py
+index c71f583ba4f515dbf466da091aea5b97a6cc7095..70a90ddf4d0ee56a22cb830488a5180997ff5d47 100644
+--- a/data/skills/data-context-extractor/scripts/package_data_skill.py
++++ b/data/skills/data-context-extractor/scripts/package_data_skill.py
+@@ -1,6 +1,7 @@
+ #!/usr/bin/env python3
+ """
+-Package a generated data analysis skill into a distributable .skill file (zip format).
++Package a generated data analysis skill into a distributable ZIP archive.
++Requires Python 3.10+ and PyYAML to validate the header.
+ 
+ Usage:
+     python package_data_skill.py <path/to/skill-folder> [output-directory]
+@@ -13,26 +14,31 @@ Example:
+ import sys
+ import zipfile
+ from pathlib import Path
++from tempfile import TemporaryDirectory
++
++import yaml
+ 
+ 
+ def validate_skill(skill_path: Path) -> tuple[bool, str]:
+     """Basic validation of skill structure."""
+ 
+-    # Check SKILL.md exists
+     skill_md = skill_path / "SKILL.md"
+-    if not skill_md.exists():
+-        return False, "Missing SKILL.md"
+-
+-    # Check SKILL.md has frontmatter
+-    content = skill_md.read_text()
+-    if not content.startswith("---"):
+-        return False, "SKILL.md missing YAML frontmatter"
++    if skill_md.is_symlink() or not skill_md.is_file():
++        return False, "Expected a regular SKILL.md file"
+ 
+-    # Check for required frontmatter fields
+-    if "name:" not in content[:500]:
+-        return False, "SKILL.md missing 'name' in frontmatter"
+-    if "description:" not in content[:1000]:
+-        return False, "SKILL.md missing 'description' in frontmatter"
++    try:
++        content = skill_md.read_text(encoding="utf-8")
++        lines = content.splitlines()
++        if not lines or lines[0] != "---" or "---" not in lines[1:]:
++            return False, "SKILL.md missing YAML frontmatter"
++        header = yaml.safe_load("\n".join(lines[1:lines.index("---", 1)]))
++    except (OSError, UnicodeError, yaml.YAMLError):
++        return False, "Cannot read SKILL.md or parse its YAML frontmatter"
++
++    for field in ("name", "description"):
++        value = header.get(field) if isinstance(header, dict) else None
++        if not isinstance(value, str) or not value.strip():
++            return False, f"SKILL.md needs a nonempty '{field}' in frontmatter"
+ 
+     # Check for placeholder text that wasn't filled in
+     if "[PLACEHOLDER]" in content or "[COMPANY]" in content:
+@@ -43,7 +49,7 @@ def validate_skill(skill_path: Path) -> tuple[bool, str]:
+ 
+ def package_skill(skill_path: str, output_dir: str = None) -> Path | None:
+     """
+-    Package a skill folder into a .skill file.
++    Package a skill folder into a ZIP archive.
+ 
+     Args:
+         skill_path: Path to the skill folder
+@@ -78,24 +84,29 @@ def package_skill(skill_path: str, output_dir: str = None) -> Path | None:
+     else:
+         output_path = Path.cwd()
+ 
+-    output_path.mkdir(parents=True, exist_ok=True)
+     skill_filename = output_path / f"{skill_name}.zip"
+-
+-    # Create the zip file
+     try:
+-        with zipfile.ZipFile(skill_filename, 'w', zipfile.ZIP_DEFLATED) as zipf:
+-            for file_path in skill_path.rglob('*'):
+-                if file_path.is_file():
+-                    # Skip hidden files and common junk
+-                    if any(part.startswith('.') for part in file_path.parts):
++        output_path.mkdir(parents=True, exist_ok=True)
++        if skill_filename.is_symlink():
++            raise ValueError("Refusing to write to a symbolic link")
++        # Replace previous output only after the new archive is complete.
++        with TemporaryDirectory(dir=output_path, prefix=".package-") as temp:
++            draft = Path(temp) / "skill.zip"
++            with zipfile.ZipFile(draft, "w", zipfile.ZIP_DEFLATED) as zipf:
++                for file_path in sorted(skill_path.rglob("*")):
++                    # Only filter paths inside the skill. Its parent can be ~/.claude.
++                    relative = file_path.relative_to(skill_path)
++                    if any(part.startswith(".") or part == "__pycache__" for part in relative.parts):
+                         continue
+-                    if file_path.name in ['__pycache__', '.DS_Store', 'Thumbs.db']:
++                    if file_path == skill_filename or file_path.is_symlink() or not file_path.is_file():
++                        continue
++                    if file_path.name == "Thumbs.db" or file_path.suffix in {".pyc", ".pyo"}:
+                         continue
+-
+-                    # Calculate relative path within the zip
+                     arcname = file_path.relative_to(skill_path.parent)
+                     zipf.write(file_path, arcname)
+                     print(f"  Added: {arcname}")
++                zipf.getinfo(f"{skill_name}/SKILL.md")
++            draft.replace(skill_filename)
+ 
+         print(f"\nSuccessfully packaged skill to: {skill_filename}")
+         return skill_filename
