@@ -24,14 +24,19 @@ This is a community fork of [anthropics/knowledge-work-plugins](https://github.c
 | Plugin | New skills | Updated skills |
 |---|---|---|
 | [cowork-plugin-management](cowork-plugin-management/README.md) | writing-for-agents | create-cowork-plugin |
-| [data](data/README.md) | pytorch-patterns, recsys-pipeline-architect | analyze, data-visualization, machine-learning, validate-model |
+| [data](data/README.md) | machine-learning, validate-model, pytorch-patterns, recsys-pipeline-architect | analyze, create-viz, data-visualization, statistical-analysis |
 | [design](design/README.md) | frontend-design-direction, motion-design | accessibility-review |
 | [engineering](engineering/README.md) | api-design, benchmark, contract-first, database-migrations, mcp-server-patterns, prototype, python-testing | architecture, code-review, debug, deploy-checklist, system-design, testing-strategy |
 | [enterprise-search](enterprise-search/README.md) | — | search, search-strategy |
 | [product-management](product-management/README.md) | wayfinder | sprint-planning, write-spec |
 | [productivity](productivity/README.md) | decision-interview, handoff, planning, teach, to-questionnaire | — |
 
-**Data plugin v4.4.1.** The `analyze` and `data-visualization` skills and the `check_export.py` script come from the owner's Data v4.4.1 release: text routing and visualization fixes, including PDF placeholder handling.
+**Data plugin.** Compared with upstream:
+
+- **New skills:** `machine-learning` trains, tunes and compares models against baselines with cross-validation, with a comparison script. `validate-model` audits existing models for leakage, overfitting, split validity and metric errors, with a replay script. `pytorch-patterns` covers PyTorch modules and training loops, and `recsys-pipeline-architect` covers recommendation pipelines.
+- **data-visualization:** updated with the storytelling-with-data guidance merged in: finding-first titles, direct labels, one highlighted comparison and a before-delivery checklist. It also adds chord, gauge and pair plot guidance, currency labels, and a `check_export.py` script that checks exported PNG and PDF charts.
+- **analyze and create-viz:** rewritten shorter. `analyze` handles text answers and reports and routes chart work to `create-viz`, which applies the storytelling rules from `data-visualization`.
+- **statistical-analysis:** routes model training to `machine-learning` and model checks to `validate-model`.
 
 **Sources and credits.** Added and extended skills adapt material from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [ECC](https://github.com/affaan-m/ECC), both under the MIT License. [SKILL-SOURCES.md](SKILL-SOURCES.md) maps every changed skill to the pinned upstream file it draws on, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) holds the licenses and credits. The original authors do not endorse this fork. See also the [changelog](CHANGELOG.md) and the [checks](evaluations/README.md).
 
