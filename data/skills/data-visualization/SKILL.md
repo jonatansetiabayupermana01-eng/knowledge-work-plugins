@@ -10,8 +10,8 @@ user-invocable: false
 
 - Time: lines, cumulative area or stacked shares. Use points for irregular observations. Start with a 2:1 to 3:1 canvas. Align panels when units differ. Dual scales can suggest spurious correlation.
 - Rank: bars, dots or lollipops. Sort unless order matters. Use slopes for two periods. For composition use stacks, 100% stacks for shares, treemaps for hierarchies or waffles for fractions. Separate middle segments when shifting baselines obscure differences. Angles impede precision, so restrict pies to rough shares under six slices and donuts to one share of a whole.
-- Distribution: histogram, box, violin or strip. Association: scatter, sized bubbles or correlation heatmap.
-- Geography: rates by area, counts by symbol, hex maps to equalize area. Flow: Sankey or funnel. Networks: nodes and links. Targets: bullet charts. Multiple KPIs: aligned panels. Avoid 3D.
+- Distribution: histogram, box, violin or strip. Association: scatter, bubbles, correlation heatmap or pair plot for several numeric features.
+- Geography: rates by area, counts by symbol, hex maps to equalize area. Flow: Sankey or funnel. Networks: nodes and links, or chord diagrams for flows between groups. Targets: bullet charts, or a gauge for one bounded KPI. Multiple KPIs: aligned panels. Avoid 3D.
 
 ### Telling the story
 
@@ -32,11 +32,11 @@ python "$SKILL_DIR/scripts/check_export.py" bar_chart.png --size 1500 900
 python "$SKILL_DIR/scripts/check_export.py" report.pdf --pages 1 --expect "Net growth"
 ```
 
-Size means actual PNG pixels or PDF points. Use --allow-empty only for intentional empty states. Report only completed checks. For design advice, stop here.
+Size means actual PNG pixels or PDF points. Use --allow-empty only for intentional PNG/PDF placeholders. Use a font covering all characters. For searchable CJK text keep PDF fonttype 42. Report only completed checks. For design advice, stop here.
 
 ### Setup and Style
 
-Run setup once. Set unit, currency and decimal_comma for the audience. Convert timestamps to the reporting zone before grouping. Adjust titles, periods and labels to the audience. Fixed canvases preserve pixel dimensions. Check exported files after resizing.
+Run setup once. For money set `unit, currency = 'Revenue (USD)', '$'` or `'Revenue (IDR)', 'Rp'`. Otherwise leave currency empty. Set decimal_comma for the audience. Convert timestamps to the reporting zone before grouping. Adjust titles, periods and labels to the audience. Fixed canvases preserve pixel dimensions. Check exported files after resizing.
 
 ```python
 import warnings
@@ -46,12 +46,12 @@ import pandas as pd
 import numpy as np
 
 plt.rcParams.update({'figure.figsize': (10, 6), 'figure.dpi': 150,
-    'figure.constrained_layout.use': True, 'savefig.bbox': None, 'savefig.dpi': 'figure',
+    'pdf.fonttype': 42, 'figure.constrained_layout.use': True, 'savefig.bbox': None, 'savefig.dpi': 'figure',
     'figure.titlesize': 16, 'xtick.labelsize': 10, 'ytick.labelsize': 10,
     'axes.titlesize': 14, 'axes.titleweight': 'bold', 'axes.labelsize': 11, 'legend.fontsize': 10, 'font.size': 11})
 PALETTE_CATEGORICAL = sns.color_palette('colorblind', 6).as_hex()
 PALETTE_SEQUENTIAL, PALETTE_DIVERGING = 'YlOrRd', 'RdBu_r'
-unit, currency, decimal_comma = 'units', '$', False
+unit, currency, decimal_comma = 'units', '', False
 
 def numbers(s):
     if s.dtype.kind in 'bcmM' or any(isinstance(v, (bool, np.bool_)) for v in s.dropna()):
@@ -70,7 +70,8 @@ def no_data(path):
     fig, ax = plt.subplots()
     ax.set_axis_off()
     ax.text(.5, .5, 'No data', ha='center', va='center')
-    fig.savefig(path, metadata={'DataStatus':'empty'})
+    pdf = str(path).lower().endswith('.pdf')
+    fig.savefig(path, metadata={'Keywords': 'DataStatus=empty'} if pdf else {'DataStatus': 'empty'})
     plt.close(fig)
 
 def format_number(val, format_type='number', compact=True):
@@ -92,20 +93,29 @@ def format_number(val, format_type='number', compact=True):
         text += '.0'
     if decimal_comma:
         text = text.translate(str.maketrans(',.', '.,'))
-    return (currency if format_type == 'currency' else '') + text + suffix
+    return ((currency or '$') if format_type == 'currency' else '') + text + suffix
 
-def labels_for(values):
+def labels_for(values, prefix=None):
+    prefix = currency if prefix is None else prefix
     unique = set(pd.Series(values).dropna())
     for compact in (True, False):
-        labels = [format_number(x, compact=compact) for x in values]
+        labels = ['—' if pd.isna(x) else prefix + format_number(x, compact=compact) for x in values]
         if len(set(labels) - {'—'}) == len(unique):
             return labels
-    return ['—' if pd.isna(x) else np.format_float_positional(x, trim='-').replace(
+    return ['—' if pd.isna(x) else prefix + np.format_float_positional(x, trim='-').replace(
         '.', ',' if decimal_comma else '.') for x in values]
 
-def ticks(axis):
-    if decimal_comma:
-        axis.set_major_formatter(lambda x, _: format_number(x))
+def ticks(axis, counts=False):
+    if decimal_comma or (currency and not counts):
+        from matplotlib.ticker import Formatter
+        prefix = '' if counts else currency
+        class Scale(Formatter):
+            def __call__(self, x, pos=None):
+                return prefix + format_number(x)
+
+            def format_ticks(self, values):
+                return labels_for(values, prefix)
+        axis.set_major_formatter(Scale())
 ```
 
 ### Shared series and time axis
@@ -213,7 +223,7 @@ else:
     ax.set(title='Distribution of Values', xlabel=unit, ylabel='Frequency')
     ax.legend()
     ticks(ax.xaxis)
-    ticks(ax.yaxis)
+    ticks(ax.yaxis, counts=True)
     fig.savefig('histogram.png')
 ```
 
@@ -262,12 +272,10 @@ else:
 
 ### Number Formatting Helpers
 
-For currency axes, apply currency_ticks before saving. Fractions are scaled by 100, percentages are already scaled. Compact K/M/B/T/Q labels are approximate. Preserve precise values in the accompanying table.
+Fractions scale by 100. Percentages are already scaled. Keep exact values in the table alongside compact K/M/B/T/Q labels.
 
 ```python
-from matplotlib.ticker import FuncFormatter
-currency_ticks = FuncFormatter(lambda x, _: format_number(x, 'currency'))
-# ax.yaxis.set_major_formatter(currency_ticks)
+format_number(1/3, 'fraction')  # 33.33% with decimal_comma=False
 ```
 
 ### Interactive Charts with Plotly
