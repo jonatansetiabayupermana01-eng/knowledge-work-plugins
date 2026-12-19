@@ -137,7 +137,7 @@ Result: "Based on message history and doc authorship,
 ```bash
 # 1. Install
 claude plugin marketplace add .
-claude plugin install enterprise-search@jonatan-work-plugins
+claude plugin install enterprise-search@knowledge-work-plugins
 
 # 2. Search selected sources
 /enterprise-search:search [your question here]

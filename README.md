@@ -1,38 +1,57 @@
-# Jonatan Work Plugins
+# Knowledge Work Plugins
 
-Community fork of [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins). This edition integrates selected skills from Matt Pocock and ECC and the owner's Data updates. [Sources](SKILL-SOURCES.md) · [Changes](CHANGELOG.md) · [Credits](THIRD-PARTY-NOTICES.md) · [Checks](evaluations/README.md)
+> [!IMPORTANT]
+> **This repository only hosts Anthropic's own plugins.** `.claude-plugin/marketplace.json` is not the list of all Claude plugins. Find plugins at [claude.ai/plugins](https://claude.ai/plugins) and submit yours at [claude.ai/directory/manage](https://claude.ai/directory/manage). Pull requests here are not actively maintained.
 
-## Install from this directory
+Plugins that turn Claude into a specialist for your role, team, and company. Built for [Claude Cowork](https://claude.com/product/cowork), also compatible with [Claude Code](https://claude.com/product/claude-code).
 
-From the directory containing this README, register the local marketplace and install only the plugins you need.
+## About this fork
+
+This is a community fork of [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), maintained by [jonatansetiabayupermana01-eng](https://github.com/jonatansetiabayupermana01-eng). The rest of this README follows the upstream README. This section lists what differs here. The note above describes the upstream repository; this fork also carries the plugins and skill changes below.
+
+**New plugins.** Five plugins that are not in the upstream repository:
+
+| Plugin | Skills |
+|---|---|
+| [academic-research](academic-research/README.md) | literature-review, research, scholar-evaluation |
+| [ai-engineering](ai-engineering/README.md) | agent-architecture-audit, agent-eval, eval-harness |
+| [infrastructure](infrastructure/README.md) | deployment-patterns, docker-patterns, homelab-network-setup, kubernetes-patterns, network-config-validation, network-interface-health, terraform-patterns |
+| [multimedia](multimedia/README.md) | blender-motion-state-inspection, manim-video, remotion-video-creation, video-editing |
+| [security](security/README.md) | agent-security-hardening, mcp-dependency-review, security-review |
+
+**Changed upstream plugins.** Existing plugin directories and skill IDs stay intact. These plugins gained or updated skills:
+
+| Plugin | New skills | Updated skills |
+|---|---|---|
+| [cowork-plugin-management](cowork-plugin-management/README.md) | writing-for-agents | create-cowork-plugin |
+| [data](data/README.md) | machine-learning, validate-model, pytorch-patterns, recsys-pipeline-architect | analyze, create-viz, data-visualization, statistical-analysis |
+| [design](design/README.md) | frontend-design-direction, motion-design | accessibility-review |
+| [engineering](engineering/README.md) | api-design, benchmark, contract-first, database-migrations, mcp-server-patterns, prototype, python-testing | architecture, code-review, debug, deploy-checklist, system-design, testing-strategy |
+| [enterprise-search](enterprise-search/README.md) | — | search, search-strategy |
+| [product-management](product-management/README.md) | wayfinder | sprint-planning, write-spec |
+| [productivity](productivity/README.md) | decision-interview, handoff, planning, teach, to-questionnaire | — |
+
+**Data plugin.** Compared with upstream:
+
+- **New skills:** `machine-learning` trains, tunes and compares models against baselines with cross-validation, with a comparison script. `validate-model` audits existing models for leakage, overfitting, split validity and metric errors, with a replay script. `pytorch-patterns` covers PyTorch modules and training loops, and `recsys-pipeline-architect` covers recommendation pipelines.
+- **data-visualization:** updated with the storytelling-with-data guidance merged in: finding-first titles, direct labels, one highlighted comparison and a before-delivery checklist. It also adds chord, gauge and pair plot guidance, currency labels, and a `check_export.py` script that checks exported PNG and PDF charts.
+- **analyze and create-viz:** rewritten shorter. `analyze` handles text answers and reports and routes chart work to `create-viz`, which applies the storytelling rules from `data-visualization`.
+- **statistical-analysis:** routes model training to `machine-learning` and model checks to `validate-model`.
+
+**Sources and credits.** Added and extended skills adapt material from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [ECC](https://github.com/affaan-m/ECC), both under the MIT License. [SKILL-SOURCES.md](SKILL-SOURCES.md) maps every changed skill to the pinned upstream file it draws on, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) holds the licenses and credits. The original authors do not endorse this fork. See also the [changelog](CHANGELOG.md) and the [checks](evaluations/README.md).
+
+**Updates.** This fork is planned to be updated about once a month, syncing with [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) and adding the maintainer's own changes. Between updates, recent upstream changes may not be here yet.
+
+**Installing this fork.** The marketplace ID stays `knowledge-work-plugins`, so plugin names such as `data@knowledge-work-plugins` are the same as upstream. The Cowork directory at claude.com/plugins installs the upstream versions. To get this fork's versions, use the Claude Code commands under [Getting Started](#getting-started), or register a local checkout from the directory that holds this README:
 
 ```bash
 claude plugin marketplace add .
-claude plugin install data@jonatan-work-plugins
-claude plugin install engineering@jonatan-work-plugins
+claude plugin install data@knowledge-work-plugins
 ```
 
-The local installation uses this checkout. For a quick check, request a contract for a paginated API or ask for a baseline comparison with an untouched final test set. Planning is available in productivity. No orchestrator, automatic dispatch, recurring job or background hook is added.
+No orchestrator, automatic dispatch, recurring job or background hook is added.
 
-## Plugins changed by this edition
-
-| Plugin | Skills | New | Updated |
-|---|---:|---:|---:|
-| [cowork-plugin-management](cowork-plugin-management/README.md) | 3 | 1 | 1 |
-| [data](data/README.md) | 14 | 2 | 4 |
-| [design](design/README.md) | 9 | 2 | 1 |
-| [engineering](engineering/README.md) | 17 | 7 | 6 |
-| [enterprise-search](enterprise-search/README.md) | 5 | 0 | 2 |
-| [product-management](product-management/README.md) | 9 | 1 | 2 |
-| [productivity](productivity/README.md) | 9 | 5 | 0 |
-| [academic-research](academic-research/README.md) | 3 | 3 | 0 |
-| [ai-engineering](ai-engineering/README.md) | 3 | 3 | 0 |
-| [infrastructure](infrastructure/README.md) | 7 | 7 | 0 |
-| [multimedia](multimedia/README.md) | 4 | 4 | 0 |
-| [security](security/README.md) | 3 | 3 | 0 |
-
-## Original collection
-
+## Why Plugins
 
 Cowork lets you set the goal and Claude delivers finished, professional work. Plugins let you go further: tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows, and what slash commands to expose — so your team gets better and more consistent outcomes.
 
@@ -40,7 +59,7 @@ Each plugin bundles the skills, connectors, slash commands, and sub-agents for a
 
 ## Plugin Marketplace
 
-The original Anthropic collection included these eleven plugins.
+We're open-sourcing 11 plugins built and inspired by our own work:
 
 | Plugin | How it helps | Connectors |
 |--------|-------------|------------|
@@ -58,11 +77,11 @@ The original Anthropic collection included these eleven plugins.
 
 Install these directly from Cowork, browse the full collection here on GitHub, or build your own.
 
-## Hosted installation after merging this fork
+## Getting Started
 
 ### Cowork
 
-The [public plugin directory](https://claude.com/plugins/) lists upstream products. To test these changes use this checkout.
+Install plugins from [claude.com/plugins](https://claude.com/plugins/).
 
 ### Claude Code
 
@@ -71,7 +90,7 @@ The [public plugin directory](https://claude.com/plugins/) lists upstream produc
 claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
 
 # Then install a specific plugin
-claude plugin install sales@jonatan-work-plugins
+claude plugin install sales@knowledge-work-plugins
 ```
 
 Once installed, plugins activate automatically. Skills fire when relevant, and slash commands are available in your session (e.g., `/sales:call-prep`, `/data:write-query`).
@@ -92,7 +111,7 @@ plugin-name/
 - **Commands** are explicit actions you trigger (e.g., `/finance:reconciliation`, `/product-management:write-spec`).
 - **Connectors** wire Claude to the external tools your role depends on — CRMs, project trackers, data warehouses, design tools, and more — via [MCP servers](https://modelcontextprotocol.io/).
 
-Some plugins include optional scripts. Review dependencies before running them.
+Every component is file-based — markdown and JSON, no code, no infrastructure, no build steps.
 
 ## Making Them Yours
 

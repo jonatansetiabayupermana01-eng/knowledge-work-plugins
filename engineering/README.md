@@ -6,7 +6,7 @@ A software engineering plugin primarily designed for [Cowork](https://claude.com
 
 ```bash
 claude plugin marketplace add .
-claude plugin install engineering@jonatan-work-plugins
+claude plugin install engineering@knowledge-work-plugins
 ```
 
 ## Commands

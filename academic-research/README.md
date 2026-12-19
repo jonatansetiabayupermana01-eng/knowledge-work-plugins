@@ -10,7 +10,7 @@ Run from the marketplace root.
 
 ```bash
 claude plugin marketplace add .
-claude plugin install academic-research@jonatan-work-plugins
+claude plugin install academic-research@knowledge-work-plugins
 ```
 
 ## Skill guide

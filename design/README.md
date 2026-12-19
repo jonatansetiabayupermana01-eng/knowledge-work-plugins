@@ -6,7 +6,7 @@ A design productivity plugin primarily designed for [Cowork](https://claude.com/
 
 ```bash
 claude plugin marketplace add .
-claude plugin install design@jonatan-work-plugins
+claude plugin install design@knowledge-work-plugins
 ```
 
 ## Commands

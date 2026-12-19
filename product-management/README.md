@@ -6,7 +6,7 @@ A product management plugin primarily designed for [Cowork](https://claude.com/p
 
 ```
 claude plugin marketplace add .
-claude plugin install product-management@jonatan-work-plugins
+claude plugin install product-management@knowledge-work-plugins
 ```
 
 ## What It Does
