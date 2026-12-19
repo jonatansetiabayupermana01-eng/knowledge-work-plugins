@@ -1,9 +1,9 @@
 {
   "snapshot": "83d6b333806148cd578fdd648a76f4726f7abc4f",
   "tokenizer": "anthropics/anthropic-tokenizer-typescript/4d75e64d32fe5cd2b5a24d954242f9fab12e8b4b/claude.json",
-  "guide_tokens": 108754,
-  "description_tokens": 4384,
-  "automatic_description_tokens": 4308,
+  "guide_tokens": 114899,
+  "description_tokens": 4495,
+  "automatic_description_tokens": 4419,
   "lexical_review": [
     [
       "design/research-synthesis",
@@ -375,6 +375,14 @@
     "security/security-review": [
       49,
       644
+    ],
+    "design/extract-design-md": [
+      53,
+      5089
+    ],
+    "productivity/prompt-enhancer": [
+      58,
+      1056
     ]
   }
 }

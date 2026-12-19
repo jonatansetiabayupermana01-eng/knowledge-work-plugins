@@ -15,17 +15,17 @@
     "multimedia",
     "security"
   ],
-  "files": 149,
+  "files": 160,
   "status_counts": {
     "upstream": 27,
     "extended": 14,
-    "patched": 41,
-    "custom": 2,
+    "patched": 42,
+    "custom": 3,
     "composed": 7
   },
-  "description_tokens": 4384,
-  "automatic_description_tokens": 4308,
-  "guide_tokens": 106532,
+  "description_tokens": 4495,
+  "automatic_description_tokens": 4419,
+  "guide_tokens": 112677,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -3608,6 +3608,116 @@
       "sync": "review",
       "description_tokens": 49,
       "guide_tokens": 644
+    },
+    {
+      "skill": "design/extract-design-md",
+      "path": "design/skills/extract-design-md/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
+      "commit": "10b1e077b1f59054af29a3bce87988741f4784e3",
+      "origins": [
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/angular.md",
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/plain-css.md",
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/react-tailwind.md",
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/svelte.md",
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/vue.md",
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/examples/DESIGN.md",
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/scripts/extract-live-url.mjs",
+        "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/tests/extract-live-url.test.mjs"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 232,
+      "primary_diff": {
+        "added": 28,
+        "removed": 43,
+        "old_bytes": 19780,
+        "new_bytes": 19231
+      },
+      "changes": {
+        "LICENSE": {
+          "against": null,
+          "added": 201,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 11273
+        },
+        "SKILL.md": {
+          "against": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
+          "added": 28,
+          "removed": 43,
+          "old_bytes": 19780,
+          "new_bytes": 19231
+        },
+        "scripts/extract-live-url.mjs": {
+          "against": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/scripts/extract-live-url.mjs",
+          "added": 2,
+          "removed": 1,
+          "old_bytes": 12963,
+          "new_bytes": 13123
+        },
+        "tests/extract-live-url.test.mjs": {
+          "against": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/tests/extract-live-url.test.mjs",
+          "added": 2,
+          "removed": 1,
+          "old_bytes": 8306,
+          "new_bytes": 8466
+        }
+      },
+      "dependencies": [
+        "examples/DESIGN.md",
+        "references/angular.md",
+        "references/plain-css.md",
+        "references/react-tailwind.md",
+        "references/svelte.md",
+        "references/vue.md"
+      ],
+      "scripts": [
+        "scripts/extract-live-url.mjs"
+      ],
+      "sync": "review",
+      "description_tokens": 53,
+      "guide_tokens": 5089
+    },
+    {
+      "skill": "productivity/prompt-enhancer",
+      "path": "productivity/skills/prompt-enhancer/SKILL.md",
+      "status": "custom",
+      "registry_status": "original",
+      "comparison_base": "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md",
+      "commit": "99c6822e26936163e96b509afedf8f915f8890e6",
+      "origins": [
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 278,
+      "primary_diff": {
+        "added": 1,
+        "removed": 1,
+        "old_bytes": 4341,
+        "new_bytes": 4065
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md",
+          "added": 1,
+          "removed": 1,
+          "old_bytes": 4341,
+          "new_bytes": 4065
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 58,
+      "guide_tokens": 1056
     }
   ]
 }
