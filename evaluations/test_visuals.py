@@ -9,7 +9,9 @@ import matplotlib
 matplotlib.use('Agg')
 import pandas as pd
 
-doc = (Path(__file__).resolve().parents[1] / 'data/skills/data-visualization/SKILL.md').read_text()
+examples = Path(__file__).resolve().parents[1] / 'data/skills/data-visualization/extensions'
+doc = '\n'.join((examples / name).read_text(encoding='utf-8')
+                for name in ('setup.md', 'time-series.md', 'static.md', 'interactive.md'))
 
 
 def example(title, state):

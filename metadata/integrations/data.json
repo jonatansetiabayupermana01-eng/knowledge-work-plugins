@@ -1,0 +1,96 @@
+{
+  "data/analyze": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/analyze/SKILL.md"
+    }
+  },
+  "data/build-dashboard": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/build-dashboard/SKILL.md"
+    }
+  },
+  "data/create-viz": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/create-viz/SKILL.md"
+    }
+  },
+  "data/data-context-extractor": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/SKILL.md",
+      "references/domain-template.md": "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/domain-template.md",
+      "references/example-output.md": "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/example-output.md",
+      "references/skill-template.md": "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/skill-template.md",
+      "references/sql-dialects.md": "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/sql-dialects.md",
+      "scripts/package_data_skill.py": "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/scripts/package_data_skill.py"
+    }
+  },
+  "data/data-visualization": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/data-visualization/SKILL.md"
+    }
+  },
+  "data/explore-data": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/explore-data/SKILL.md"
+    }
+  },
+  "data/machine-learning": {
+    "mode": "reference",
+    "managed": {
+      "SKILL.md": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+      "references/ecc-mle-workflow.md": "affaan-m/ECC/skills/mle-workflow/SKILL.md"
+    }
+  },
+  "data/pytorch-patterns": {
+    "mode": "reference",
+    "managed": {
+      "references/ecc-pytorch-patterns.md": "affaan-m/ECC/skills/pytorch-patterns/SKILL.md"
+    }
+  },
+  "data/recsys-pipeline-architect": {
+    "mode": "watch",
+    "managed": {}
+  },
+  "data/sql-queries": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/sql-queries/SKILL.md"
+    }
+  },
+  "data/statistical-analysis": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/statistical-analysis/SKILL.md"
+    }
+  },
+  "data/structured-text-extraction": {
+    "mode": "reference",
+    "managed": {
+      "references/ecc-regex-vs-llm-structured-text.md": "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md"
+    }
+  },
+  "data/validate-data": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/validate-data/SKILL.md"
+    }
+  },
+  "data/validate-model": {
+    "mode": "local",
+    "managed": {
+      "SKILL.md": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md"
+    }
+  },
+  "data/write-query": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/data/skills/write-query/SKILL.md"
+    }
+  }
+}

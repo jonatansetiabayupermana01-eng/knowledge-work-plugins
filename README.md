@@ -9,6 +9,8 @@ Plugins that turn Claude into a specialist for your role, team, and company. Bui
 
 This is a community fork of [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), maintained by [jonatansetiabayupermana01-eng](https://github.com/jonatansetiabayupermana01-eng). The rest of this README follows the upstream README. This section lists what differs here. The note above describes the upstream repository; this fork also carries the plugins and skill changes below.
 
+Start with the installed skill. The [maintenance guide](MAINTENANCE.md) lists upstream sources, required local rules and examples loaded only when needed. The [audit](metadata/skill-audit.json) tracks changes by file.
+
 **New plugins.** Five plugins that are not in the upstream repository:
 
 | Plugin | Skills |
@@ -37,7 +39,7 @@ This is a community fork of [anthropics/knowledge-work-plugins](https://github.c
 
 - **New skills:** `machine-learning` trains, tunes and compares models against baselines with cross-validation, with a comparison script. `validate-model` audits existing models for leakage, overfitting, split validity and metric errors, with a replay script. `pytorch-patterns` covers PyTorch modules and training loops, and `recsys-pipeline-architect` covers recommendation pipelines.
 - **data-visualization:** updated with the storytelling-with-data guidance merged in: finding-first titles, direct labels, one highlighted comparison and a before-delivery checklist. It also adds chord, gauge and pair plot guidance, currency labels, and a `check_export.py` script that checks exported PNG and PDF charts.
-- **analyze and create-viz:** rewritten shorter. `analyze` handles text answers and reports and routes chart work to `create-viz`, which applies the storytelling rules from `data-visualization`.
+- **analyze and create-viz:** built on the upstream workflows. `analyze` handles text answers and reports and routes chart work to `create-viz`, which applies the storytelling rules from `data-visualization`.
 - **statistical-analysis:** routes model training to `machine-learning` and model checks to `validate-model`.
 
 **Sources and credits.** Added and extended skills adapt material from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [ECC](https://github.com/affaan-m/ECC), both under the MIT License. [SKILL-SOURCES.md](SKILL-SOURCES.md) maps every changed skill to the pinned upstream file it draws on, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) holds the licenses and credits. The original authors do not endorse this fork. See also the [changelog](CHANGELOG.md) and the [checks](evaluations/README.md).
