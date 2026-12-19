@@ -1,6 +1,6 @@
 ---
 name: architecture
-description: Create or evaluate an architecture decision record (ADR). Use when choosing between technologies (e.g., Kafka vs SQS), documenting a design decision with trade-offs and consequences, reviewing a system design proposal, or designing a new component from requirements and constraints.
+description: Create or evaluate an architecture decision record (ADR), define domain terms in a project glossary, or review a system design. Use when choosing technologies or designing a component under constraints.
 argument-hint: "<decision or system to design>"
 ---
 
@@ -23,6 +23,12 @@ Create an Architecture Decision Record (ADR) or evaluate a system design.
 **System design**: "Design the notification system for our app"
 
 See the **system-design** skill for detailed frameworks on requirements gathering, scalability analysis, and trade-off evaluation.
+
+## Domain terms
+
+When a term affects a design, check the glossary for the relevant part of the system and trace an example through the code. Test an edge case. If a customer returns one item, is the entire order cancelled or only that line? Surface conflicts between stated rules and current behavior before settling the wording.
+
+For a glossary request, return the agreed term, definition, scope, aliases and an example. Follow the project's `GLOSSARY.md` layout when editing. Keep implementation choices in the decision record. A glossary entry can stand alone. An ADR is useful when alternatives had real trade-offs and reversing the choice would be costly.
 
 ## Decision history
 

@@ -1,6 +1,6 @@
 ---
 name: documentation
-description: Write and maintain technical documentation. Trigger with "write docs for", "document this", "create a README", "write a runbook", "onboarding guide", or when the user needs help with any form of technical writing — API docs, architecture docs, or operational runbooks.
+description: Write and maintain technical documentation, including API docs, architecture guides, READMEs and runbooks. Use for onboarding requests such as "walk me through this repository" or "help me get started in this codebase".
 ---
 
 # Technical Documentation
@@ -39,6 +39,10 @@ Write clear, maintainable technical documentation for different audiences and pu
 - Key systems and how they connect
 - Common tasks with walkthroughs
 - Who to ask for what
+
+For an unfamiliar repository, start with its manifests, contributor guide and CI configuration. Map one common task from the entry point through the main module to a test. Link the actual paths and name the first file a newcomer would change. Skip generated and vendored files.
+
+Include one small local check, its working directory and the expected result. State which commands you verified. If instructions conflict with the current build, record the discrepancy. When asked for a starter `CLAUDE.md`, keep only recurring commands, project constraints and links to the guide. Preserve existing project instructions.
 
 ## Principles
 
