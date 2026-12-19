@@ -1,0 +1,72 @@
+name: Upstream and license check
+
+# Monthly. The skills here are adapted from pinned revisions of ECC and
+# mattpocock/skills (see SKILL-SOURCES.md). This job reports when those
+# upstreams moved past the pin, when an upstream LICENSE text changed
+# against THIRD-PARTY-NOTICES.md, and when local license files drift.
+# It only opens or updates one issue. It never edits files.
+
+on:
+  schedule:
+    - cron: '17 3 1 * *'  # 1st of each month, 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compare pins and licenses
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          report=""
+          add() { report+="- $1"$'\n'; }
+
+          check_upstream() {  # <owner/repo> <notice heading>
+            local repo="$1" pin head
+            pin=$(grep -oE "${repo}/blob/[0-9a-f]{40}" SKILL-SOURCES.md | head -1 | sed 's|.*/||')
+            head=$(git ls-remote "https://github.com/${repo}" HEAD | cut -c1-40)
+            [[ -n "$pin" && -n "$head" ]] || { add "${repo}: could not read pin or upstream HEAD"; return; }
+            [[ "$pin" == "$head" ]] || add "${repo}: pinned ${pin:0:9}, upstream HEAD ${head:0:9}"
+            curl -fsS "https://raw.githubusercontent.com/${repo}/${head}/LICENSE" -o /tmp/up.txt \
+              || { add "${repo}: LICENSE not fetchable at HEAD"; return; }
+            python3 - "$repo" <<'PY' || add "${repo}: upstream LICENSE differs from THIRD-PARTY-NOTICES.md"
+          import re,sys
+          repo=sys.argv[1]
+          n=open('THIRD-PARTY-NOTICES.md').read()
+          m=re.search(r'## '+re.escape(repo)+r'\n\n```text\n(.*?)\n```',n,re.S)
+          sys.exit(0 if m and m.group(1).strip()==open('/tmp/up.txt').read().strip() else 1)
+          PY
+          }
+          check_upstream affaan-m/ECC
+          check_upstream mattpocock/skills
+
+          # Local drift: every plugin notice must carry the root license blocks,
+          # and every plugin LICENSE that is Apache must match the root file.
+          python3 - <<'PY' > /tmp/local.txt
+          import re,glob
+          b=lambda t:re.findall(r'```text\n(.*?)\n```',t,re.S)
+          root=b(open('THIRD-PARTY-NOTICES.md').read())
+          for f in sorted(glob.glob('*/THIRD-PARTY-NOTICES.md')):
+              if b(open(f).read())!=root: print(f+": license blocks differ from root notice")
+          rl=open('LICENSE').read()
+          for f in sorted(glob.glob('*/LICENSE')):
+              if 'Apache License' in open(f).read() and open(f).read()!=rl: print(f+": differs from root LICENSE")
+          PY
+          while read -r l; do add "$l"; done < /tmp/local.txt
+
+          # Pinned upstream marketplace SHAs are handled by bump-plugin-shas.yml.
+          if [[ -z "$report" ]]; then echo "No drift."; exit 0; fi
+          printf '%s' "$report"
+          title="Monthly upstream and license check"
+          body=$(printf 'Found by upstream-license-check.yml. Review, re-pin SKILL-SOURCES.md and update notices as needed.\n\n%s' "$report")
+          num=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [[ -n "$num" ]]; then gh issue comment "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
