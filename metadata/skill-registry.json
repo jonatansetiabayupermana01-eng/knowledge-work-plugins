@@ -1232,8 +1232,8 @@
         "references/react-tailwind.md": "9b48abffd0240e7721edaa1526674699fbaaab5838efb5fac0276b7e5efc8e15",
         "references/svelte.md": "f17530d1f2274ef5a8764355c979c992fe5c64a88a03270b69f43099fc117b9b",
         "references/vue.md": "df8f4d1e166e4cca4d01a60f28a1ecf35ce45787669a79008ea0cad1ec709f9f",
-        "scripts/extract-live-url.mjs": "5b25a31a30b6e06930cfdaba648ecd02db3281e0da8f2d79ddd64f9a36602a9a",
-        "tests/extract-live-url.test.mjs": "6344eceb5b0402c25113bfcf052d2a996bd34c02b7029d52131bfea0e248e8c6"
+        "scripts/extract-live-url.mjs": "a1c115f90810069ae091581db846d3a2c7311873e91371d5e2993b96d01d5257",
+        "tests/extract-live-url.test.mjs": "11902fae23986e10e18910f82fc3ac73f4a0af993081a29341a8c24070d8898e"
       }
     },
     {
