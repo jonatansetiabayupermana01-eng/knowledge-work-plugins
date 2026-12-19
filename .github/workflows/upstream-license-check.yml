@@ -3,7 +3,8 @@ name: Upstream and license check
 # Monthly. The skills here are adapted from pinned revisions of ECC and
 # mattpocock/skills (see SKILL-SOURCES.md). This job reports when those
 # upstreams moved past the pin, when an upstream LICENSE text changed
-# against THIRD-PARTY-NOTICES.md, and when local license files drift.
+# against THIRD-PARTY-NOTICES.md, when local license files drift, and when
+# anthropics/knowledge-work-plugins has commits this repo lacks.
 # It only opens or updates one issue. It never edits files.
 
 on:
@@ -21,6 +22,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Compare pins and licenses
         env:
@@ -57,11 +60,21 @@ jobs:
           root=b(open('THIRD-PARTY-NOTICES.md').read())
           for f in sorted(glob.glob('*/THIRD-PARTY-NOTICES.md')):
               if b(open(f).read())!=root: print(f+": license blocks differ from root notice")
-          rl=open('LICENSE').read()
+          rl=open('LICENSE').read()  # root matches upstream, which has extra trailing text
           for f in sorted(glob.glob('*/LICENSE')):
-              if 'Apache License' in open(f).read() and open(f).read()!=rl: print(f+": differs from root LICENSE")
+              s=open(f).read()
+              if 'Apache License' in s and not rl.startswith(s.rstrip()): print(f+": Apache text differs from root LICENSE")
           PY
           while read -r l; do add "$l"; done < /tmp/local.txt
+
+          # The fork itself: commits upstream has that this repo lacks, and LICENSE.
+          if git fetch -q --no-tags https://github.com/anthropics/knowledge-work-plugins main; then
+            n=$(git rev-list --count HEAD..FETCH_HEAD)
+            [[ "$n" == 0 ]] || add "anthropics/knowledge-work-plugins: ${n} upstream commits not in this repo"
+            git diff --quiet HEAD FETCH_HEAD -- LICENSE || add "root LICENSE differs from anthropics/knowledge-work-plugins"
+          else
+            add "could not fetch anthropics/knowledge-work-plugins"
+          fi
 
           # Pinned upstream marketplace SHAs are handled by bump-plugin-shas.yml.
           if [[ -z "$report" ]]; then echo "No drift."; exit 0; fi
