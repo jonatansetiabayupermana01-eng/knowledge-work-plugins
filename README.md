@@ -8,8 +8,8 @@ From the directory containing this README, register the local marketplace and in
 
 ```bash
 claude plugin marketplace add .
-claude plugin install data@jonatan-work-plugins
-claude plugin install engineering@jonatan-work-plugins
+claude plugin install data@knowledge-work-plugins
+claude plugin install engineering@knowledge-work-plugins
 ```
 
 The local installation uses this checkout. For a quick check, request a contract for a paginated API or ask for a baseline comparison with an untouched final test set. Planning is available in productivity. No orchestrator, automatic dispatch, recurring job or background hook is added.
@@ -71,7 +71,7 @@ The [public plugin directory](https://claude.com/plugins/) lists upstream produc
 claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
 
 # Then install a specific plugin
-claude plugin install sales@jonatan-work-plugins
+claude plugin install sales@knowledge-work-plugins
 ```
 
 Once installed, plugins activate automatically. Skills fire when relevant, and slash commands are available in your session (e.g., `/sales:call-prep`, `/data:write-query`).

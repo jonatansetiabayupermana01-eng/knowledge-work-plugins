@@ -8,7 +8,7 @@ This fork adds [machine-learning](skills/machine-learning/SKILL.md) for developm
 
 ```
 claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
-claude plugin install data@jonatan-work-plugins
+claude plugin install data@knowledge-work-plugins
 ```
 
 ## What It Does

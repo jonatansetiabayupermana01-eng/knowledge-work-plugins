@@ -6,7 +6,7 @@ A productivity plugin primarily designed for [Cowork](https://claude.com/product
 
 ```
 claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
-claude plugin install productivity@jonatan-work-plugins
+claude plugin install productivity@knowledge-work-plugins
 ```
 
 ## What It Does
