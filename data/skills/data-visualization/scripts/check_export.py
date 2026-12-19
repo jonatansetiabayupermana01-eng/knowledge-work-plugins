@@ -88,12 +88,32 @@ def text_runs(blocks):
         yield " ".join(parts)
 
 
+def zero_slot_defined(page, font):
+    # Type 3 codes may start at zero. Require an actual drawing for that slot.
+    doc = page.parent
+    for ref, _, kind, base, *_ in page.get_fonts():
+        if kind != "Type3" or base.split("+")[-1] != font:
+            continue
+        differences = doc.xref_get_key(ref, "Encoding/Differences")[1]
+        match = re.match(r"\[\s*0\s*/([\w.-]+)(?=[\s/\]])", differences)
+        if match and match[1] != ".notdef":
+            key = doc.xref_get_key(ref, "CharProcs/" + match[1])
+            if key[0] == "xref" and doc.xref_is_stream(int(key[1].split()[0])):
+                return True
+    return False
+
+
 def missing_glyph(page):
     # Type 42 may retain valid Unicode while drawing .notdef. Type 3 can draw
     # missing characters as named Form XObjects absent from extracted text.
-    if any(gid == 0 and not chr(code).isspace()
-           for span in page.get_texttrace() for code, gid, *_ in span["chars"]):
-        return True
+    for span in page.get_texttrace():
+        # Matplotlib 3.11 can encode readable Unicode with nonzero fallback glyphs.
+        # Inspect drawn spans only. A font listed in page resources may be unused.
+        fallback = re.match(r"^(?:[A-Z]{6}\+)?Last[ _-]?Resort(?:HE)?(?:[- ,]|$)",
+                            span["font"], re.I)
+        visible = [gid for code, gid, *_ in span["chars"] if not chr(code).isspace()]
+        if (visible and fallback) or (0 in visible and not zero_slot_defined(page, span["font"])):
+            return True
     names = [name for _, name, *_ in page.get_xobjects() if ".notdef" in name]
     if names:
         contents = page.read_contents()
@@ -124,6 +144,11 @@ def check(path, size=None, pages=None, expected=(), allow_empty=False):
         with pymupdf.open(path) as doc:
             if not doc.is_pdf or doc.needs_pass or not doc.page_count:
                 raise ValueError("Expected a readable, nonempty PDF")
+            # New exports use standard Keywords. v4.4 wrote a custom Info key.
+            empty = (doc.metadata.get("keywords") == "DataStatus=empty" or
+                     doc.xref_get_key(-1, "Info/DataStatus") == ("string", "empty"))
+            if empty and not allow_empty:
+                errors.append("No-data placeholder")
             for page in doc:
                 dimensions.append([round(page.rect.width, 2), round(page.rect.height, 2)])
                 blocks = [b for b in page.get_text("blocks", flags=pymupdf.TEXTFLAGS_TEXT, sort=True)
@@ -157,7 +182,7 @@ def main():
     parser.add_argument("--size", type=float, nargs=2, help="width height in PNG pixels or PDF points")
     parser.add_argument("--pages", type=int)
     parser.add_argument("--expect", action="append", default=[], help="expected phrase in adjacent PDF text blocks on one page. Use --expect=-10%% for negative values")
-    parser.add_argument("--allow-empty", action="store_true", help="permit marked no-data PNGs")
+    parser.add_argument("--allow-empty", action="store_true", help="permit marked no-data PNGs and PDFs")
     args = parser.parse_args()
     try:
         result = check(args.file, args.size, args.pages, args.expect, args.allow_empty)
