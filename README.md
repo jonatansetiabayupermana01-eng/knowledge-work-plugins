@@ -1,11 +1,38 @@
-# Knowledge Work Plugins
+# Jonatan Work Plugins
 
-> [!IMPORTANT]
-> **This repository only hosts Anthropic's own plugins.** `.claude-plugin/marketplace.json` is not the list of all Claude plugins. Find plugins at [claude.ai/plugins](https://claude.ai/plugins) and submit yours at [claude.ai/directory/manage](https://claude.ai/directory/manage). Pull requests here are not actively maintained.
+Community fork of [Anthropic Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins). This edition integrates selected skills from Matt Pocock and ECC and the owner's Data updates. [Sources](SKILL-SOURCES.md) · [Changes](CHANGELOG.md) · [Credits](THIRD-PARTY-NOTICES.md) · [Checks](evaluations/README.md)
 
-Plugins that turn Claude into a specialist for your role, team, and company. Built for [Claude Cowork](https://claude.com/product/cowork), also compatible with [Claude Code](https://claude.com/product/claude-code).
+## Install from this directory
 
-## Why Plugins
+From the directory containing this README, register the local marketplace and install only the plugins you need.
+
+```bash
+claude plugin marketplace add .
+claude plugin install data@knowledge-work-plugins
+claude plugin install engineering@knowledge-work-plugins
+```
+
+The local installation uses this checkout. For a quick check, request a contract for a paginated API or ask for a baseline comparison with an untouched final test set. Planning is available in productivity. No orchestrator, automatic dispatch, recurring job or background hook is added.
+
+## Plugins changed by this edition
+
+| Plugin | Skills | New | Updated |
+|---|---:|---:|---:|
+| [cowork-plugin-management](cowork-plugin-management/README.md) | 3 | 1 | 1 |
+| [data](data/README.md) | 14 | 2 | 4 |
+| [design](design/README.md) | 9 | 2 | 1 |
+| [engineering](engineering/README.md) | 17 | 7 | 6 |
+| [enterprise-search](enterprise-search/README.md) | 5 | 0 | 2 |
+| [product-management](product-management/README.md) | 9 | 1 | 2 |
+| [productivity](productivity/README.md) | 9 | 5 | 0 |
+| [academic-research](academic-research/README.md) | 3 | 3 | 0 |
+| [ai-engineering](ai-engineering/README.md) | 3 | 3 | 0 |
+| [infrastructure](infrastructure/README.md) | 7 | 7 | 0 |
+| [multimedia](multimedia/README.md) | 4 | 4 | 0 |
+| [security](security/README.md) | 3 | 3 | 0 |
+
+## Original collection
+
 
 Cowork lets you set the goal and Claude delivers finished, professional work. Plugins let you go further: tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows, and what slash commands to expose — so your team gets better and more consistent outcomes.
 
@@ -13,7 +40,7 @@ Each plugin bundles the skills, connectors, slash commands, and sub-agents for a
 
 ## Plugin Marketplace
 
-We're open-sourcing 11 plugins built and inspired by our own work:
+The original Anthropic collection included these eleven plugins.
 
 | Plugin | How it helps | Connectors |
 |--------|-------------|------------|
@@ -31,17 +58,17 @@ We're open-sourcing 11 plugins built and inspired by our own work:
 
 Install these directly from Cowork, browse the full collection here on GitHub, or build your own.
 
-## Getting Started
+## Hosted installation after merging this fork
 
 ### Cowork
 
-Install plugins from [claude.com/plugins](https://claude.com/plugins/).
+The [public plugin directory](https://claude.com/plugins/) lists upstream products. To test these changes use this checkout.
 
 ### Claude Code
 
 ```bash
 # Add the marketplace first
-claude plugin marketplace add anthropics/knowledge-work-plugins
+claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
 
 # Then install a specific plugin
 claude plugin install sales@knowledge-work-plugins
@@ -65,7 +92,7 @@ plugin-name/
 - **Commands** are explicit actions you trigger (e.g., `/finance:reconciliation`, `/product-management:write-spec`).
 - **Connectors** wire Claude to the external tools your role depends on — CRMs, project trackers, data warehouses, design tools, and more — via [MCP servers](https://modelcontextprotocol.io/).
 
-Every component is file-based — markdown and JSON, no code, no infrastructure, no build steps.
+Some plugins include optional scripts. Review dependencies before running them.
 
 ## Making Them Yours
 

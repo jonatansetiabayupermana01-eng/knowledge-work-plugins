@@ -185,7 +185,7 @@ Do NOT ask for clarification when:
 When a source is unavailable or returns no results:
 
 1. **Source unavailable**: Skip it, search remaining sources, note the gap
-2. **No results from a source**: Try broader query terms, remove date filters, try alternate keywords
+2. **No results from a source**: Try alternate keywords and relax only inferred filters
 3. **All sources return nothing**: Suggest query modifications to the user
 4. **Rate limited**: Note the limitation, return results from other sources, suggest retrying later
 
@@ -199,7 +199,7 @@ Broader:  "database migration"
 Broadest: "migration"
 ```
 
-Remove constraints in this order:
+Keep every explicit constraint, including the original time range. Treat the example above as keyword variants only. Relax inferred constraints in this order:
 1. Date filters (search all time)
 2. Source/location filters
 3. Less important keywords
@@ -207,7 +207,7 @@ Remove constraints in this order:
 
 ## Parallel Execution
 
-Always execute searches across sources in parallel, never sequentially. The total search time should be roughly equal to the slowest single source, not the sum of all sources.
+Run independent searches in parallel within each round. Use later rounds only for new evidence about unresolved claims. A chat reference to a release ticket can establish that a change was proposed. Check the ticket for the final decision only when the ticket is in scope. Stop on sufficient evidence, no new lead or three rounds total. Report any remaining uncertainty.
 
 ```
 [User query]
@@ -218,5 +218,5 @@ Always execute searches across sources in parallel, never sequentially. The tota
      ↓
 [Merge + Rank + Deduplicate]
      ↓
-[Synthesized answer]
+[Check for unresolved claims before answering]
 ```

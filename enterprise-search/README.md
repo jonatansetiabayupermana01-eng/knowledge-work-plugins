@@ -136,7 +136,7 @@ Result: "Based on message history and doc authorship,
 
 ```bash
 # 1. Install
-claude plugin marketplace add anthropics/knowledge-work-plugins
+claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
 claude plugin install enterprise-search@knowledge-work-plugins
 
 # 2. Search across everything
@@ -155,3 +155,10 @@ The more sources you connect via MCP, the more complete your search results. Sta
 Knowledge workers spend hours every week hunting for information scattered across tools. The answer exists somewhere — in a Slack thread, an email chain, a doc, a wiki page — but finding it means searching each tool individually, cross-referencing results, and hoping you checked the right place.
 
 Enterprise Search treats all your tools as one searchable knowledge base. One query, all sources, synthesized results. Your company's knowledge shouldn't be locked in silos. Search everything at once.
+
+## Changes in this fork
+
+- **[search](skills/search/SKILL.md)** (extended) — Search across all connected sources in one query. Trigger with "find that doc about...", "what did we decide on...", "where was the conversation about...", or when looking for a decision, document, or discussion that could live in chat, email, cloud storage, or a project tracker.
+- **[search-strategy](skills/search-strategy/SKILL.md)** (extended) — Query decomposition and multi-source search orchestration. Breaks natural language questions into targeted searches per source, translates queries into source-specific syntax, ranks results by relevance, and handles ambiguity and fallback strategies.
+
+See [source credits](THIRD-PARTY-NOTICES.md).

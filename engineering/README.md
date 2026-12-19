@@ -5,7 +5,7 @@ A software engineering plugin primarily designed for [Cowork](https://claude.com
 ## Installation
 
 ```bash
-claude plugin marketplace add anthropics/knowledge-work-plugins
+claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
 claude plugin install engineering@knowledge-work-plugins
 ```
 
@@ -134,3 +134,21 @@ Create a local settings file at `engineering/.claude/settings.local.json` to per
 ```
 
 The plugin will ask you for this information interactively if it's not configured.
+
+## Changes in this fork
+
+- **[api-design](skills/api-design/SKILL.md)** (adapted) — Design REST endpoints, HTTP semantics, pagination, filtering, retries and error responses. Use for concrete API choices. Use contract-first when the central question is whether independent consumers and providers agree.
+- **[architecture](skills/architecture/SKILL.md)** (extended) — Create or evaluate an architecture decision record (ADR). Use when choosing between technologies (e.g., Kafka vs SQS), documenting a design decision with trade-offs and consequences, reviewing a system design proposal, or designing a new component from requirements and constraints.
+- **[benchmark](skills/benchmark/SKILL.md)** (adapted) — Measure web page performance, HTTP latency or build and test duration before and after a change. Use to investigate a software performance regression. Excludes agent and model evaluation.
+- **[code-review](skills/code-review/SKILL.md)** (extended) — Review code changes for security, performance, and correctness. Trigger with a PR URL or diff, "review this before I merge", "is this code safe?", or when checking a change for N+1 queries, injection risks, missing edge cases, or error handling gaps.
+- **[contract-first](skills/contract-first/SKILL.md)** (adapted) — Align independently deployed API or event consumers and providers using a versioned schema, compatible fixtures and contract tests. Use for payload drift, incompatible generated clients or shared schema changes.
+- **[database-migrations](skills/database-migrations/SKILL.md)** (adapted) — Plan or implement database schema changes, data backfills and index rollouts. Use for migration order, mixed application versions, lock risks, recovery and post-migration validation.
+- **[debug](skills/debug/SKILL.md)** (extended) — Structured debugging session — reproduce, isolate, diagnose, and fix. Trigger with an error message or stack trace, "this works in staging but not prod", "something broke after the deploy", or when behavior diverges from expected and the cause isn't obvious.
+- **[deploy-checklist](skills/deploy-checklist/SKILL.md)** (extended) — Pre-deployment verification checklist. Use when about to ship a release, deploying a change with database migrations or feature flags, verifying CI status and approvals before going to production, or documenting rollback triggers ahead of time.
+- **[mcp-server-patterns](skills/mcp-server-patterns/SKILL.md)** (adapted) — Design, implement or debug a Model Context Protocol server. Use for tool registration, resources, prompts, transport selection, schema validation and client compatibility.
+- **[prototype](skills/prototype/SKILL.md)** (adapted) — Build a disposable interactive experiment to answer a specific question about business logic, state transitions or a UI layout. Use when someone wants to try alternatives before committing to production code.
+- **[python-testing](skills/python-testing/SKILL.md)** (adapted) — Write, run or troubleshoot Python tests with pytest fixtures, parametrization, exception checks and mocks. Use testing-strategy for a general testing plan across components.
+- **[system-design](skills/system-design/SKILL.md)** (extended) — Design systems, services, and architectures. Trigger with "design a system for", "how should we architect", "system design for", "what's the right architecture for", or when the user needs help with cross-service contracts, data modeling, or service boundaries. Use api-design for individual REST endpoints.
+- **[testing-strategy](skills/testing-strategy/SKILL.md)** (extended) — Design test strategies and test plans, including test-driven development (TDD). Trigger with "how should we test", "test strategy for", "write tests for", "test plan", "what tests do we need", or when the user needs help with testing approaches, coverage, or test architecture.
+
+See [source credits](THIRD-PARTY-NOTICES.md).

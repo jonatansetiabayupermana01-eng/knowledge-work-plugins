@@ -1,6 +1,6 @@
 ---
 name: accessibility-review
-description: Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with "audit accessibility", "check a11y", "is this accessible?", or when reviewing a design for color contrast, keyboard navigation, touch target size, or screen reader behavior before handoff.
+description: Run an accessibility review for WCAG 2.1 or 2.2 AA on a design or page, or inspect native mobile interactions. Trigger with "audit accessibility", "check a11y", "is this accessible?", or when reviewing a design for color contrast, keyboard navigation, touch target size, or screen reader behavior before handoff.
 argument-hint: "<Figma URL, URL, or description>"
 ---
 
@@ -8,7 +8,7 @@ argument-hint: "<Figma URL, URL, or description>"
 
 > If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
 
-Audit a design or page for WCAG 2.1 AA accessibility compliance.
+Use the requested standard and platform. For a web review with no specified target, retain WCAG 2.1 AA as the default and state that assumption. Identify which checks can be observed from the provided artifact. A mockup alone cannot establish runtime behavior or conformance.
 
 ## Usage
 
@@ -30,7 +30,7 @@ Audit for accessibility: @$1
 - **2.1.1** All functionality available via keyboard
 - **2.4.3** Logical focus order
 - **2.4.7** Visible focus indicator
-- **2.5.5** Touch target >= 44x44 CSS pixels
+- **2.5.5** The enhanced target of 44 by 44 CSS pixels is an AAA criterion with exceptions. Report it separately from AA findings.
 
 ### Understandable
 - **3.2.1** Predictable on focus (no unexpected changes)
@@ -39,6 +39,19 @@ Audit for accessibility: @$1
 
 ### Robust
 - **4.1.2** Name, role, value for all UI components
+
+## Additional checks for WCAG 2.2 AA
+
+Consult the [W3C changes and exceptions](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/) for the full criteria. Include applicable Level A checks. These are focused prompts for the review.
+
+- **2.4.11** Tab past sticky panels. Check that authored overlays do not completely hide the focused component.
+- **2.5.7** Verify a single-pointer alternative to dragging where required.
+- **2.5.8** Check a minimum of 24 by 24 CSS pixels or a valid exception such as sufficient spacing. Record why any exception applies.
+- **3.2.6** Compare the relative order of recurring help options across pages.
+- **3.3.7** Check whether previously supplied data can be reused in the same process.
+- **3.3.8** Test password manager support, paste and alternative authentication methods. Check exceptions before classifying a failure.
+
+For native apps, use [WCAG2ICT](https://www.w3.org/TR/wcag2ict-22/) as informative guidance. Test accessible names, roles, state changes and non-gesture alternatives with VoiceOver on iOS or TalkBack on Android. Record device and platform units. Avoid applying CSS pixel measurements directly to native controls. Mark untested behavior as unverified.
 
 ## Common Issues
 
@@ -53,7 +66,7 @@ Audit for accessibility: @$1
 
 ## Testing Approach
 
-1. Automated scan (catches ~30% of issues)
+1. Automated scan where available, followed by manual checks
 2. Keyboard-only navigation
 3. Screen reader testing (VoiceOver, NVDA)
 4. Color contrast verification
@@ -63,7 +76,7 @@ Audit for accessibility: @$1
 
 ```markdown
 ## Accessibility Audit: [Design/Page Name]
-**Standard:** WCAG 2.1 AA | **Date:** [Date]
+**Standard:** [Version and level or platform guidance] | **Date:** [Date]
 
 ### Summary
 **Issues found:** [X] | **Critical:** [X] | **Major:** [X] | **Minor:** [X]

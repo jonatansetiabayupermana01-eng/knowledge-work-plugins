@@ -5,7 +5,7 @@ A design productivity plugin primarily designed for [Cowork](https://claude.com/
 ## Installation
 
 ```bash
-claude plugin marketplace add anthropics/knowledge-work-plugins
+claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
 claude plugin install design@knowledge-work-plugins
 ```
 
@@ -115,3 +115,11 @@ Connect your tools for a richer experience:
 | **Product analytics** | Amplitude, Mixpanel | Usage data for research synthesis and design decisions |
 
 See [CONNECTORS.md](CONNECTORS.md) for the full list of supported integrations.
+
+## Changes in this fork
+
+- **[accessibility-review](skills/accessibility-review/SKILL.md)** (extended) — Run an accessibility review for WCAG 2.1 or 2.2 AA on a design or page, or inspect native mobile interactions. Trigger with "audit accessibility", "check a11y", "is this accessible?", or when reviewing a design for color contrast, keyboard navigation, touch target size, or screen reader behavior before handoff.
+- **[frontend-design-direction](skills/frontend-design-direction/SKILL.md)** (adapted) — Choose a visual direction for a web page, application, or dashboard before implementation or redesign. Use when deciding hierarchy, density, typography, and interaction priorities for a specific audience.
+- **[motion-design](skills/motion-design/SKILL.md)** (adapted) — Design or implement web interface motion for state changes, transitions, dragging, and gestures. Use for component animation, reduced motion, or React interaction behavior. Excludes editing video and producing standalone animation.
+
+See [source credits](THIRD-PARTY-NOTICES.md).

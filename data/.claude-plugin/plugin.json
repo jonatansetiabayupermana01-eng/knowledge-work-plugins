@@ -1,6 +1,6 @@
 {
   "name": "data",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Write SQL, explore data and build charts or dashboards. Use machine-learning to train and compare models, and validate-model to audit leakage, overfitting and evaluation results.",
   "author": {
     "name": "Anthropic"

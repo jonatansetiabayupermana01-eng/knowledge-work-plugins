@@ -41,6 +41,14 @@ If no specific file or URL is provided, ask what to review.
 └─────────────────────────────────────────────────────────────────┘
 ```
 
+## Trace the change
+
+For a branch review, establish the base, head and diff from their common ancestor. State the scope when only a snippet is available. Check the requested behavior separately from repository standards. Mark missing specifications as unverified.
+
+For a shared interface, follow a real caller and check affected tests, data migrations, deployment order and compatibility. Compare the proposed scope with the actual diff. For each finding give the location, triggering input, likely consequence and a way to verify. Separate pre-existing problems and personal preferences from regressions introduced here.
+
+Use the [PostgreSQL checks](references/postgres-patterns.md) for affected SQL and the [Python checks](references/python-patterns.md) for Python changes.
+
 ## Review Dimensions
 
 ### Security
