@@ -1500,6 +1500,32 @@
       "source": "./security",
       "description": "Review application safeguards, agent permissions and MCP dependencies defensively.",
       "displayName": "Security"
+    },
+    {
+      "name": "impeccable",
+      "displayName": "Impeccable",
+      "description": "Design fluency for frontend work: one skill with commands such as polish, audit and critique, plus anti-pattern detection. Third-party plugin by Paul Bakaus (Apache-2.0).",
+      "category": "design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin",
+        "ref": "main",
+        "sha": "46fe6de8d5e75961bf8c950f2b6126ca9044c7a6"
+      },
+      "homepage": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "name": "taste-skill",
+      "displayName": "Taste Skill",
+      "description": "Design and review original websites, landing pages, portfolios and web dashboards, with one design direction drawn from the brief and a local browser check. Third-party plugin by Leonxlnx (MIT).",
+      "category": "design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Leonxlnx/taste-skill.git",
+        "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+      },
+      "homepage": "https://github.com/Leonxlnx/taste-skill"
     }
   ]
 }
