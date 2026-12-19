@@ -30,9 +30,9 @@ Plan a sprint by scoping work, estimating capacity, and setting clear goals.
 │  ✓ Generate sprint plan document                                │
 ├─────────────────────────────────────────────────────────────────┤
 │  SUPERCHARGED (when you connect your tools)                      │
-│  + Project tracker: Pull backlog, create sprint, assign items   │
+│  + Project tracker: Pull backlog and draft assignments          │
 │  + Calendar: Account for PTO and meetings in capacity           │
-│  + Chat: Share sprint plan with the team                        │
+│  + Chat: Draft the team update                                  │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -43,6 +43,14 @@ Plan a sprint by scoping work, estimating capacity, and setting clear goals.
 - **Backlog**: What's prioritized? (Pull from tracker, paste, or describe)
 - **Carryover**: Anything unfinished from last sprint?
 - **Dependencies**: Anything blocked on other teams?
+
+Use details already provided. Keep capacity and load in the same unit. If estimates are missing or capacity is zero, flag the gap and leave utilization undefined. Create a sprint, assign work or share the plan only when the user requests that action.
+
+## Turning a specification into backlog items
+
+Break the work into independently demonstrable outcomes. Give each item a local ID, acceptance check and actual blockers. An initial export could deliver fixed columns to authorized users. A later item could add column selection. Check for missing dependencies and cycles before allocating capacity.
+
+For an incompatible migration, introduce a compatible transition, move consumers in batches and retire the old form only after verifying every affected consumer. Keep proposed assignments and tickets in the draft unless the user requests changes to the tracker.
 
 ## Output
 
@@ -58,11 +66,11 @@ Plan a sprint by scoping work, estimating capacity, and setting clear goals.
 | **Total** | **[X]** | **[X] points** | |
 
 ### Sprint Backlog
-| Priority | Item | Estimate | Owner | Dependencies |
-|----------|------|----------|-------|--------------|
-| P0 | [Must ship] | [X] pts | [Person] | [None / Blocked by X] |
-| P1 | [Should ship] | [X] pts | [Person] | [None] |
-| P2 | [Stretch] | [X] pts | [Person] | [None] |
+| ID | Priority | Item | Estimate | Owner | Blocked by | Acceptance check |
+|----|----------|------|----------|-------|------------|------------------|
+| S1 | P0 | [Must ship] | [X] pts | [Person] | None | [Result] |
+| S2 | P1 | [Should ship] | [X] pts | [Person] | S1 | [Result] |
+| S3 | P2 | [Stretch] | [X] pts | [Person] | None | [Result] |
 
 ### Planned Capacity: [X] points | Sprint Load: [X] points ([X]% of capacity)
 
@@ -88,7 +96,7 @@ Plan a sprint by scoping work, estimating capacity, and setting clear goals.
 
 ## Tips
 
-1. **Leave buffer** — Plan to 70-80% capacity. You will get interrupts.
+1. **Leave buffer** — Use the team’s observed interruption rate or label 70–80% utilization as a planning assumption. Avoid deducting the same interruption twice.
 2. **One clear sprint goal** — If you can't state it in one sentence, the sprint is unfocused.
 3. **Identify stretch items** — Know what to cut if things take longer than expected.
 4. **Carry over honestly** — If something didn't ship, understand why before re-committing.

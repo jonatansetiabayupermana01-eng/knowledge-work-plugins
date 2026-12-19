@@ -24,7 +24,7 @@ Reuse the audience, purpose, definitions, periods and filters in the conversatio
 
 For every level, attach any SQL used in a separate code block or file. Keep code out of reader-facing copy. Explain consequences to managers and fixes to engineers. Preserve counterevidence and uncertainty. For decisions, explain what could change the recommendation. Drop irrelevant context and repetition.
 
-For slides, sequence the question, comparison, exception and decision. Label each slide based on simulated data as “Simulated” in the reader's language. Check titles alone and keep scales stable. Clear stale dashboard claims and block exports while loading, empty or failed.
+For slides, sequence the question, comparison, exception and decision. Label each slide based on simulated data as “Simulated” in the reader's language. Check titles alone and keep scales stable.
 
 For prose alone, stop here. When a visual clarifies a comparison, use [create-viz](../create-viz/SKILL.md) to render it.
 

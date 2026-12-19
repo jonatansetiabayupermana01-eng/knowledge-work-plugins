@@ -5,8 +5,8 @@ A software engineering plugin primarily designed for [Cowork](https://claude.com
 ## Installation
 
 ```bash
-claude plugin marketplace add anthropics/knowledge-work-plugins
-claude plugin install engineering@knowledge-work-plugins
+claude plugin marketplace add .
+claude plugin install engineering@jonatan-work-plugins
 ```
 
 ## Commands
@@ -16,10 +16,10 @@ Explicit workflows you invoke with a slash command:
 | Command | Description |
 |---|---|
 | `/standup` | Generate a standup update from your recent activity — commits, PRs, tickets, and chat |
-| `/review` | Review code changes — security, performance, style, and correctness |
+| `/code-review` | Review code changes — security, performance, style, and correctness |
 | `/debug` | Structured debugging session — reproduce, isolate, diagnose, and fix |
 | `/architecture` | Create or evaluate architecture decisions — ADR format with trade-off analysis |
-| `/incident` | Run an incident response workflow — triage, communicate, mitigate, and write postmortem |
+| `/incident-response` | Run an incident response workflow — triage, communicate, mitigate, and write postmortem |
 | `/deploy-checklist` | Pre-deployment checklist — verify tests, review changes, check dependencies, confirm rollback plan |
 
 All commands work **standalone** (paste code, describe your system, upload files) and get **supercharged** with MCP connectors.
@@ -50,7 +50,7 @@ If your tools are connected, I'll pull your recent commits, PR activity, and tic
 ### Code Review
 
 ```
-/review https://github.com/org/repo/pull/123
+/code-review https://github.com/org/repo/pull/123
 ```
 
 Share a PR link, paste a diff, or point to files. Get a structured review covering security, performance, correctness, and style.
@@ -74,7 +74,7 @@ Get a structured ADR with options analysis, trade-offs, and a recommendation.
 ### Incident Response
 
 ```
-/incident The payments service is returning 503s
+/incident-response The payments service is returning 503s
 ```
 
 Start an incident workflow: triage severity, draft communications, track timeline, and generate a postmortem when resolved.
@@ -134,3 +134,27 @@ Create a local settings file at `engineering/.claude/settings.local.json` to per
 ```
 
 The plugin will ask you for this information interactively if it's not configured.
+
+## Skill guide
+
+| Skill | When to use it |
+|---|---|
+| [api-design](skills/api-design/SKILL.md) | Design REST endpoints, HTTP semantics, pagination, filtering, retries and error responses. |
+| [architecture](skills/architecture/SKILL.md) | Create or evaluate an architecture decision record (ADR). |
+| [benchmark](skills/benchmark/SKILL.md) | Measure web page performance, HTTP latency or build and test duration before and after a change. |
+| [code-review](skills/code-review/SKILL.md) | Review code changes for security, performance, and correctness. |
+| [contract-first](skills/contract-first/SKILL.md) | Align independently deployed API or event consumers and providers using a versioned schema, compatible fixtures and contract tests. |
+| [database-migrations](skills/database-migrations/SKILL.md) | Plan or implement database schema changes, data backfills and index rollouts. |
+| [debug](skills/debug/SKILL.md) | Structured debugging session — reproduce, isolate, diagnose, and fix. |
+| [deploy-checklist](skills/deploy-checklist/SKILL.md) | Pre-deployment verification checklist. |
+| [documentation](skills/documentation/SKILL.md) | Write and maintain technical documentation. |
+| [incident-response](skills/incident-response/SKILL.md) | Run an incident response workflow — triage, communicate, and write postmortem. |
+| [mcp-server-patterns](skills/mcp-server-patterns/SKILL.md) | Design, implement or debug a Model Context Protocol server. |
+| [prototype](skills/prototype/SKILL.md) | Build a disposable interactive experiment to answer a specific question about business logic, state transitions or a UI layout. |
+| [python-testing](skills/python-testing/SKILL.md) | Write, run or troubleshoot Python tests with pytest fixtures, parametrization, exception checks and mocks. |
+| [standup](skills/standup/SKILL.md) | Generate a standup update from recent activity. |
+| [system-design](skills/system-design/SKILL.md) | Design systems, services, and architectures. |
+| [tech-debt](skills/tech-debt/SKILL.md) | Identify, categorize, and prioritize technical debt. |
+| [testing-strategy](skills/testing-strategy/SKILL.md) | Design test strategies and test plans, including test-driven development (TDD). |
+
+See [source credits](THIRD-PARTY-NOTICES.md).

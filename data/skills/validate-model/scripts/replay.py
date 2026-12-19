@@ -1,5 +1,6 @@
 """Check recorded folds and scores without fitting or deserializing a model."""
 import argparse
+import csv
 import hashlib
 import json
 import math
@@ -14,6 +15,20 @@ import pandas as pd
 def check(condition, reason):
     if not condition:
         raise ValueError(reason)
+
+
+def validate_csv(path):
+    """Reject shifted fields independently of the recorded file hash."""
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        records = csv.reader(stream, strict=True)
+        try:
+            header = next(records, [])
+            check(header and all(header) and len(header) == len(set(header)), "Check blank or duplicate headers.")
+            for row in records:
+                if row:
+                    check(len(row) == len(header), f"Wrong CSV field count near line {records.line_num}.")
+        except csv.Error as exc:
+            raise ValueError(f"Malformed CSV near line {records.line_num}: {exc}") from exc
 
 
 def number(x):
@@ -68,6 +83,7 @@ def replay(csv, report):
     if legacy:
         notes.append("Legacy policy: fixed global classes, highest mean utility and no training-gap evidence.")
     check(e["csv_sha256"] == hashlib.sha256(csv.read_bytes()).hexdigest(), "Source CSV hash mismatch.")
+    validate_csv(csv)
     data = pd.read_csv(csv, dtype={c: str for c in (e["target"], e["time"], e["group"]) if c is not None})
     n = len(data)
     check(e["rows"] == n, "Wrong row count.")
@@ -86,7 +102,7 @@ def replay(csv, report):
     numeric_y = pd.to_numeric(y, errors="coerce")
     if numeric_y.notna().all():
         for c in e["features"]:
-            check(not pd.to_numeric(data[c], errors="coerce").astype(float).equals(numeric_y.astype(float)),
+            check(not pd.to_numeric(data[c], errors="coerce").eq(numeric_y).all(),
                   "Numeric feature duplicates target.")
     if classification:
         validate_keys(y, "class label")
@@ -97,6 +113,7 @@ def replay(csv, report):
         check(all(map(math.isfinite, y)), "Nonfinite label.")
 
     if not legacy:
+        check(type(e.get("seed")) is int and 0 <= e["seed"] < 2**32, "Invalid seed.")
         margin, allow = e["min_gain"], e["allow_repeats"]
         check(number(margin) and margin >= 0, "Invalid practical gain.")
         check(type(allow) is bool and not (allow and (time or group)), "Invalid repeat override.")
@@ -108,6 +125,10 @@ def replay(csv, report):
         for col in e["features"]:
             kind = "numeric" if col in data.select_dtypes(include="number") else "categorical"
             check(types[col]["as"] == kind, f"{col}: feature treatment changed.")
+            # pandas 3 infers str for text columns previously read as object.
+            recorded, current = types[col].get("dtype"), str(data[col].dtype)
+            check(recorded == current or (recorded in ("object", "str") and current in ("object", "str")),
+                  f"{col}: feature dtype changed from {recorded} to {current}.")
     if not group and not time:
         copies = int(pd.concat([data[e["features"]], y], axis=1).duplicated().sum())
         if copies:

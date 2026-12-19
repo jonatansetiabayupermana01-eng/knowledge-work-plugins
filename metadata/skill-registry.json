@@ -1,0 +1,1159 @@
+{
+  "base_commit": "0a5c5c05677c70c3add9caa817c2514121769417",
+  "date": "2026-12-19",
+  "scope": [
+    "cowork-plugin-management",
+    "data",
+    "design",
+    "engineering",
+    "enterprise-search",
+    "product-management",
+    "productivity",
+    "academic-research",
+    "ai-engineering",
+    "infrastructure",
+    "multimedia",
+    "security"
+  ],
+  "skills": [
+    {
+      "skill": "cowork-plugin-management/cowork-plugin-customizer",
+      "status": "unchanged",
+      "path": "cowork-plugin-management/skills/cowork-plugin-customizer/SKILL.md",
+      "source_urls": [],
+      "sha256": "d7a9455692f26479806b837aef09d4711b74f82b6e32ef304a5c33ae8feb441f",
+      "base_sha256": "d7a9455692f26479806b837aef09d4711b74f82b6e32ef304a5c33ae8feb441f",
+      "files": {
+        "LICENSE.txt": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "SKILL.md": "d7a9455692f26479806b837aef09d4711b74f82b6e32ef304a5c33ae8feb441f",
+        "examples/customized-mcp.json": "1a04cd378d4e1266b05f1e42b2655592a5fdad47ca189aca169da9a05fcda721",
+        "references/mcp-servers.md": "d373337fe74fc77a2d0f648819c05aa9988e53eba53ad55edadec47bd8a451a1",
+        "references/search-strategies.md": "66a53f10aac4738b8fd091de6054145511f8416e8633627f8a5a4dd9250f355a"
+      }
+    },
+    {
+      "skill": "cowork-plugin-management/create-cowork-plugin",
+      "status": "extended",
+      "path": "cowork-plugin-management/skills/create-cowork-plugin/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/skill-host-compat/SKILL.md"
+      ],
+      "sha256": "9e9b71e8bc0787ab33f26a791046c423935c2ee911c47fada3ff53afed64597d",
+      "base_sha256": "4769717426502a5517ae9d512095b49c223cccb0223e20268dfa6a44ef18ab94",
+      "files": {
+        "SKILL.md": "9e9b71e8bc0787ab33f26a791046c423935c2ee911c47fada3ff53afed64597d",
+        "references/component-schemas.md": "730109622d18337565504557086632ed08c877e766bcf11fa507a5929d50d0c6",
+        "references/example-plugins.md": "b7da48c779986eaec9a9d97e8b49654452b85d7b3874fb968fd03826e09ec52e"
+      }
+    },
+    {
+      "skill": "cowork-plugin-management/writing-for-agents",
+      "status": "adapted",
+      "path": "cowork-plugin-management/skills/writing-for-agents/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/writing-for-agents/SKILL.md"
+      ],
+      "sha256": "5dbea0ea140119b0a8cb96fa108d47a2de955ff0b07507cb03861d368abee07f",
+      "base_sha256": null,
+      "files": {
+        "SKILL-MECHANICS.md": "d2ea08d6f2393676af8923f78822dea4f15e05ed6966b409dc71fe478bb66b1c",
+        "SKILL.md": "5dbea0ea140119b0a8cb96fa108d47a2de955ff0b07507cb03861d368abee07f"
+      }
+    },
+    {
+      "skill": "data/analyze",
+      "status": "restored",
+      "path": "data/skills/analyze/SKILL.md",
+      "source_urls": [],
+      "sha256": "24e691913360dda97b3d42376de46ef9fcc819b72b6cad41603a1292b9f2eafb",
+      "base_sha256": "ff19e62ae445e9d9baad55328cc31cce0159e185b2dff439cac997f1156e541d",
+      "archive": "data-integrated-v4.4.1.zip",
+      "archive_sha256": "a07a7eb2e99f9a35fcef9df8a2943a8f09796c8b7650b98c00f1fa47c0c6d3dd",
+      "files": {
+        "SKILL.md": "24e691913360dda97b3d42376de46ef9fcc819b72b6cad41603a1292b9f2eafb"
+      }
+    },
+    {
+      "skill": "data/build-dashboard",
+      "status": "unchanged",
+      "path": "data/skills/build-dashboard/SKILL.md",
+      "source_urls": [],
+      "sha256": "6f23faa0b266820a23096f76df9d83e6b67597af4fc8c3306b4eba7e9f409f99",
+      "base_sha256": "6f23faa0b266820a23096f76df9d83e6b67597af4fc8c3306b4eba7e9f409f99",
+      "files": {
+        "SKILL.md": "6f23faa0b266820a23096f76df9d83e6b67597af4fc8c3306b4eba7e9f409f99"
+      }
+    },
+    {
+      "skill": "data/create-viz",
+      "status": "unchanged",
+      "path": "data/skills/create-viz/SKILL.md",
+      "source_urls": [],
+      "sha256": "8226c8a306f4b41a5751f2eac6c7346bedfe62fde0e48bada1d9835b24ee09d3",
+      "base_sha256": "8226c8a306f4b41a5751f2eac6c7346bedfe62fde0e48bada1d9835b24ee09d3",
+      "files": {
+        "SKILL.md": "8226c8a306f4b41a5751f2eac6c7346bedfe62fde0e48bada1d9835b24ee09d3"
+      }
+    },
+    {
+      "skill": "data/data-context-extractor",
+      "status": "unchanged",
+      "path": "data/skills/data-context-extractor/SKILL.md",
+      "source_urls": [],
+      "sha256": "6d05dec52ac3667b551898b9eb943f5ee08141bc8d2fabb69a8e39bb9ce7c754",
+      "base_sha256": "6d05dec52ac3667b551898b9eb943f5ee08141bc8d2fabb69a8e39bb9ce7c754",
+      "files": {
+        "SKILL.md": "6d05dec52ac3667b551898b9eb943f5ee08141bc8d2fabb69a8e39bb9ce7c754",
+        "references/domain-template.md": "ad5658dba15bf15faae05ade116cdb9bc5c7cac2057a3dbd56a52556bf25faba",
+        "references/example-output.md": "b19e188ed03d9417ff1136187944a6f9125c7da40b6ecb22abe096edd985932e",
+        "references/skill-template.md": "0ceedd25de9a1e278832fc84e6124334af1bc6eaf7e4d3a29f31c23451cb3a71",
+        "references/sql-dialects.md": "a62f61bf64699f7919f4360cce7255794522406c36689069c78c95796fce0ba0",
+        "scripts/package_data_skill.py": "1fd4e914fef3d1e92f2af075447278b003b99d62448008543eb2e041efec5b05"
+      }
+    },
+    {
+      "skill": "data/data-visualization",
+      "status": "restored",
+      "path": "data/skills/data-visualization/SKILL.md",
+      "source_urls": [],
+      "sha256": "c4e493bd4b081db4a1485c9e77180ed81a9df42dd00552b5cd0a40c39bf623a8",
+      "base_sha256": "b86b30052458c20ebf3105767b15c9293cd31e42b1886175b0ca4cff4cd01a05",
+      "archive": "data-integrated-v4.4.1.zip",
+      "archive_sha256": "a07a7eb2e99f9a35fcef9df8a2943a8f09796c8b7650b98c00f1fa47c0c6d3dd",
+      "files": {
+        "SKILL.md": "c4e493bd4b081db4a1485c9e77180ed81a9df42dd00552b5cd0a40c39bf623a8",
+        "scripts/check_export.py": "ed3e62073fde440f3fe671c16a5ff2afb7007a05853908f75d9bc5af19b05e10"
+      }
+    },
+    {
+      "skill": "data/explore-data",
+      "status": "unchanged",
+      "path": "data/skills/explore-data/SKILL.md",
+      "source_urls": [],
+      "sha256": "af7590fa616360259da712b5ede5f79b817beb854c47a465f95774354988e8a2",
+      "base_sha256": "af7590fa616360259da712b5ede5f79b817beb854c47a465f95774354988e8a2",
+      "files": {
+        "SKILL.md": "af7590fa616360259da712b5ede5f79b817beb854c47a465f95774354988e8a2"
+      }
+    },
+    {
+      "skill": "data/machine-learning",
+      "status": "extended",
+      "path": "data/skills/machine-learning/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/ml-adoption-playbook/SKILL.md"
+      ],
+      "sha256": "7ca5407425cc0854b9edccfb6185ae7992170f7f69bd38bea97b7b7550104595",
+      "base_sha256": "1512911499380652a5b38ec5da9a749985cdb46ebbd8d7517f296e5701699588",
+      "files": {
+        "SKILL.md": "7ca5407425cc0854b9edccfb6185ae7992170f7f69bd38bea97b7b7550104595",
+        "references/adoption.md": "5d510cfe4e38dd7322df9861119550973e4f6774a21b2d8959f1435dc04f69d3",
+        "references/models.md": "de5e782b548bc4af26503befad4450393adaeeb67f1c186a056e0e16069535ad",
+        "references/runner.md": "e5ff91bb3a22a97816f2176f85fca6e55b5d4e7555cb218aa9dcf87a3fc254ab",
+        "references/splits.md": "7ece9d048ff6529670b8fcbef0aa9a5356a0ab0bde3cdfae88852fdd4ce07d94",
+        "scripts/compare.py": "af44cc2fee90f14d5839dd9d2289cd419cf20e484e7637370cca1a2ad42b3f70"
+      }
+    },
+    {
+      "skill": "data/pytorch-patterns",
+      "status": "adapted",
+      "path": "data/skills/pytorch-patterns/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/pytorch-patterns/SKILL.md"
+      ],
+      "sha256": "58f80a26ac6e20ff2d8d8c38e6e95e08dbd09c670a2839eda5cc0642a2a2740f",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "58f80a26ac6e20ff2d8d8c38e6e95e08dbd09c670a2839eda5cc0642a2a2740f"
+      }
+    },
+    {
+      "skill": "data/recsys-pipeline-architect",
+      "status": "adapted",
+      "path": "data/skills/recsys-pipeline-architect/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/recsys-pipeline-architect/SKILL.md"
+      ],
+      "sha256": "a1f9a6f32c51740c8db35489cfae826d851fe76165fbd46bcedae2a40a912033",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "a1f9a6f32c51740c8db35489cfae826d851fe76165fbd46bcedae2a40a912033"
+      }
+    },
+    {
+      "skill": "data/sql-queries",
+      "status": "unchanged",
+      "path": "data/skills/sql-queries/SKILL.md",
+      "source_urls": [],
+      "sha256": "dbd5a5e2d563d83ca6d4d033206f285f503296eabff4a35545cdb4cb5302bd9a",
+      "base_sha256": "dbd5a5e2d563d83ca6d4d033206f285f503296eabff4a35545cdb4cb5302bd9a",
+      "files": {
+        "SKILL.md": "dbd5a5e2d563d83ca6d4d033206f285f503296eabff4a35545cdb4cb5302bd9a"
+      }
+    },
+    {
+      "skill": "data/statistical-analysis",
+      "status": "unchanged",
+      "path": "data/skills/statistical-analysis/SKILL.md",
+      "source_urls": [],
+      "sha256": "73a052d19cdd5a8e6633297e56a6e54f8c6d217f5d12b203869da73bf6a13f00",
+      "base_sha256": "73a052d19cdd5a8e6633297e56a6e54f8c6d217f5d12b203869da73bf6a13f00",
+      "files": {
+        "SKILL.md": "73a052d19cdd5a8e6633297e56a6e54f8c6d217f5d12b203869da73bf6a13f00"
+      }
+    },
+    {
+      "skill": "data/validate-data",
+      "status": "unchanged",
+      "path": "data/skills/validate-data/SKILL.md",
+      "source_urls": [],
+      "sha256": "1e424822043480375b80aef9416227b1c8083af749ca536568716265f79ca54b",
+      "base_sha256": "1e424822043480375b80aef9416227b1c8083af749ca536568716265f79ca54b",
+      "files": {
+        "SKILL.md": "1e424822043480375b80aef9416227b1c8083af749ca536568716265f79ca54b"
+      }
+    },
+    {
+      "skill": "data/validate-model",
+      "status": "extended",
+      "path": "data/skills/validate-model/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md"
+      ],
+      "sha256": "fdf090e8e1b968d4f873c0da3f1652c5f6657bda4b93c5523c49f682ef71920a",
+      "base_sha256": "d56ff3089712ca4694eb60fb1c7c349fe52ea4bb018b1e025610d8a68898f6c0",
+      "files": {
+        "SKILL.md": "fdf090e8e1b968d4f873c0da3f1652c5f6657bda4b93c5523c49f682ef71920a",
+        "references/audit.md": "958c3a9f8a8359a8a9e814e631c2e61aca63229df19f36e853948a3e478227ab",
+        "references/replay.md": "97bbee5b7caf8fd772492ab8c633613b060c3fdf47c8ba873acbb49dc02afdb2",
+        "scripts/replay.py": "44fffc4dbdab7791a7c15e859d79272d69be3ac73c403e3b7e63efea5b660cd5"
+      }
+    },
+    {
+      "skill": "data/write-query",
+      "status": "unchanged",
+      "path": "data/skills/write-query/SKILL.md",
+      "source_urls": [],
+      "sha256": "4c7ef791db1f23504c457cc52de0d8855d26f176d5acf037260deb1b98e5e34e",
+      "base_sha256": "4c7ef791db1f23504c457cc52de0d8855d26f176d5acf037260deb1b98e5e34e",
+      "files": {
+        "SKILL.md": "4c7ef791db1f23504c457cc52de0d8855d26f176d5acf037260deb1b98e5e34e"
+      }
+    },
+    {
+      "skill": "design/accessibility-review",
+      "status": "extended",
+      "path": "design/skills/accessibility-review/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/accessibility/SKILL.md"
+      ],
+      "sha256": "0313bd6a830e501f722ac586dac8928678b3097a95450f9aa533b9eb582c385d",
+      "base_sha256": "ef42982af0d51238dda2ab16d08626712891bdd41864876c32d1e7b13fb3124f",
+      "files": {
+        "SKILL.md": "0313bd6a830e501f722ac586dac8928678b3097a95450f9aa533b9eb582c385d"
+      }
+    },
+    {
+      "skill": "design/design-critique",
+      "status": "unchanged",
+      "path": "design/skills/design-critique/SKILL.md",
+      "source_urls": [],
+      "sha256": "3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd",
+      "base_sha256": "3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd",
+      "files": {
+        "SKILL.md": "3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd"
+      }
+    },
+    {
+      "skill": "design/design-handoff",
+      "status": "unchanged",
+      "path": "design/skills/design-handoff/SKILL.md",
+      "source_urls": [],
+      "sha256": "38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7",
+      "base_sha256": "38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7",
+      "files": {
+        "SKILL.md": "38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7"
+      }
+    },
+    {
+      "skill": "design/design-system",
+      "status": "unchanged",
+      "path": "design/skills/design-system/SKILL.md",
+      "source_urls": [],
+      "sha256": "fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445",
+      "base_sha256": "fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445",
+      "files": {
+        "SKILL.md": "fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445"
+      }
+    },
+    {
+      "skill": "design/frontend-design-direction",
+      "status": "adapted",
+      "path": "design/skills/frontend-design-direction/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/frontend-design-direction/SKILL.md"
+      ],
+      "sha256": "61c8c45b5a38e06c64ec2737774137c5a07cc9728631e8810dbaa7f2679d7d8a",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "61c8c45b5a38e06c64ec2737774137c5a07cc9728631e8810dbaa7f2679d7d8a"
+      }
+    },
+    {
+      "skill": "design/motion-design",
+      "status": "adapted",
+      "path": "design/skills/motion-design/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-foundations/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-patterns/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-advanced/SKILL.md"
+      ],
+      "sha256": "742c256d609e82aaf31c798a67879391f0a86cfd246cc127c92d4e27ec63f6cf",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "742c256d609e82aaf31c798a67879391f0a86cfd246cc127c92d4e27ec63f6cf",
+        "references/components.md": "2377f4bca19ce35e3a299ca333918a159aada441e7e841be33b22efabce9fa93",
+        "references/gestures.md": "242ac461ddc70582f1d6ce7802148ec8b7eaa9a63f437f660e61d81c95438541"
+      }
+    },
+    {
+      "skill": "design/research-synthesis",
+      "status": "unchanged",
+      "path": "design/skills/research-synthesis/SKILL.md",
+      "source_urls": [],
+      "sha256": "40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1",
+      "base_sha256": "40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1",
+      "files": {
+        "SKILL.md": "40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1"
+      }
+    },
+    {
+      "skill": "design/user-research",
+      "status": "unchanged",
+      "path": "design/skills/user-research/SKILL.md",
+      "source_urls": [],
+      "sha256": "fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156",
+      "base_sha256": "fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156",
+      "files": {
+        "SKILL.md": "fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156"
+      }
+    },
+    {
+      "skill": "design/ux-copy",
+      "status": "unchanged",
+      "path": "design/skills/ux-copy/SKILL.md",
+      "source_urls": [],
+      "sha256": "d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7",
+      "base_sha256": "d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7",
+      "files": {
+        "SKILL.md": "d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7"
+      }
+    },
+    {
+      "skill": "engineering/api-design",
+      "status": "adapted",
+      "path": "engineering/skills/api-design/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/api-design/SKILL.md"
+      ],
+      "sha256": "aa6f532c1bcbc19556189992f921f1877666bd6cad4aa0bf9a1d8f65ac761d08",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "aa6f532c1bcbc19556189992f921f1877666bd6cad4aa0bf9a1d8f65ac761d08"
+      }
+    },
+    {
+      "skill": "engineering/architecture",
+      "status": "extended",
+      "path": "engineering/skills/architecture/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/architecture-decision-records/SKILL.md"
+      ],
+      "sha256": "243f95f90454f0488cf7de0e2c03a6661c20570234aecafb0a12ca7489549912",
+      "base_sha256": "de7db3170a3ae1a894c70ef6cb555fe15618ed9b9674d20895eda3d2a0a5f9a2",
+      "files": {
+        "SKILL.md": "243f95f90454f0488cf7de0e2c03a6661c20570234aecafb0a12ca7489549912"
+      }
+    },
+    {
+      "skill": "engineering/benchmark",
+      "status": "adapted",
+      "path": "engineering/skills/benchmark/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/benchmark/SKILL.md"
+      ],
+      "sha256": "9ab9ba94c32271f454d1de15efaa38672f1574746db8a4454c3ccecdaf52312b",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "9ab9ba94c32271f454d1de15efaa38672f1574746db8a4454c3ccecdaf52312b"
+      }
+    },
+    {
+      "skill": "engineering/code-review",
+      "status": "extended",
+      "path": "engineering/skills/code-review/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/code-review/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/change-impact/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/postgres-patterns/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/python-patterns/SKILL.md"
+      ],
+      "sha256": "bff1ed501e4f7e6777ced274688027cba87336bb76d6d42580ccf3f4912c40a4",
+      "base_sha256": "6303932f1b301c614a6f5a0099cd87a19e1cd1b7cbfa1a1e11e996edbca6426b",
+      "files": {
+        "SKILL.md": "bff1ed501e4f7e6777ced274688027cba87336bb76d6d42580ccf3f4912c40a4",
+        "references/postgres-patterns.md": "65b933d433557fa1a18920cba93ff315b3d9a74dbe9cf03c456c31b9a2965a9c",
+        "references/python-patterns.md": "267fc9a3fbaeaa99ae90b8812b35c44242147b3bec82df48a5e7ed9f2aff792b"
+      }
+    },
+    {
+      "skill": "engineering/contract-first",
+      "status": "adapted",
+      "path": "engineering/skills/contract-first/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/contract-first/SKILL.md"
+      ],
+      "sha256": "68fccc3a4fc6caaafc8a5b37ff1efbd349e4c60a29d73a27c2ceedea7b205602",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "68fccc3a4fc6caaafc8a5b37ff1efbd349e4c60a29d73a27c2ceedea7b205602"
+      }
+    },
+    {
+      "skill": "engineering/database-migrations",
+      "status": "adapted",
+      "path": "engineering/skills/database-migrations/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/database-migrations/SKILL.md"
+      ],
+      "sha256": "1eeaea3fc53334a872c0dbf7b873bf8f1ee0068ad437c782cdd11027159ebf58",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "1eeaea3fc53334a872c0dbf7b873bf8f1ee0068ad437c782cdd11027159ebf58"
+      }
+    },
+    {
+      "skill": "engineering/debug",
+      "status": "extended",
+      "path": "engineering/skills/debug/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/diagnosing-bugs/SKILL.md"
+      ],
+      "sha256": "fd7b43f0d4683f2a22784dc91006c82ce4b52f10a69ce95dcf9eb28cecd6c616",
+      "base_sha256": "e50bb92cbcb2715139f3a3cb9ff282a8f0f9ae794f8f35d81338654e2601d32a",
+      "files": {
+        "SKILL.md": "fd7b43f0d4683f2a22784dc91006c82ce4b52f10a69ce95dcf9eb28cecd6c616"
+      }
+    },
+    {
+      "skill": "engineering/deploy-checklist",
+      "status": "extended",
+      "path": "engineering/skills/deploy-checklist/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/canary-watch/SKILL.md"
+      ],
+      "sha256": "2e4430072a426e6564a026e57656c2600620e609d5a50e4dfa1e0fdd1ced7364",
+      "base_sha256": "85ca53dc471970e3e12c36ec814ebf5f6cb9419016c55adb05ff34789bae3be9",
+      "files": {
+        "SKILL.md": "2e4430072a426e6564a026e57656c2600620e609d5a50e4dfa1e0fdd1ced7364"
+      }
+    },
+    {
+      "skill": "engineering/documentation",
+      "status": "unchanged",
+      "path": "engineering/skills/documentation/SKILL.md",
+      "source_urls": [],
+      "sha256": "1d469418f786a05be83d2a05f04d68788aeed584d13863a650f5ad73c6c4cf50",
+      "base_sha256": "1d469418f786a05be83d2a05f04d68788aeed584d13863a650f5ad73c6c4cf50",
+      "files": {
+        "SKILL.md": "1d469418f786a05be83d2a05f04d68788aeed584d13863a650f5ad73c6c4cf50"
+      }
+    },
+    {
+      "skill": "engineering/incident-response",
+      "status": "unchanged",
+      "path": "engineering/skills/incident-response/SKILL.md",
+      "source_urls": [],
+      "sha256": "9eaa7a974c90395ac7116e82710f74546f38e69f735d78f684ee13fd79646e9a",
+      "base_sha256": "9eaa7a974c90395ac7116e82710f74546f38e69f735d78f684ee13fd79646e9a",
+      "files": {
+        "SKILL.md": "9eaa7a974c90395ac7116e82710f74546f38e69f735d78f684ee13fd79646e9a"
+      }
+    },
+    {
+      "skill": "engineering/mcp-server-patterns",
+      "status": "adapted",
+      "path": "engineering/skills/mcp-server-patterns/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mcp-server-patterns/SKILL.md"
+      ],
+      "sha256": "607b7d69437f24d6a30c7c91fad38287b312b6b01f72f6f1ee516dd98c938df1",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "607b7d69437f24d6a30c7c91fad38287b312b6b01f72f6f1ee516dd98c938df1"
+      }
+    },
+    {
+      "skill": "engineering/prototype",
+      "status": "adapted",
+      "path": "engineering/skills/prototype/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/prototype/SKILL.md"
+      ],
+      "sha256": "79a17d962a9feafe4595ff74215aecb15c5965d76815db9835cce37e18581e66",
+      "base_sha256": null,
+      "files": {
+        "LOGIC.md": "b7e22b930cd2edce6d4ac526f62c4a74d01408d8e6b798725455ca9195ad8ea3",
+        "SKILL.md": "79a17d962a9feafe4595ff74215aecb15c5965d76815db9835cce37e18581e66",
+        "UI.md": "0e23c77fc28792baeecb398ec4a0d478ede46beebeca4025a21ca6c032d64b7a"
+      }
+    },
+    {
+      "skill": "engineering/python-testing",
+      "status": "adapted",
+      "path": "engineering/skills/python-testing/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/python-testing/SKILL.md"
+      ],
+      "sha256": "ff1c77aed164d81f1443d98f4d2fd32d1191d68c2772fcd182e84fcff5e3274c",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "ff1c77aed164d81f1443d98f4d2fd32d1191d68c2772fcd182e84fcff5e3274c"
+      }
+    },
+    {
+      "skill": "engineering/standup",
+      "status": "unchanged",
+      "path": "engineering/skills/standup/SKILL.md",
+      "source_urls": [],
+      "sha256": "598d9082631326ee810056c787188ee021c6325f990989732ba178ea111adf45",
+      "base_sha256": "598d9082631326ee810056c787188ee021c6325f990989732ba178ea111adf45",
+      "files": {
+        "SKILL.md": "598d9082631326ee810056c787188ee021c6325f990989732ba178ea111adf45"
+      }
+    },
+    {
+      "skill": "engineering/system-design",
+      "status": "extended",
+      "path": "engineering/skills/system-design/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/codebase-design/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/content-hash-cache-pattern/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/search-first/SKILL.md"
+      ],
+      "sha256": "5fa89fdd93400e6c4ac93e2d0edeb3c3b79ced6c2833c20c3ff5e578e28e5d13",
+      "base_sha256": "8f28eca99f2208872fc2483fcc93326b628f4f73116e91309a95e05da86a0ab5",
+      "files": {
+        "SKILL.md": "5fa89fdd93400e6c4ac93e2d0edeb3c3b79ced6c2833c20c3ff5e578e28e5d13",
+        "references/content-hash-cache.md": "e3e7d248f6ac1fb43fa2a9e23b4e34d0543a622eb84a79ea87c3e43b50987eaf",
+        "references/search-first.md": "eb2dd8c2097ea595d4e2cd89c4f70617f9f1fa16aeeab02f6a22a773bd474976"
+      }
+    },
+    {
+      "skill": "engineering/tech-debt",
+      "status": "unchanged",
+      "path": "engineering/skills/tech-debt/SKILL.md",
+      "source_urls": [],
+      "sha256": "ed3b4b1450c0fd9b8dad17313b5a4fafd8e6947d380b79b36a2e8259f3b1df0f",
+      "base_sha256": "ed3b4b1450c0fd9b8dad17313b5a4fafd8e6947d380b79b36a2e8259f3b1df0f",
+      "files": {
+        "SKILL.md": "ed3b4b1450c0fd9b8dad17313b5a4fafd8e6947d380b79b36a2e8259f3b1df0f"
+      }
+    },
+    {
+      "skill": "engineering/testing-strategy",
+      "status": "extended",
+      "path": "engineering/skills/testing-strategy/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/tdd/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/tdd-workflow/SKILL.md"
+      ],
+      "sha256": "efe82d002fd6d1b44062229fe78e85b02dfdaec700347d2dadcf78c3afb16577",
+      "base_sha256": "5c5e95830754bbdd838213fa05fc8f07523f591fd558fd3c86031ffd479f7a9e",
+      "files": {
+        "SKILL.md": "efe82d002fd6d1b44062229fe78e85b02dfdaec700347d2dadcf78c3afb16577"
+      }
+    },
+    {
+      "skill": "enterprise-search/digest",
+      "status": "unchanged",
+      "path": "enterprise-search/skills/digest/SKILL.md",
+      "source_urls": [],
+      "sha256": "d711d49b898eb303b74488dce75308e8737786d87210f1dca13ec325bc7f5737",
+      "base_sha256": "d711d49b898eb303b74488dce75308e8737786d87210f1dca13ec325bc7f5737",
+      "files": {
+        "SKILL.md": "d711d49b898eb303b74488dce75308e8737786d87210f1dca13ec325bc7f5737"
+      }
+    },
+    {
+      "skill": "enterprise-search/knowledge-synthesis",
+      "status": "unchanged",
+      "path": "enterprise-search/skills/knowledge-synthesis/SKILL.md",
+      "source_urls": [],
+      "sha256": "8dc66c66ef0004010bbf2d569251163e90a6675b982e0cb99ef26b4dd1c5a0f6",
+      "base_sha256": "8dc66c66ef0004010bbf2d569251163e90a6675b982e0cb99ef26b4dd1c5a0f6",
+      "files": {
+        "SKILL.md": "8dc66c66ef0004010bbf2d569251163e90a6675b982e0cb99ef26b4dd1c5a0f6"
+      }
+    },
+    {
+      "skill": "enterprise-search/search",
+      "status": "extended",
+      "path": "enterprise-search/skills/search/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/iterative-retrieval/SKILL.md"
+      ],
+      "sha256": "51fb3e27baf3839fd5a375edf95a98e8eaa1c10afa28abb6a7eca6660d1a99b4",
+      "base_sha256": "5330512ac1f71c4526a7cb8a072902053220a924db052fbace20d584d7cf1d52",
+      "files": {
+        "SKILL.md": "51fb3e27baf3839fd5a375edf95a98e8eaa1c10afa28abb6a7eca6660d1a99b4"
+      }
+    },
+    {
+      "skill": "enterprise-search/search-strategy",
+      "status": "extended",
+      "path": "enterprise-search/skills/search-strategy/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/iterative-retrieval/SKILL.md"
+      ],
+      "sha256": "810d398f9e1b1779e28ae88465a7c683165d8df38a575cab46b6fea38f85dc45",
+      "base_sha256": "71d5ba2d219a72d696e079885cba2fb5455ba5da6b1404491f8b945bdd8694c6",
+      "files": {
+        "SKILL.md": "810d398f9e1b1779e28ae88465a7c683165d8df38a575cab46b6fea38f85dc45"
+      }
+    },
+    {
+      "skill": "enterprise-search/source-management",
+      "status": "unchanged",
+      "path": "enterprise-search/skills/source-management/SKILL.md",
+      "source_urls": [],
+      "sha256": "221d8acdc5c686033bb073d2bba83841892f6b8be0888c0267247fd1dd34461d",
+      "base_sha256": "221d8acdc5c686033bb073d2bba83841892f6b8be0888c0267247fd1dd34461d",
+      "files": {
+        "SKILL.md": "221d8acdc5c686033bb073d2bba83841892f6b8be0888c0267247fd1dd34461d"
+      }
+    },
+    {
+      "skill": "product-management/competitive-brief",
+      "status": "unchanged",
+      "path": "product-management/skills/competitive-brief/SKILL.md",
+      "source_urls": [],
+      "sha256": "720916695f99a70e723be02d0123908c9c968ce56e1ffdeeb423014587017cd2",
+      "base_sha256": "720916695f99a70e723be02d0123908c9c968ce56e1ffdeeb423014587017cd2",
+      "files": {
+        "SKILL.md": "720916695f99a70e723be02d0123908c9c968ce56e1ffdeeb423014587017cd2"
+      }
+    },
+    {
+      "skill": "product-management/metrics-review",
+      "status": "unchanged",
+      "path": "product-management/skills/metrics-review/SKILL.md",
+      "source_urls": [],
+      "sha256": "e92f364b668074c72b36fd0f69a6adef2ead66640b2c17dc824c043fb613d278",
+      "base_sha256": "e92f364b668074c72b36fd0f69a6adef2ead66640b2c17dc824c043fb613d278",
+      "files": {
+        "SKILL.md": "e92f364b668074c72b36fd0f69a6adef2ead66640b2c17dc824c043fb613d278"
+      }
+    },
+    {
+      "skill": "product-management/product-brainstorming",
+      "status": "unchanged",
+      "path": "product-management/skills/product-brainstorming/SKILL.md",
+      "source_urls": [],
+      "sha256": "53ee71b6863b277aba87002d8a5bb58bd2a4172d7cfeb2e282a0161958edc8e7",
+      "base_sha256": "53ee71b6863b277aba87002d8a5bb58bd2a4172d7cfeb2e282a0161958edc8e7",
+      "files": {
+        "SKILL.md": "53ee71b6863b277aba87002d8a5bb58bd2a4172d7cfeb2e282a0161958edc8e7"
+      }
+    },
+    {
+      "skill": "product-management/roadmap-update",
+      "status": "unchanged",
+      "path": "product-management/skills/roadmap-update/SKILL.md",
+      "source_urls": [],
+      "sha256": "bdb121e290b590d60b94bca84d1700a8803c78db9f68f2a28fd04ccfe8aceb9e",
+      "base_sha256": "bdb121e290b590d60b94bca84d1700a8803c78db9f68f2a28fd04ccfe8aceb9e",
+      "files": {
+        "SKILL.md": "bdb121e290b590d60b94bca84d1700a8803c78db9f68f2a28fd04ccfe8aceb9e"
+      }
+    },
+    {
+      "skill": "product-management/sprint-planning",
+      "status": "extended",
+      "path": "product-management/skills/sprint-planning/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/to-tickets/SKILL.md"
+      ],
+      "sha256": "de564b9f229dc367764f95f9de31bf579f69480c3aa0196aa5778ffdc4ac9308",
+      "base_sha256": "c078d3f838c783e9ab53ca1a4b4c04dcd7930a55a995731b8c020cd656cb1edd",
+      "files": {
+        "SKILL.md": "de564b9f229dc367764f95f9de31bf579f69480c3aa0196aa5778ffdc4ac9308"
+      }
+    },
+    {
+      "skill": "product-management/stakeholder-update",
+      "status": "unchanged",
+      "path": "product-management/skills/stakeholder-update/SKILL.md",
+      "source_urls": [],
+      "sha256": "bcdb8ee95dc34d025dcc3d98e7435c4dca45930581b3b7a8707f8770dd364e79",
+      "base_sha256": "bcdb8ee95dc34d025dcc3d98e7435c4dca45930581b3b7a8707f8770dd364e79",
+      "files": {
+        "SKILL.md": "bcdb8ee95dc34d025dcc3d98e7435c4dca45930581b3b7a8707f8770dd364e79"
+      }
+    },
+    {
+      "skill": "product-management/synthesize-research",
+      "status": "unchanged",
+      "path": "product-management/skills/synthesize-research/SKILL.md",
+      "source_urls": [],
+      "sha256": "ae98c11102545c911a1ea5d8527be0e08a3db8e53327f2865f0db19bbb2d7e9c",
+      "base_sha256": "ae98c11102545c911a1ea5d8527be0e08a3db8e53327f2865f0db19bbb2d7e9c",
+      "files": {
+        "SKILL.md": "ae98c11102545c911a1ea5d8527be0e08a3db8e53327f2865f0db19bbb2d7e9c"
+      }
+    },
+    {
+      "skill": "product-management/wayfinder",
+      "status": "adapted",
+      "path": "product-management/skills/wayfinder/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/wayfinder/SKILL.md"
+      ],
+      "sha256": "dc7fb3359a7d8a45ab7f0c6162f84b9ab5fabbc9804dc5e7bc1446c382f190d4",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "dc7fb3359a7d8a45ab7f0c6162f84b9ab5fabbc9804dc5e7bc1446c382f190d4"
+      }
+    },
+    {
+      "skill": "product-management/write-spec",
+      "status": "extended",
+      "path": "product-management/skills/write-spec/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/to-spec/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/product-capability/SKILL.md"
+      ],
+      "sha256": "cd195a68b873e0644d173c0fd1b51d8dad94c889fcc0124c5b1a52152282ffc9",
+      "base_sha256": "ca6670913878b4ac4582727562bfced5271492a5a800d934f68c9e7bc1cd4dcc",
+      "files": {
+        "SKILL.md": "cd195a68b873e0644d173c0fd1b51d8dad94c889fcc0124c5b1a52152282ffc9"
+      }
+    },
+    {
+      "skill": "productivity/decision-interview",
+      "status": "adapted",
+      "path": "productivity/skills/decision-interview/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/grilling/SKILL.md"
+      ],
+      "sha256": "6128cd503c81082ac7f6285d0e519c2c82ef975ffc24cdfb74f3389350ab7be2",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "6128cd503c81082ac7f6285d0e519c2c82ef975ffc24cdfb74f3389350ab7be2"
+      }
+    },
+    {
+      "skill": "productivity/handoff",
+      "status": "adapted",
+      "path": "productivity/skills/handoff/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/handoff/SKILL.md"
+      ],
+      "sha256": "d7fbc395e74177d5ba95db9d775d472b8852a0c285d0cfe854922e414a79661a",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "d7fbc395e74177d5ba95db9d775d472b8852a0c285d0cfe854922e414a79661a"
+      }
+    },
+    {
+      "skill": "productivity/memory-management",
+      "status": "unchanged",
+      "path": "productivity/skills/memory-management/SKILL.md",
+      "source_urls": [],
+      "sha256": "ad42fd09cbab585b8ae8fcce54e711d37105d5d5b7d9ceaf9b29bf6441f7a88d",
+      "base_sha256": "ad42fd09cbab585b8ae8fcce54e711d37105d5d5b7d9ceaf9b29bf6441f7a88d",
+      "files": {
+        "SKILL.md": "ad42fd09cbab585b8ae8fcce54e711d37105d5d5b7d9ceaf9b29bf6441f7a88d"
+      }
+    },
+    {
+      "skill": "productivity/planning",
+      "status": "adapted",
+      "path": "productivity/skills/planning/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agentic-engineering/SKILL.md"
+      ],
+      "sha256": "ea0b21f02b5a22d9eabcbbd9028a8b0ba848d5ac2cd321446b98bb6215f16bbe",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "ea0b21f02b5a22d9eabcbbd9028a8b0ba848d5ac2cd321446b98bb6215f16bbe"
+      }
+    },
+    {
+      "skill": "productivity/start",
+      "status": "unchanged",
+      "path": "productivity/skills/start/SKILL.md",
+      "source_urls": [],
+      "sha256": "def467be29ec60f1567c9fa92dc4b1ca9a6d3ed85f964f338a02502a44779208",
+      "base_sha256": "def467be29ec60f1567c9fa92dc4b1ca9a6d3ed85f964f338a02502a44779208",
+      "files": {
+        "SKILL.md": "def467be29ec60f1567c9fa92dc4b1ca9a6d3ed85f964f338a02502a44779208"
+      }
+    },
+    {
+      "skill": "productivity/task-management",
+      "status": "unchanged",
+      "path": "productivity/skills/task-management/SKILL.md",
+      "source_urls": [],
+      "sha256": "db1320873d68caab09cdbc1788e78d81e3b9b7cc6b499e2c4b975f25e873049f",
+      "base_sha256": "db1320873d68caab09cdbc1788e78d81e3b9b7cc6b499e2c4b975f25e873049f",
+      "files": {
+        "SKILL.md": "db1320873d68caab09cdbc1788e78d81e3b9b7cc6b499e2c4b975f25e873049f"
+      }
+    },
+    {
+      "skill": "productivity/teach",
+      "status": "adapted",
+      "path": "productivity/skills/teach/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/teach/SKILL.md"
+      ],
+      "sha256": "d527319a5341dea3c03d0e4af7b68bf3048064e52b8adc6c1496099c5fb22268",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "d527319a5341dea3c03d0e4af7b68bf3048064e52b8adc6c1496099c5fb22268"
+      }
+    },
+    {
+      "skill": "productivity/to-questionnaire",
+      "status": "adapted",
+      "path": "productivity/skills/to-questionnaire/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/to-questionnaire/SKILL.md"
+      ],
+      "sha256": "84d538d9d471715fe99e06f675769d63a4c44052144f7878436ffbe0883409e8",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "84d538d9d471715fe99e06f675769d63a4c44052144f7878436ffbe0883409e8"
+      }
+    },
+    {
+      "skill": "productivity/update",
+      "status": "unchanged",
+      "path": "productivity/skills/update/SKILL.md",
+      "source_urls": [],
+      "sha256": "27dbb2c732a9140ea3f01da6cdf7e533df5e75e9614c80e7e356c8f39c959799",
+      "base_sha256": "27dbb2c732a9140ea3f01da6cdf7e533df5e75e9614c80e7e356c8f39c959799",
+      "files": {
+        "SKILL.md": "27dbb2c732a9140ea3f01da6cdf7e533df5e75e9614c80e7e356c8f39c959799"
+      }
+    },
+    {
+      "skill": "academic-research/literature-review",
+      "status": "adapted",
+      "path": "academic-research/skills/literature-review/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-literature-review/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-openalex-database/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-pubmed-database/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-uspto-database/SKILL.md"
+      ],
+      "sha256": "78e0d090eaf8e39b213340ed76037bc9903b7b4fcdda0f1c500def728e2187a7",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "78e0d090eaf8e39b213340ed76037bc9903b7b4fcdda0f1c500def728e2187a7",
+        "references/openalex.md": "8394e1bab46759d2c9e593d5e8bcf2673a227fcf32252ecb09ce0e4436680f8e",
+        "references/pubmed.md": "c8676e5e60f804a13de18f9213256792b65c09196380b50fbfe21ddd877de0d5",
+        "references/uspto.md": "b209989c5d11aed7c52b723e978ebc51da43da3b5d127cb4197e66bcd4be30c6"
+      }
+    },
+    {
+      "skill": "academic-research/research",
+      "status": "adapted",
+      "path": "academic-research/skills/research/SKILL.md",
+      "source_urls": [
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/research/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deep-research/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/research-ops/SKILL.md"
+      ],
+      "sha256": "f1e217736f374e9d35b01a52714aa8c6c6d79c3e950a5c35d8e12515b968753b",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "f1e217736f374e9d35b01a52714aa8c6c6d79c3e950a5c35d8e12515b968753b"
+      }
+    },
+    {
+      "skill": "academic-research/scholar-evaluation",
+      "status": "adapted",
+      "path": "academic-research/skills/scholar-evaluation/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-scholar-evaluation/SKILL.md"
+      ],
+      "sha256": "d02755b88d9d1e3d19172d41412de7e0ea02d29c89007a2f94cddd5c5fccc9c5",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "d02755b88d9d1e3d19172d41412de7e0ea02d29c89007a2f94cddd5c5fccc9c5"
+      }
+    },
+    {
+      "skill": "ai-engineering/agent-architecture-audit",
+      "status": "adapted",
+      "path": "ai-engineering/skills/agent-architecture-audit/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-architecture-audit/SKILL.md"
+      ],
+      "sha256": "3ef778717ea932b4aa57e1571df5b88e1afc768f7d9100eb7a0ad829dec9a42b",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "3ef778717ea932b4aa57e1571df5b88e1afc768f7d9100eb7a0ad829dec9a42b"
+      }
+    },
+    {
+      "skill": "ai-engineering/agent-eval",
+      "status": "adapted",
+      "path": "ai-engineering/skills/agent-eval/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-eval/SKILL.md"
+      ],
+      "sha256": "addf280fb31e7a788c85dc83bdde7a8c9a128e426210e36d564296880c8807be",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "addf280fb31e7a788c85dc83bdde7a8c9a128e426210e36d564296880c8807be"
+      }
+    },
+    {
+      "skill": "ai-engineering/eval-harness",
+      "status": "adapted",
+      "path": "ai-engineering/skills/eval-harness/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/eval-harness/SKILL.md"
+      ],
+      "sha256": "767ce1dc5c1484b9b80e5a486211ca4e2c70ce283be1c73962c671701c20db64",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "767ce1dc5c1484b9b80e5a486211ca4e2c70ce283be1c73962c671701c20db64"
+      }
+    },
+    {
+      "skill": "infrastructure/deployment-patterns",
+      "status": "adapted",
+      "path": "infrastructure/skills/deployment-patterns/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deployment-patterns/SKILL.md"
+      ],
+      "sha256": "9081a55ed716933b1ca91ec8150d833a24086a87011de142f7065de660c7ae42",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "9081a55ed716933b1ca91ec8150d833a24086a87011de142f7065de660c7ae42"
+      }
+    },
+    {
+      "skill": "infrastructure/docker-patterns",
+      "status": "adapted",
+      "path": "infrastructure/skills/docker-patterns/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/docker-patterns/SKILL.md"
+      ],
+      "sha256": "a0a29efd3045c673912f8724c3bb4a141facedfda126080a27cb7b85e7a077f4",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "a0a29efd3045c673912f8724c3bb4a141facedfda126080a27cb7b85e7a077f4",
+        "references/compose-checks.md": "d8ae67a7e08541e23e12e3ef583acf5370e3c7dc10dd92869a3aeb2a56fb7455"
+      }
+    },
+    {
+      "skill": "infrastructure/homelab-network-setup",
+      "status": "adapted",
+      "path": "infrastructure/skills/homelab-network-setup/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-setup/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-readiness/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-pihole-dns/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-vlan-segmentation/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-wireguard-vpn/SKILL.md"
+      ],
+      "sha256": "958246b573f42d8ceb858e8ae1c74e1348aa0ef3be4344849379b4e0d950dd87",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "958246b573f42d8ceb858e8ae1c74e1348aa0ef3be4344849379b4e0d950dd87",
+        "references/homelab-network-readiness.md": "a9ce09e746755f00eee0e5c32cd56257fe7f08a1f6ff744295d4453759a6dd70",
+        "references/homelab-pihole-dns.md": "ef6b4ba7aa168e5112ea028574f15634692d259abdc5ac6667e35971b62c45d0",
+        "references/homelab-vlan-segmentation.md": "b402b669071de76930ddee36e4f8493eafcff8d905e77ed46d2e5598d6388e3a",
+        "references/homelab-wireguard-vpn.md": "7cca07c229599a82a6729e6e7fa9012dbd1a399361b46c8af76e0e067d0160df"
+      }
+    },
+    {
+      "skill": "infrastructure/kubernetes-patterns",
+      "status": "adapted",
+      "path": "infrastructure/skills/kubernetes-patterns/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/kubernetes-patterns/SKILL.md"
+      ],
+      "sha256": "06ac4507bbbb5c6aa27b91560a95da3c2eec45001f2aa3d91ef5197c4cedfde4",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "06ac4507bbbb5c6aa27b91560a95da3c2eec45001f2aa3d91ef5197c4cedfde4",
+        "references/object-checks.md": "5693ec9f3d55c6a8274eeedecf299274ba7e92886a63ff1b9532345cf83f4414"
+      }
+    },
+    {
+      "skill": "infrastructure/network-config-validation",
+      "status": "adapted",
+      "path": "infrastructure/skills/network-config-validation/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-config-validation/SKILL.md"
+      ],
+      "sha256": "3eed9c191eb7ed037abbbec6741be1359ec357db03863fefc6cabad34250fb86",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "3eed9c191eb7ed037abbbec6741be1359ec357db03863fefc6cabad34250fb86"
+      }
+    },
+    {
+      "skill": "infrastructure/network-interface-health",
+      "status": "adapted",
+      "path": "infrastructure/skills/network-interface-health/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-interface-health/SKILL.md"
+      ],
+      "sha256": "0608c3a1903580acf907a2fbd073b86dc545d62aae95606833719b1243710ace",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "0608c3a1903580acf907a2fbd073b86dc545d62aae95606833719b1243710ace"
+      }
+    },
+    {
+      "skill": "infrastructure/terraform-patterns",
+      "status": "adapted",
+      "path": "infrastructure/skills/terraform-patterns/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/terraform-patterns/SKILL.md"
+      ],
+      "sha256": "f385fc80b74c51ba946175a3400a2540f2401b14d995951956170dac13baaec2",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "f385fc80b74c51ba946175a3400a2540f2401b14d995951956170dac13baaec2"
+      }
+    },
+    {
+      "skill": "multimedia/blender-motion-state-inspection",
+      "status": "adapted",
+      "path": "multimedia/skills/blender-motion-state-inspection/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/blender-motion-state-inspection/SKILL.md"
+      ],
+      "sha256": "4cd4d8af948ee7ba9eef4e6a664bba5f54d931040609c5f8dde994c5090de8f8",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "4cd4d8af948ee7ba9eef4e6a664bba5f54d931040609c5f8dde994c5090de8f8"
+      }
+    },
+    {
+      "skill": "multimedia/manim-video",
+      "status": "adapted",
+      "path": "multimedia/skills/manim-video/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/manim-video/SKILL.md"
+      ],
+      "sha256": "bf3d849595a3ce4de2b52c8619bf0868e8b419b6dedf3e3f2853f2a411cc49a7",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "bf3d849595a3ce4de2b52c8619bf0868e8b419b6dedf3e3f2853f2a411cc49a7"
+      }
+    },
+    {
+      "skill": "multimedia/remotion-video-creation",
+      "status": "adapted",
+      "path": "multimedia/skills/remotion-video-creation/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/remotion-video-creation/SKILL.md"
+      ],
+      "sha256": "c32d2f38bc538f062e1e49449d1d958c30fa01b04cbc8d65400d48eae0a3929b",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "c32d2f38bc538f062e1e49449d1d958c30fa01b04cbc8d65400d48eae0a3929b"
+      }
+    },
+    {
+      "skill": "multimedia/video-editing",
+      "status": "adapted",
+      "path": "multimedia/skills/video-editing/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/video-editing/SKILL.md"
+      ],
+      "sha256": "34f72ef9fff1be9b7b8f48dbb3ce9f7a87a0057fb4657676bd89ebea65364766",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "34f72ef9fff1be9b7b8f48dbb3ce9f7a87a0057fb4657676bd89ebea65364766"
+      }
+    },
+    {
+      "skill": "security/agent-security-hardening",
+      "status": "adapted",
+      "path": "security/skills/agent-security-hardening/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-security-hardening/SKILL.md"
+      ],
+      "sha256": "da717c06b59780d687eb7e7be8c7d83e174c6b7f756290d3039a81a8730da02f",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "da717c06b59780d687eb7e7be8c7d83e174c6b7f756290d3039a81a8730da02f"
+      }
+    },
+    {
+      "skill": "security/mcp-dependency-review",
+      "status": "adapted",
+      "path": "security/skills/mcp-dependency-review/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mcp-dependency-review/SKILL.md"
+      ],
+      "sha256": "e93a48abc6f0b8e46837fc764edd47fc15acb5985f100dd85098f49eba31d9c2",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "e93a48abc6f0b8e46837fc764edd47fc15acb5985f100dd85098f49eba31d9c2"
+      }
+    },
+    {
+      "skill": "security/security-review",
+      "status": "adapted",
+      "path": "security/skills/security-review/SKILL.md",
+      "source_urls": [
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/django-security/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/laravel-security/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/springboot-security/SKILL.md"
+      ],
+      "sha256": "7b3265a51ad72caf4bf248fc52e12b09e9bc8b15c16846092661753a5deaa2c8",
+      "base_sha256": null,
+      "files": {
+        "SKILL.md": "7b3265a51ad72caf4bf248fc52e12b09e9bc8b15c16846092661753a5deaa2c8",
+        "references/django-security.md": "9919dfe0475ca7c03b92ec8c84cc407142d42e02e1c541bd22e2993382f1ae60",
+        "references/laravel-security.md": "9bbf1cdaef4ce5384bdffb93fee5ea26ad37bb17622f3c10b261401816f2fed6",
+        "references/springboot-security.md": "21a725b6792da2c07525638462ec5e33d6bc9ed566333fa67b4134605b78e227"
+      }
+    }
+  ],
+  "deferred": {
+    "benchmark-optimization-loop": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/benchmark-optimization-loop/SKILL.md",
+    "agent-self-evaluation": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-self-evaluation/SKILL.md",
+    "cost-aware-llm-pipeline": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/cost-aware-llm-pipeline/SKILL.md",
+    "prompt-caching-strategy": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/prompt-caching-strategy/SKILL.md",
+    "context-budget": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/context-budget/SKILL.md",
+    "prompt-optimizer": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/prompt-optimizer/SKILL.md",
+    "documentation-lookup": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/documentation-lookup/SKILL.md",
+    "skill-comply": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/skill-comply/SKILL.md",
+    "security-scan": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-scan/SKILL.md",
+    "short-video-distribution": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/short-video-distribution/SKILL.md",
+    "tasteforge-video": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/tasteforge-video/SKILL.md",
+    "videodb": "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/videodb/SKILL.md"
+  },
+  "connectors": {
+    "data/.mcp.json": "147685a8318cab6a736f26ecd71248b1397b3c144d183b7fffc66e8496fd7739",
+    "design/.mcp.json": "7311b6be5c42019a7cbfa05b4bde48b642409f35bfde87d552ce7a314b0085c7",
+    "engineering/.mcp.json": "0e740864efa1d88b2aacad9ce8d87c5f5ce2d7fceaaf21594fb517713f3a28bd",
+    "enterprise-search/.mcp.json": "cfa6318851ac03ce69d0e38d74a60a08786c612c246c787e157b1c29f11f43b7",
+    "product-management/.mcp.json": "cf1e1d5e2b5a51eecdb2cf15463527b976c41db20997e6a864dd746834a0ce1b",
+    "productivity/.mcp.json": "86a4a334e4a1b2d853148b01b00c2eb066e9da54ffe55dcf1159a2221a7e8465"
+  }
+}

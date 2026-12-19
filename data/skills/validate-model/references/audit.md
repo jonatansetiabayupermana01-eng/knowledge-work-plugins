@@ -18,6 +18,12 @@ Inspect the order of splitting, imputation, scaling, feature selection, target e
 - Compare candidates on paired observations. For uncertainty, resample the independent unit, using group or temporal blocks when necessary. Check slice sizes and repeated comparisons. Avoid significance claims based only on fold spread.
 - Trace all model, feature and threshold choices against evaluation history. Distinguish a selection score from a held-out estimate. If the test guided revisions, flag the final claim as compromised. Missing logs leave test reuse unresolved.
 
+## Serving parity
+
+Use existing, trusted offline and serving evidence. Pair records by request ID, cutoff, model and transformation versions. Report matched, missing and duplicate counts before comparisons. If versions differ, identify the mismatch before attributing a discrepancy to model behavior.
+
+Compare raw values and timestamps, transformed features, class order, full-precision scores within the declared tolerance, thresholds and final decisions. Locate the first divergence. Separate timed-out requests and fallback responses from model outputs. If both paths score 0.62 but apply thresholds 0.50 and 0.70, the decisions differ at the policy step. An offline score alone leaves parity unresolved. Do not send live requests, retrain or adjust thresholds to settle the claim.
+
 ## Example verdict
 
 A reported macro F1 can match the supplied predictions exactly while evidence of generalization is missing. Report the arithmetic as supported, identify the missing split or training log and withhold the broader claim.

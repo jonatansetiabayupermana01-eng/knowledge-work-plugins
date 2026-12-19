@@ -1,6 +1,6 @@
 ---
 name: search
-description: Search across all connected sources in one query. Trigger with "find that doc about...", "what did we decide on...", "where was the conversation about...", or when looking for a decision, document, or discussion that could live in chat, email, cloud storage, or a project tracker.
+description: Find and cite evidence across connected sources within the requested scope. Trigger with "find that doc about...", "what did we decide on...", "where was the conversation about...", or when looking for a decision, document, or discussion that could live in chat, email, cloud storage, or a project tracker.
 argument-hint: "<query>"
 ---
 
@@ -8,7 +8,7 @@ argument-hint: "<query>"
 
 > If you see unfamiliar placeholders or need to check which tools are connected, see [CONNECTORS.md](../../CONNECTORS.md).
 
-Search across all connected MCP sources in a single query. Decompose the user's question, run parallel searches, and synthesize results.
+Search connected MCP sources within the requested scope. Decompose the user's question, run parallel searches, and synthesize results.
 
 ## Instructions
 
@@ -23,7 +23,7 @@ Before searching, determine which MCP sources are available. Attempt to identify
 - **~~CRM** — CRM tools
 - **~~knowledge base** — knowledge base tools
 
-If no MCP sources are connected:
+If no source in scope is available, report that limitation and stop. Do not substitute a different source. If no MCP sources are connected, explain how to connect one:
 ```
 To search across your tools, you'll need to connect at least one source.
 Check your MCP settings to add ~~chat, ~~email, ~~cloud storage, or other tools.
@@ -49,7 +49,7 @@ Analyze the search query to understand:
 
 ### 3. Decompose into Sub-Queries
 
-For each available source, create a targeted sub-query using that source's native search syntax:
+For each available source in scope, create a targeted sub-query using that source's native search syntax:
 
 **~~chat:**
 - Use available search and read tools for your chat platform
@@ -81,7 +81,7 @@ For each available source, create a targeted sub-query using that source's nativ
 
 ### 4. Execute Searches in Parallel
 
-Run all sub-queries simultaneously across available sources. Do not wait for one source before searching another.
+Run independent sub-queries in parallel within each round. Preserve explicit date, source, sender and type filters. If a source cannot enforce a filter, verify it from the records before citing them or report the limitation.
 
 For each source:
 - Execute the translated query
@@ -100,6 +100,12 @@ For each source:
 - **Freshness**: More recent results rank higher for status/decision queries
 - **Authority**: Official docs > wiki > chat messages for factual questions; conversations > docs for "what did we discuss" queries
 - **Completeness**: Results with more context rank higher
+
+### Resolve remaining evidence gaps
+
+Name any missing or disputed claim. If a result supplies a useful lead, such as an identifier or alias, target only that gap in the next round. Deduplicate against earlier results and preserve all explicit constraints. Stop as soon as there is sufficient evidence, no useful new lead remains, or three rounds including the initial query have run. Distinguish unanswered claims from unavailable sources.
+
+For example, if asked "Find the decision in the April email thread," use a ticket identifier from the thread to search April email again. A ticket mentioned in the thread is a lead, not proof of approval. Cite the confirmation email or explicitly leave the decision unresolved.
 
 ### 6. Present Unified Results
 
@@ -141,7 +147,7 @@ Also found:
 ### 7. Handle Edge Cases
 
 **Ambiguous queries:**
-If the query could mean multiple things, ask one clarifying question before searching:
+Ask one clarifying question before searching only if distinct interpretations materially change the search scope. Otherwise label the plausible matches. For example:
 ```
 "API redesign" could refer to a few things. Are you looking for:
 1. The REST API v2 redesign (Project Aurora)
@@ -169,10 +175,10 @@ Results above are from [successful sources] only.
 
 ## Notes
 
-- Always search multiple sources in parallel — never sequentially
+- Parallelize independent searches within each round.
 - Synthesize results into answers, do not just list raw search results
 - Include source attribution so users can dig deeper
 - Respect the user's filter syntax and apply it appropriately per source
-- When a query mentions a specific person, search for their messages/docs/mentions across all sources
+- When a query mentions a specific person, search for relevant messages, documents and mentions within the requested scope
 - For time-sensitive queries, prioritize recency in ranking
 - If only one source is connected, still provide useful results from that source

@@ -1,0 +1,29 @@
+# Knowledge edition · 2026-12-19
+
+Existing plugin directories and skill IDs remain intact. The fork uses its own marketplace ID, `jonatan-work-plugins`. Five local plugins were added. No external marketplace entries were imported from Matt or ECC. The Data plugin restores the owner’s v4.4.1 text routing and visualization fixes, including PDF placeholder handling. See [the source map](SKILL-SOURCES.md).
+
+| Plugin | Skills | New | Updated |
+|---|---:|---:|---:|
+| [cowork-plugin-management](cowork-plugin-management/README.md) | 3 | 1 | 1 |
+| [data](data/README.md) | 14 | 2 | 4 |
+| [design](design/README.md) | 9 | 2 | 1 |
+| [engineering](engineering/README.md) | 17 | 7 | 6 |
+| [enterprise-search](enterprise-search/README.md) | 5 | 0 | 2 |
+| [product-management](product-management/README.md) | 9 | 1 | 2 |
+| [productivity](productivity/README.md) | 9 | 5 | 0 |
+| [academic-research](academic-research/README.md) | 3 | 3 | 0 |
+| [ai-engineering](ai-engineering/README.md) | 3 | 3 | 0 |
+| [infrastructure](infrastructure/README.md) | 7 | 7 | 0 |
+| [multimedia](multimedia/README.md) | 4 | 4 | 0 |
+| [security](security/README.md) | 3 | 3 | 0 |
+
+## 1.1 · Audit fixes
+
+- Restore all six connector manifests in the ZIP and leave Definite unconfigured until a real endpoint is supplied.
+- Align rupiah and signed currency labels across charts, handle SVG/JPEG placeholders and tighten PDF checks.
+- Reject malformed CSV rows, numeric copies of the target and inconsistent replay metadata. Keep valid quoted multiline fields.
+- Keep generated skills under hidden parent directories in the ZIP. Validate YAML and exclude symlinks, caches and the output itself.
+- Verify skill resources, connectors and more examples with optimization-safe checks. Add [reproducible Data history](provenance/README.md).
+- Clarify installation, search scope, CSV headers, defensive application review and container deployment decisions.
+
+The table counts SKILL.md entries. Script-only fixes, including the data context packager, do not change those counts.

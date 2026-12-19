@@ -24,6 +24,10 @@ Create an Architecture Decision Record (ADR) or evaluate a system design.
 
 See the **system-design** skill for detailed frameworks on requirements gathering, scalability analysis, and trade-off evaluation.
 
+## Decision history
+
+Check the existing decision index and numbering scheme. Mark a draft proposed until acceptance is documented. For a historical entry distinguish the original decision date from the date of recording. If an accepted replacement exists, link it from the old record, link back from the new one and update the index when editing the records. Preserve the original rationale. Use deprecated for a retired decision without a successor.
+
 ## Output — ADR Format
 
 ```markdown

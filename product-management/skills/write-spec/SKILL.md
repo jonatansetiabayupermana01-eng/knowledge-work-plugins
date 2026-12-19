@@ -20,7 +20,7 @@ Write a feature specification or product requirements document (PRD).
 
 ### 1. Understand the Feature
 
-Ask the user what they want to spec. Accept any of:
+Use the stated feature or discussion. Ask what to specify only when the request is unclear. Accept any of:
 - A feature name ("SSO support")
 - A problem statement ("Enterprise customers keep asking for centralized auth")
 - A user request ("Users want to export their data as CSV")
@@ -28,7 +28,7 @@ Ask the user what they want to spec. Accept any of:
 
 ### 2. Gather Context
 
-Ask the user for the following. Be conversational — do not dump all questions at once. Ask the most important ones first and fill in gaps as you go:
+Collect the following from the conversation, prior decisions and available sources in step 3. Ask only about missing decisions that materially affect scope. Treat proposed defaults as open until settled.
 
 - **User problem**: What problem does this solve? Who experiences it?
 - **Target users**: Which user segment(s) does this serve?
@@ -66,6 +66,10 @@ Produce a structured PRD with these sections. See **PRD Structure** below for de
 - **Success Metrics**: Leading indicators (change quickly) and lagging indicators (change over time), with specific targets
 - **Open Questions**: Unresolved questions tagged with who needs to answer (engineering, design, legal, data)
 - **Timeline Considerations**: Hard deadlines, dependencies, and phasing
+
+For each must-have, trace the user need to a visible outcome, the conditions under which it is allowed and the evidence that would demonstrate success. Account for dependencies and failure behavior. Distinguish existing capability from proposed changes. For example, verify that a permitted user can reopen an exported file and an unauthorized user receives no file even through a direct request.
+
+Keep the spec as a draft unless publication was requested. Leave unsupported numbers as proposed targets or open questions.
 
 ### 5. Review and Iterate
 

@@ -5,8 +5,8 @@ A product management plugin primarily designed for [Cowork](https://claude.com/p
 ## Installation
 
 ```
-claude plugin marketplace add anthropics/knowledge-work-plugins
-claude plugin install product-management@knowledge-work-plugins
+claude plugin marketplace add .
+claude plugin install product-management@jonatan-work-plugins
 ```
 
 ## What It Does
@@ -116,3 +116,19 @@ Connect your project management and communication tools for the best experience.
 
 **Additional options:**
 - See [CONNECTORS.md](CONNECTORS.md) for alternative tools in each category
+
+## Skill guide
+
+| Skill | When to use it |
+|---|---|
+| [competitive-brief](skills/competitive-brief/SKILL.md) | Create a competitive analysis brief for one or more competitors or a feature area. |
+| [metrics-review](skills/metrics-review/SKILL.md) | Review and analyze product metrics with trend analysis and actionable insights. |
+| [product-brainstorming](skills/product-brainstorming/SKILL.md) | Brainstorm product ideas, explore problem spaces, and challenge assumptions as a thinking partner. |
+| [roadmap-update](skills/roadmap-update/SKILL.md) | Update, create, or reprioritize your product roadmap. |
+| [sprint-planning](skills/sprint-planning/SKILL.md) | Plan a sprint — scope work, estimate capacity, set goals, and draft a sprint plan. |
+| [stakeholder-update](skills/stakeholder-update/SKILL.md) | Generate a stakeholder update tailored to audience and cadence. |
+| [synthesize-research](skills/synthesize-research/SKILL.md) | Synthesize user research from interviews, surveys, and feedback into structured insights. |
+| [wayfinder](skills/wayfinder/SKILL.md) | Map a large product decision across multiple sessions when the destination is clear but several dependent choices remain open. |
+| [write-spec](skills/write-spec/SKILL.md) | Write a feature spec or PRD from a problem statement or feature idea. |
+
+See [source credits](THIRD-PARTY-NOTICES.md).

@@ -1,12 +1,12 @@
 # Enterprise Search
 
-An enterprise search plugin primarily designed for [Cowork](https://claude.com/product/cowork), Anthropic's agentic desktop application — though it also works in Claude Code. Search across all your company's tools in one place — email, chat, documents, and wikis — without switching between apps.
+An enterprise search plugin primarily designed for [Cowork](https://claude.com/product/cowork), Anthropic's agentic desktop application — though it also works in Claude Code. Find evidence in selected email, chat, documents and wikis.
 
 ---
 
 ## How It Works
 
-One query searches all your connected tools simultaneously. Claude decomposes your question, runs targeted searches across every source, and synthesizes the results into a single coherent answer with source attribution.
+Claude searches only the requested sources, dates and channels. Ask for email from last week and the search stays in that mailbox and time window. If a source is unavailable, the answer states what could be checked.
 
 ```
 You: "What did we decide about the API redesign?"
@@ -48,7 +48,7 @@ Each source is an MCP connection. Add more sources in your MCP settings to expan
 
 | Command | What it does |
 |---------|--------------|
-| `/search` | Search across all connected sources in one query |
+| `/search` | Find and cite evidence within the requested scope |
 | `/digest` | Generate a daily or weekly digest of activity across all sources |
 
 ### Search
@@ -136,10 +136,10 @@ Result: "Based on message history and doc authorship,
 
 ```bash
 # 1. Install
-claude plugin marketplace add anthropics/knowledge-work-plugins
-claude plugin install enterprise-search@knowledge-work-plugins
+claude plugin marketplace add .
+claude plugin install enterprise-search@jonatan-work-plugins
 
-# 2. Search across everything
+# 2. Search selected sources
 /enterprise-search:search [your question here]
 
 # 3. Get a digest
@@ -154,4 +154,16 @@ The more sources you connect via MCP, the more complete your search results. Sta
 
 Knowledge workers spend hours every week hunting for information scattered across tools. The answer exists somewhere — in a Slack thread, an email chain, a doc, a wiki page — but finding it means searching each tool individually, cross-referencing results, and hoping you checked the right place.
 
-Enterprise Search treats all your tools as one searchable knowledge base. One query, all sources, synthesized results. Your company's knowledge shouldn't be locked in silos. Search everything at once.
+For broader coverage, explicitly include other sources or widen the date range.
+
+## Skill guide
+
+| Skill | When to use it |
+|---|---|
+| [digest](skills/digest/SKILL.md) | Generate a daily or weekly digest of activity across all connected sources. |
+| [knowledge-synthesis](skills/knowledge-synthesis/SKILL.md) | Combines search results from multiple sources into coherent, deduplicated answers with source attribution. |
+| [search](skills/search/SKILL.md) | Find and cite evidence across connected sources within the requested scope. |
+| [search-strategy](skills/search-strategy/SKILL.md) | Query decomposition and multi-source search orchestration. |
+| [source-management](skills/source-management/SKILL.md) | Manages connected MCP sources for enterprise search. |
+
+See [source credits](THIRD-PARTY-NOTICES.md).

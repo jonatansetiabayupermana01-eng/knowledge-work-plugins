@@ -1,0 +1,8 @@
+{
+  "name": "infrastructure",
+  "version": "1.0.0",
+  "description": "Plan deployments, containers, infrastructure as code and home networks. Check network configurations and interface symptoms.",
+  "author": {
+    "name": "jonatansetiabayupermana01-eng"
+  }
+}

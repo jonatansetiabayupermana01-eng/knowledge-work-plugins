@@ -5,8 +5,8 @@ A productivity plugin primarily designed for [Cowork](https://claude.com/product
 ## Installation
 
 ```
-claude plugin marketplace add anthropics/knowledge-work-plugins
-claude plugin install productivity@knowledge-work-plugins
+claude plugin marketplace add .
+claude plugin install productivity@jonatan-work-plugins
 ```
 
 ## What It Does
@@ -95,3 +95,19 @@ Connect your communication and project management tools for the best experience.
 
 **Additional options:**
 - See [CONNECTORS.md](CONNECTORS.md) for alternative tools in each category
+
+## Skill guide
+
+| Skill | When to use it |
+|---|---|
+| [decision-interview](skills/decision-interview/SKILL.md) | Interview the user to resolve a specific choice when asked to "grill me" or "ask me one question at a time." Use for a live dialogue ending in a decision summary. |
+| [handoff](skills/handoff/SKILL.md) | Prepare a concise continuation brief when a user wants to resume work in another session or transfer a project to a colleague. |
+| [memory-management](skills/memory-management/SKILL.md) | Two-tier memory system that makes Claude a true workplace collaborator. |
+| [planning](skills/planning/SKILL.md) | Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. |
+| [start](skills/start/SKILL.md) | Initialize the productivity system and open the dashboard. |
+| [task-management](skills/task-management/SKILL.md) | Simple task management using a shared TASKS.md file. |
+| [teach](skills/teach/SKILL.md) | Teach a concept or practical skill through a short lesson, guided practice, and feedback. |
+| [to-questionnaire](skills/to-questionnaire/SKILL.md) | Draft an asynchronous questionnaire or meeting worksheet for someone else whose information is needed to make a decision. |
+| [update](skills/update/SKILL.md) | Sync tasks and refresh memory from your current activity. |
+
+See [source credits](THIRD-PARTY-NOTICES.md).
