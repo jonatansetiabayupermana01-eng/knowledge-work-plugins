@@ -124,6 +124,7 @@ See [CONNECTORS.md](CONNECTORS.md) for the full list of supported integrations.
 | [design-critique](skills/design-critique/SKILL.md) | Get structured design feedback on usability, hierarchy, and consistency. |
 | [design-handoff](skills/design-handoff/SKILL.md) | Generate developer handoff specs from a design. |
 | [design-system](skills/design-system/SKILL.md) | Audit, document, or extend your design system. |
+| [extract-design-md](skills/extract-design-md/SKILL.md) | Extract a DESIGN.md design system from frontend source code or a live website URL. |
 | [frontend-design-direction](skills/frontend-design-direction/SKILL.md) | Choose a visual direction for a web page, application, or dashboard before implementation or redesign. |
 | [motion-design](skills/motion-design/SKILL.md) | Design or implement web interface motion for state changes, transitions, dragging, and gestures. |
 | [research-synthesis](skills/research-synthesis/SKILL.md) | Synthesize user research into themes, insights, and recommendations. |

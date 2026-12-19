@@ -104,6 +104,7 @@ Connect your communication and project management tools for the best experience.
 | [handoff](skills/handoff/SKILL.md) | Prepare a concise continuation brief when a user wants to resume work in another session or transfer a project to a colleague. |
 | [memory-management](skills/memory-management/SKILL.md) | Two-tier memory system that makes Claude a true workplace collaborator. |
 | [planning](skills/planning/SKILL.md) | Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. |
+| [prompt-enhancer](skills/prompt-enhancer/SKILL.md) | Turn a rough or vague request into a clear, structured prompt before work starts. |
 | [start](skills/start/SKILL.md) | Initialize the productivity system and open the dashboard. |
 | [task-management](skills/task-management/SKILL.md) | Simple task management using a shared TASKS.md file. |
 | [teach](skills/teach/SKILL.md) | Teach a concept or practical skill through a short lesson, guided practice, and feedback. |

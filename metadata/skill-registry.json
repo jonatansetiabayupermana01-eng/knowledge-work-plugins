@@ -1213,6 +1213,39 @@
         "references/laravel-security.md": "9bbf1cdaef4ce5384bdffb93fee5ea26ad37bb17622f3c10b261401816f2fed6",
         "references/springboot-security.md": "21a725b6792da2c07525638462ec5e33d6bc9ed566333fa67b4134605b78e227"
       }
+    },
+    {
+      "skill": "design/extract-design-md",
+      "path": "design/skills/extract-design-md/SKILL.md",
+      "status": "adapted",
+      "source_urls": [
+        "https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md"
+      ],
+      "base_sha256": null,
+      "sha256": "1e71a27e09ce762ac9b5d7380a2269e59c19f766fe904a4568bf8f3a26f27d82",
+      "files": {
+        "LICENSE": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42",
+        "SKILL.md": "1e71a27e09ce762ac9b5d7380a2269e59c19f766fe904a4568bf8f3a26f27d82",
+        "examples/DESIGN.md": "9a14478effd073d9fefc1f0e1084aab299078603d248406f1381462cd5a01c26",
+        "references/angular.md": "d43ea54ae1fb25d72f4d2ae28df73bf3c16b92d9da35a6638f5aa572ceeff8b3",
+        "references/plain-css.md": "a4e7a8efa8d8d7b33a214a4b146263bb029ba4ead478305436e7bb7ebeace80a",
+        "references/react-tailwind.md": "9b48abffd0240e7721edaa1526674699fbaaab5838efb5fac0276b7e5efc8e15",
+        "references/svelte.md": "f17530d1f2274ef5a8764355c979c992fe5c64a88a03270b69f43099fc117b9b",
+        "references/vue.md": "df8f4d1e166e4cca4d01a60f28a1ecf35ce45787669a79008ea0cad1ec709f9f",
+        "scripts/extract-live-url.mjs": "5b25a31a30b6e06930cfdaba648ecd02db3281e0da8f2d79ddd64f9a36602a9a",
+        "tests/extract-live-url.test.mjs": "6344eceb5b0402c25113bfcf052d2a996bd34c02b7029d52131bfea0e248e8c6"
+      }
+    },
+    {
+      "skill": "productivity/prompt-enhancer",
+      "path": "productivity/skills/prompt-enhancer/SKILL.md",
+      "status": "original",
+      "source_urls": [],
+      "base_sha256": null,
+      "sha256": "bdd05f8a4bb7d251bb7ad4ed384d600c8feaf63a75f1e890db3fc4c1b2960c6f",
+      "files": {
+        "SKILL.md": "bdd05f8a4bb7d251bb7ad4ed384d600c8feaf63a75f1e890db3fc4c1b2960c6f"
+      }
     }
   ],
   "deferred": {
