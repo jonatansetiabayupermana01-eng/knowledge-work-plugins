@@ -1,8 +1,20 @@
 # Cowork Plugin Management
 
-## Changes in this fork
+## Installation
 
-- **[create-cowork-plugin](skills/create-cowork-plugin/SKILL.md)** (extended) — Guide users through creating a new plugin from scratch in a cowork session. Use when users want to create a plugin, build a plugin, make a new plugin, develop a plugin, scaffold a plugin, start a plugin from scratch, or design a plugin. This skill requires Cowork mode with access to the outputs directory for delivering the final .plugin file.
-- **[writing-for-agents](skills/writing-for-agents/SKILL.md)** (adapted) — Write or tighten instructions for an AI assistant in SKILL.md, AGENTS.md, or project guidance. Use to improve task triggers, reduce duplicated context, or make completion checks explicit. Leave whole-plugin packaging to create-cowork-plugin.
+Run from the marketplace root.
+
+```bash
+claude plugin marketplace add .
+claude plugin install cowork-plugin-management@knowledge-work-plugins
+```
+
+## Skill guide
+
+| Skill | When to use it |
+|---|---|
+| [cowork-plugin-customizer](skills/cowork-plugin-customizer/SKILL.md) | Customize a Claude Code plugin for a specific organization's tools and workflows. |
+| [create-cowork-plugin](skills/create-cowork-plugin/SKILL.md) | Guide users through creating a new plugin from scratch in a cowork session. |
+| [writing-for-agents](skills/writing-for-agents/SKILL.md) | Write or tighten instructions for an AI assistant in SKILL.md, AGENTS.md, or project guidance. |
 
 See [source credits](THIRD-PARTY-NOTICES.md).

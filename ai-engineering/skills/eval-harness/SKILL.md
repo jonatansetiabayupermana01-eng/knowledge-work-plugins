@@ -17,6 +17,6 @@ Example for invoice extraction: a two-line invoice with values 12 and 8 and no t
 
 Prefer executable checks for schemas, arithmetic and state changes. Use a rubric with contrasting examples for subjective criteria. Calibrate reviewers on a shared sample and resolve disagreement explicitly. Keep model grades separate from human labels and check grader bias by hiding variant names and reversing presentation order.
 
-Choose the reliability question in advance. For groups of k fresh attempts on each case, pass@k counts cases with at least one success and pass^k counts cases where all k succeeded. With three attempts, results [pass, fail, pass] meet the first criterion only. Report incomplete groups separately. Track critical failures independently of mean scores.
+Choose the reliability question in advance. For groups of k fresh attempts on each case, pass@k is the share of complete cases with at least one success. Pass^k is the share where all k succeeded. With three attempts, results [pass, fail, pass] meet the first criterion only. Report incomplete groups separately. Track critical failures independently of mean scores.
 
 Deliver the case table, scoring procedure, thresholds, holdout policy and what the evaluation cannot establish. A plan contains no observed results.

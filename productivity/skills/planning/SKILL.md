@@ -1,11 +1,11 @@
 ---
 name: planning
-description: Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. Use for "plan my approach" or "how do I tackle this?" Leave task list updates and sprint allocation to their own workflows.
+description: Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. Use for "plan my approach" or "how do I tackle this?" when the requested outcome is a sequence of steps. Leave task list updates and sprint allocation to their own workflows.
 ---
 
 # Plan one assignment
 
-For a direct question, answer it. When a plan will help, match its depth to the uncertainty. Keep the plan in the reply unless the user requests a file.
+For "plan how to finish my report," return a short ordered checklist with each output and its check. For a direct question, answer it. When a plan will help, match its depth to the uncertainty. Keep the plan in the reply unless the user requests a file.
 
 1. State the outcome, what would count as success, and any real deadline or spending limit. Label assumptions. Ask only about a missing decision that changes the path.
 2. Identify the riskiest unknown and the cheapest check that could change the decision. Capture a baseline if the user wants improvement.

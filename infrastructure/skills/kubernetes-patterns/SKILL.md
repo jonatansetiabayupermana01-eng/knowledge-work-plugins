@@ -1,6 +1,6 @@
 ---
 name: kubernetes-patterns
-description: Review Kubernetes manifests or interpret workload failures from Pod events, probe results, resource limits, Service selectors and rollout status.
+description: Review Kubernetes manifests or diagnose Pod failures, rollouts, resource limits, Service and Ingress routing, namespace configuration, ConfigMaps, Secrets, Jobs and CronJobs.
 ---
 
 # Kubernetes workloads
@@ -17,6 +17,8 @@ Identify cluster context, namespace, revision, workload type and expected traffi
 | Rollout stalls | Desired versus available replicas, surge capacity, image pull events, shutdown time and readiness |
 
 Separate startup, liveness and readiness. A startup probe protects slow initialization. A readiness failure should remove an instance from regular service traffic. A liveness failure can cause a restart. Avoid tying liveness to a shared dependency outage that restarting the process cannot resolve.
+
+For configuration changes, traffic routing or batch failures, use the relevant section of [Kubernetes object checks](references/object-checks.md).
 
 ## Example
 

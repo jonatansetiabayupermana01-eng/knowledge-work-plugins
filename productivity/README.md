@@ -5,7 +5,7 @@ A productivity plugin primarily designed for [Cowork](https://claude.com/product
 ## Installation
 
 ```
-claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
+claude plugin marketplace add .
 claude plugin install productivity@knowledge-work-plugins
 ```
 
@@ -96,12 +96,18 @@ Connect your communication and project management tools for the best experience.
 **Additional options:**
 - See [CONNECTORS.md](CONNECTORS.md) for alternative tools in each category
 
-## Changes in this fork
+## Skill guide
 
-- **[decision-interview](skills/decision-interview/SKILL.md)** (adapted) — Stress-test a plan or design by interviewing the current user about unresolved choices. Use when asked to challenge assumptions, grill an idea, or narrow competing approaches through dialogue.
-- **[handoff](skills/handoff/SKILL.md)** (adapted) — Prepare a concise continuation brief when a user wants to resume work in another session or transfer a project to a colleague. Use for a restart note, handover, or "pick this up tomorrow."
-- **[planning](skills/planning/SKILL.md)** (adapted) — Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. Use for "plan my approach" or "how do I tackle this?" Leave task list updates and sprint allocation to their own workflows.
-- **[teach](skills/teach/SKILL.md)** (adapted) — Teach a concept or practical skill through a short lesson, guided practice, and feedback. Use for tutoring or step-by-step learning when the learner wants to build understanding.
-- **[to-questionnaire](skills/to-questionnaire/SKILL.md)** (adapted) — Draft an asynchronous questionnaire or meeting worksheet for someone else whose information is needed to make a decision. Use when the user wants questions to send to a stakeholder, vendor, or subject expert.
+| Skill | When to use it |
+|---|---|
+| [decision-interview](skills/decision-interview/SKILL.md) | Interview the user to resolve a specific choice when asked to "grill me" or "ask me one question at a time." Use for a live dialogue ending in a decision summary. |
+| [handoff](skills/handoff/SKILL.md) | Prepare a concise continuation brief when a user wants to resume work in another session or transfer a project to a colleague. |
+| [memory-management](skills/memory-management/SKILL.md) | Two-tier memory system that makes Claude a true workplace collaborator. |
+| [planning](skills/planning/SKILL.md) | Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. |
+| [start](skills/start/SKILL.md) | Initialize the productivity system and open the dashboard. |
+| [task-management](skills/task-management/SKILL.md) | Simple task management using a shared TASKS.md file. |
+| [teach](skills/teach/SKILL.md) | Teach a concept or practical skill through a short lesson, guided practice, and feedback. |
+| [to-questionnaire](skills/to-questionnaire/SKILL.md) | Draft an asynchronous questionnaire or meeting worksheet for someone else whose information is needed to make a decision. |
+| [update](skills/update/SKILL.md) | Sync tasks and refresh memory from your current activity. |
 
 See [source credits](THIRD-PARTY-NOTICES.md).

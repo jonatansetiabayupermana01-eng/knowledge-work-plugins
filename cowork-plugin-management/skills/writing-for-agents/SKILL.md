@@ -1,6 +1,6 @@
 ---
 name: writing-for-agents
-description: Write or tighten instructions for an AI assistant in SKILL.md, AGENTS.md, or project guidance. Use to improve task triggers, reduce duplicated context, or make completion checks explicit. Leave whole-plugin packaging to create-cowork-plugin.
+description: Write or tighten instructions for an AI assistant in SKILL.md, AGENTS.md, or project guidance. Use for "rewrite this skill trigger," "shorten AGENTS.md," or a request for clearer completion checks. Leave whole-plugin packaging to create-cowork-plugin.
 ---
 
 # Write instructions a fresh reader can follow

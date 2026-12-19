@@ -1,6 +1,6 @@
 ---
 name: manim-video
-description: Create a precise animated explanation of a formula, algorithm, graph or technical workflow using Manim Community. Use when the request requires a time-based explanation or a Manim scene.
+description: Build or repair a Manim Community scene, including animated proofs, plots and step-by-step explanations of algorithms.
 ---
 
 # Animate a technical explanation
@@ -11,10 +11,10 @@ Check the installed Manim edition and renderer. Use a project environment with M
 
 ## Example scene
 
-Save as `example.py`. Reveal the vertical residual from a prediction of 2 to an observation of 3 at the same input.
+Save in a fresh file named `example.py`. Reveal the vertical residual from a prediction of 2 to an observation of 3 at the same input.
 
 ```python
-from manim import Axes, Create, DashedLine, Dot, FadeIn, Scene, Text, RIGHT, BLUE, YELLOW
+from manim import Axes, Create, DashedLine, Dot, FadeIn, Scene, Text, LEFT, BLUE, YELLOW
 
 class Residual(Scene):
     def construct(self):
@@ -26,7 +26,7 @@ class Residual(Scene):
         gap = DashedLine(predicted, observed, color=YELLOW)
         self.play(Create(axes), Create(line))
         self.play(FadeIn(Dot(observed)), Create(gap))
-        self.play(FadeIn(Text("3 − 2 = 1", font_size=30).next_to(gap, RIGHT)))
+        self.play(FadeIn(Text("3 − 2 = 1", font_size=30).next_to(gap, LEFT)))
         self.wait(2)
 ```
 

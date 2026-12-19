@@ -17,7 +17,7 @@ Start with the decision and the smallest useful quality gain or acceptable loss.
 
 - Per task, divide successes by observed attempts including failures and timeouts. Compare paired rates, then average across tasks with equal weights unless the evaluation specifies a different population. Show wins, ties and losses. For uncertainty, resample independent tasks or task families together with their repeats.
 - Report median elapsed time and spread with the timeout policy. Break out cold and warm caches, input, output and cached tokens. State whether retry overhead is included. Avoid double-counting nested calls.
-- Divide total spend including failures by the number of successes. Zero successes makes this undefined. Mark missing billing as unknown. If estimating, cite the price schedule and date.
+- On matched attempts, divide total spend including failures by the number of successes. Report unmatched spend separately. Zero successes makes this undefined. Mark missing billing as unknown. If estimating, cite the price schedule and date.
 - Show quality and resource use side by side. If no trade-off was specified, describe the choices without declaring a winner.
 
 For example, four paired tasks with one attempt each yield 3 successes for A at $0.60 total and 2 for B at $0.50. A costs $0.20 per success and B costs $0.25. Four tasks offer limited evidence about future work.

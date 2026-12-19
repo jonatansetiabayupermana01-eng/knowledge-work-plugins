@@ -15,13 +15,15 @@ Select the start, middle, extremes, contacts, turns and landings. Increase sampl
 
 ## Sample a bone in Blender Python
 
-Use the verified armature name, bone and actual frames. This example reports evaluated head positions in world space and restores the initial frame. Run it only in an appropriate Blender environment.
+Use the verified armature name, bone and actual frames. This example reports the selected bone’s head in world-space scene units and restores the initial frame and subframe. Convert to physical units only when scale is known. Run it only in an appropriate Blender environment.
 
 ```python
 import bpy
 
 scene = bpy.context.scene
 rig = bpy.data.objects["Armature"]
+if rig.type != "ARMATURE" or "foot.L" not in rig.pose.bones:
+    raise ValueError("Select an armature and a valid foot bone")
 original = scene.frame_current, scene.frame_subframe
 try:
     for frame in (1, 8, 16):

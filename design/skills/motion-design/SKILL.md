@@ -1,6 +1,6 @@
 ---
 name: motion-design
-description: Design or implement web interface motion for state changes, transitions, dragging, and gestures. Use for component animation, reduced motion, or React interaction behavior. Excludes editing video and producing standalone animation.
+description: Design or implement web interface motion for state changes, transitions, dragging, and gestures. Use for "animate this modal," "design drag-to-reorder," or a reduced-motion variant of a React interaction. Excludes editing video and producing standalone animation.
 ---
 
 # Motion for interfaces

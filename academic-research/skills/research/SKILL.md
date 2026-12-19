@@ -1,6 +1,6 @@
 ---
 name: research
-description: Investigate a factual question, verify a technical claim, or compare alternatives using primary sources and a cited brief. For screening a body of scholarship use literature-review. For a critique of supplied work use scholar-evaluation.
+description: Verify a specific factual claim or compare alternatives using primary evidence. Use for a cited answer about current facts, technical behavior or a documented decision. Leave systematic searches and manuscript critiques to the specialized review skills.
 ---
 
 # Research a question
@@ -13,8 +13,8 @@ description: Investigate a factual question, verify a technical claim, or compar
 
 ## Deliver the brief
 
-Lead with the finding and its scope. Cite material facts next to the sentence or table row they support, using stable links or local document locators. Separate observations, inferences and recommendations. Give the next check that could change the decision. Use the requested output format. When a repository note is requested, follow its documentation convention.
+Lead with the finding and its scope. For a simple lookup, a short answer with one decisive citation can suffice. Cite material facts next to the sentence or table row they support, using stable links or local document locators. Separate observations, inferences and recommendations. Give the next check that could change the decision. Use the requested output format. When a repository note is requested, follow its documentation convention.
 
-For an exact quotation, verify the passage against the original and retain its locator. When translating, keep the original excerpt and label the translation separately.
+For a requested quotation, verify the wording against the original and retain its locator. Label translated passages. When both versions are requested, place each translation immediately after the corresponding short original excerpt.
 
 **Example question** — Does a library support streamed exports? Check the release where the option appeared, the API contract and whether the implementation buffers the entire output. An API that accepts a stream establishes interface support. A bounded-memory claim also needs implementation evidence or a measurement under a stated workload.

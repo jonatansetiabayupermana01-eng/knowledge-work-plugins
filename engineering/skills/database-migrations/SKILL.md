@@ -1,6 +1,6 @@
 ---
 name: database-migrations
-description: Plan or implement database schema changes, data backfills and index rollouts. Use for migration order, mixed application versions, lock risks, recovery and post-migration validation.
+description: Plan or implement database schema changes, data backfills and index rollouts. Use for "rename this column without downtime" or "resume an interrupted backfill". Include mixed-version compatibility, lock risks, recovery and verification.
 ---
 
 # Change a database safely

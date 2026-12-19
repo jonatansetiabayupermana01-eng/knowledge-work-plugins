@@ -1,6 +1,6 @@
 ---
 name: mcp-dependency-review
-description: Statically inspect MCP server configuration for mutable npm, Python and container references, package selection ambiguity and missing integrity evidence. Use before approving a workspace MCP configuration.
+description: Statically inspect MCP server configuration for mutable npm, Python and container references, package selection ambiguity and missing integrity evidence. Use before approving .mcp.json, .vscode/mcp.json or another workspace MCP configuration.
 ---
 
 # MCP dependency review
@@ -23,6 +23,8 @@ For a container, locate the image after accounting for option values such as vol
 | npm range, Python inequality or wildcard such as `==1.*` | Multiple versions permitted |
 | Exact npm release or exact Python release such as `==1.2.3` | Direct version specified |
 | Image with well-formed SHA-256 digest of 64 hexadecimal digits | Direct content digest specified |
+
+An HTTPS endpoint alone has no local package selector. Record it separately as a remote service with unverified upstream version. If parsing fails, record the file and error location without reproducing the sensitive line.
 
 For scoped npm packages, the initial @ belongs to the scope. An exact version or digest cannot establish provenance or the integrity of transitive dependencies. A mutable selector is evidence of possible drift, not proof of compromise.
 

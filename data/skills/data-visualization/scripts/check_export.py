@@ -22,8 +22,16 @@ def phrase_pattern(phrase):
     left = right = ""
     if value[0].isdigit():
         left = r"(?<![\w.,+-])(?<![+-] )"
+        # Preserve the sign even when a currency separates it from the digits.
+        # Python lookbehinds must each have a fixed width.
+        for currency in (r"[$€£¥₹]", "rp"):
+            for before in ("", " "):
+                for after in ("", " "):
+                    left += rf"(?<![+-]{before}{currency}{after})"
         if re.match(r"\d{3}(?!\d)", value):
             left += r"(?<!\d )"
+    elif re.match(r"(?:[$€£¥₹]|rp) ?\d", value):
+        left = r"(?<![+-])(?<![+-] )"
     if value[-1].isdigit():
         right = r"(?!\w|[.,]\d| ?[%‰]| \d{3}(?!\d))"
     elif value[-1] in "%‰":
@@ -130,6 +138,8 @@ def check(path, size=None, pages=None, expected=(), allow_empty=False):
         with Image.open(path) as im:
             if im.format != "PNG":
                 raise ValueError("Expected PNG content")
+            if getattr(im, "is_animated", False):
+                errors.append("Animated PNG requires frame-by-frame inspection")
             im.load()
             dimensions.append(list(im.size))
             if im.info.get("DataStatus") == "empty" and not allow_empty:
@@ -145,7 +155,8 @@ def check(path, size=None, pages=None, expected=(), allow_empty=False):
             if not doc.is_pdf or doc.needs_pass or not doc.page_count:
                 raise ValueError("Expected a readable, nonempty PDF")
             # New exports use standard Keywords. v4.4 wrote a custom Info key.
-            empty = (doc.metadata.get("keywords") == "DataStatus=empty" or
+            tags = re.split(r"[,;\s]+", doc.metadata.get("keywords") or "")
+            empty = ("DataStatus=empty" in tags or
                      doc.xref_get_key(-1, "Info/DataStatus") == ("string", "empty"))
             if empty and not allow_empty:
                 errors.append("No-data placeholder")

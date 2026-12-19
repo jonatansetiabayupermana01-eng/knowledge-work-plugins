@@ -1,6 +1,6 @@
 ---
 name: search
-description: Search across all connected sources in one query. Trigger with "find that doc about...", "what did we decide on...", "where was the conversation about...", or when looking for a decision, document, or discussion that could live in chat, email, cloud storage, or a project tracker.
+description: Find and cite evidence across connected sources within the requested scope. Trigger with "find that doc about...", "what did we decide on...", "where was the conversation about...", or when looking for a decision, document, or discussion that could live in chat, email, cloud storage, or a project tracker.
 argument-hint: "<query>"
 ---
 
@@ -23,7 +23,7 @@ Before searching, determine which MCP sources are available. Attempt to identify
 - **~~CRM** — CRM tools
 - **~~knowledge base** — knowledge base tools
 
-If no MCP sources are connected:
+If no source in scope is available, report that limitation and stop. Do not substitute a different source. If no MCP sources are connected, explain how to connect one:
 ```
 To search across your tools, you'll need to connect at least one source.
 Check your MCP settings to add ~~chat, ~~email, ~~cloud storage, or other tools.
@@ -105,6 +105,8 @@ For each source:
 
 Name any missing or disputed claim. If a result supplies a useful lead, such as an identifier or alias, target only that gap in the next round. Deduplicate against earlier results and preserve all explicit constraints. Stop as soon as there is sufficient evidence, no useful new lead remains, or three rounds including the initial query have run. Distinguish unanswered claims from unavailable sources.
 
+For example, if asked "Find the decision in the April email thread," use a ticket identifier from the thread to search April email again. A ticket mentioned in the thread is a lead, not proof of approval. Cite the confirmation email or explicitly leave the decision unresolved.
+
 ### 6. Present Unified Results
 
 Format the response as a synthesized answer, not a raw list of results:
@@ -145,7 +147,7 @@ Also found:
 ### 7. Handle Edge Cases
 
 **Ambiguous queries:**
-If the query could mean multiple things, ask one clarifying question before searching:
+Ask one clarifying question before searching only if distinct interpretations materially change the search scope. Otherwise label the plausible matches. For example:
 ```
 "API redesign" could refer to a few things. Are you looking for:
 1. The REST API v2 redesign (Project Aurora)

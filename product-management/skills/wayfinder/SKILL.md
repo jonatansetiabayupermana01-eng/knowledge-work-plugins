@@ -1,6 +1,6 @@
 ---
 name: wayfinder
-description: Map a large product decision across multiple sessions when the destination is clear but several dependent choices remain open. Use to resume a decision map or identify the next decision before writing a delivery plan.
+description: Map a large product decision across multiple sessions when the destination is clear but several dependent choices remain open. Use for "map the open decisions for our launch" or "resume last week’s decision map." Return dependencies between choices before scheduling work.
 ---
 
 # Map decisions across sessions

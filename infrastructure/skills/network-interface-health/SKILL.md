@@ -9,7 +9,7 @@ Identify the actual interface, peer port, expected link rate, symptom window and
 
 ## Interpret changes
 
-Compute the difference between samples and divide by elapsed seconds for a rate. If the interface reset, the counter wrapped or the units differ, establish a new baseline. Avoid adding a total error count to the subcounts already included in it.
+Compute the difference between samples and divide by elapsed seconds for a rate. Convert compatible units first. If the interface reset, the counter wrapped or the measurements cannot be aligned, establish a new baseline. With one snapshot, report the current state and request a second sample before claiming a trend. Avoid adding a total error count to the subcounts already included in it.
 
 | Pattern | First comparison |
 |---|---|

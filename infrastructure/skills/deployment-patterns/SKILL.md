@@ -16,7 +16,7 @@ Identify the deployable artifact, current healthy version, traffic pattern, stat
 | Canary | Comparable control traffic and meaningful volume exist | Cohort selection, minimum observations, guardrails and abort path |
 | Maintenance window | An unavoidable exclusive migration or interruption is accepted | Restore rehearsal, downtime estimate, owner and communication plan |
 
-Promote the same identified artifact across environments. Keep environment configuration separate. Define readiness checks, a representative business operation and an observable failure signal. Use agreed limits and baseline data. A quiet canary with too few requests warrants more evidence.
+Promote the same identified artifact across environments. Keep environment configuration separate. Define readiness checks, a representative business operation and an observable failure signal. Use agreed limits and baseline data. Mark unprovided thresholds as pending decisions and leave promotion unresolved. A quiet canary with too few requests warrants more evidence.
 
 ## Example
 

@@ -1,6 +1,6 @@
 ---
 name: scholar-evaluation
-description: Critique a supplied paper, proposal, thesis chapter or set of studies against a common rubric. Check methods, reproducibility, inference and citation support. Evaluate the work itself.
+description: Appraise the validity of claims in supplied papers, research proposals or thesis chapters using a common rubric. Check methods, reproducibility, inference and citation support. Evaluate the work itself.
 ---
 
 # Evaluate scholarly work
@@ -17,6 +17,6 @@ Identify the artifact, question and requested depth. For a proposal assess the p
 
 ## Give actionable feedback
 
-Lead with the strongest supported conclusion. For each material issue provide the section or page, evidence, effect on the conclusion and smallest useful revision. Classify each claim as supported, partly supported, contradicted or unresolved. Prioritize validity issues over wording. Avoid scoring individuals.
+Lead with the strongest supported conclusion, or say why the available evidence cannot justify one. If only an abstract is available, limit the appraisal to its contents. For each material issue provide the section or page, evidence, effect on the conclusion and smallest useful revision. Classify each claim as supported, partly supported, contradicted or unresolved. Prioritize validity issues over wording. Avoid scoring individuals.
 
 **Example** — A paper reports higher accuracy after splitting repeated observations randomly. If the same entities occur in both sets, the result may support performance on returning entities. A claim about unseen entities needs a separate entity-held-out evaluation. If IDs are missing, describe overlap as an unresolved risk.

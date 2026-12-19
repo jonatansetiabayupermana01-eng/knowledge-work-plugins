@@ -7,7 +7,7 @@ This fork adds [machine-learning](skills/machine-learning/SKILL.md) for developm
 ## Installation
 
 ```
-claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
+claude plugin marketplace add .
 claude plugin install data@knowledge-work-plugins
 ```
 
@@ -127,13 +127,27 @@ This plugin works best when connected to your data infrastructure. Add MCP serve
 
 Configure MCP servers in your `.mcp.json` or Claude Code settings to enable direct data access.
 
-## Changes in this fork
+## Local setup
 
-- **[analyze](skills/analyze/SKILL.md)** (restored) — Answer metric lookups, investigate trends, compare groups or write stakeholder reports. Use for text-only captions, slide titles and dashboard summaries. Route chart rendering or plotting code to create-viz.
-- **[data-visualization](skills/data-visualization/SKILL.md)** (restored) — Select, critique or explain charts. Use for visual storytelling, dashboard annotations, accessibility and Python plotting patterns. For chart specifications alone, describe the design without generating a file.
-- **[machine-learning](skills/machine-learning/SKILL.md)** (extended) — Train, tune or compare machine learning models for classification, regression, forecasting or clustering. Build baselines and run cross-validation on tabular data. Assess whether an existing rule needs a predictive model. Route independent audits to validate-model.
-- **[pytorch-patterns](skills/pytorch-patterns/SKILL.md)** (adapted) — Implement or debug PyTorch modules, tensor shapes, datasets, training loops, evaluation mode and checkpoints. Use for explicit PyTorch work or existing torch code. Leave general tabular baselines to machine-learning and independent performance audits to validate-model.
-- **[recsys-pipeline-architect](skills/recsys-pipeline-architect/SKILL.md)** (adapted) — Design or implement a top-K recommendation pipeline, feed or reranker around an existing scorer. Use for candidate retrieval, eligibility, ranking, diversity and selection. Exclude simple sorting questions, model training alone and independent audits.
-- **[validate-model](skills/validate-model/SKILL.md)** (extended) — Audit existing models, experiments, notebooks and predictions. Check overfitting, train-validation gaps, leakage, split validity, metric errors, test reuse, training-serving discrepancies and performance claims. Skip training and tuning.
+Snowflake, Databricks and Definite require a configured endpoint. See [Connectors](CONNECTORS.md). The data context packager requires Python 3.10+ and PyYAML and produces a ZIP archive.
+
+## Skill guide
+
+| Skill | When to use it |
+|---|---|
+| [analyze](skills/analyze/SKILL.md) | Answer metric lookups, investigate trends, compare groups or write stakeholder reports. |
+| [build-dashboard](skills/build-dashboard/SKILL.md) | Build an interactive HTML dashboard with charts, filters, and tables. |
+| [create-viz](skills/create-viz/SKILL.md) | Create, revise or code publication-quality Python charts from query results, CSV or DataFrames. |
+| [data-context-extractor](skills/data-context-extractor/SKILL.md) | Generate or improve a company-specific data analysis skill by extracting tribal knowledge from analysts. |
+| [data-visualization](skills/data-visualization/SKILL.md) | Select, critique or explain charts. |
+| [explore-data](skills/explore-data/SKILL.md) | Profile and explore a dataset to understand its shape, quality, and patterns. |
+| [machine-learning](skills/machine-learning/SKILL.md) | Train, tune or compare machine learning models for classification, regression, forecasting or clustering. |
+| [pytorch-patterns](skills/pytorch-patterns/SKILL.md) | Implement or debug PyTorch modules, tensor shapes, datasets, training loops, evaluation mode and checkpoints. |
+| [recsys-pipeline-architect](skills/recsys-pipeline-architect/SKILL.md) | Design or implement a top-K recommendation pipeline, feed or reranker around an existing scorer. |
+| [sql-queries](skills/sql-queries/SKILL.md) | Write correct, performant SQL across all major data warehouse dialects (Snowflake, BigQuery, Databricks, PostgreSQL, etc.). |
+| [statistical-analysis](skills/statistical-analysis/SKILL.md) | Apply statistical methods including descriptive stats, trend analysis, outlier detection, and hypothesis testing. |
+| [validate-data](skills/validate-data/SKILL.md) | QA an analysis before sharing -- methodology, accuracy, and bias checks. |
+| [validate-model](skills/validate-model/SKILL.md) | Audit existing models, experiments, notebooks and predictions. |
+| [write-query](skills/write-query/SKILL.md) | Write optimized SQL for your dialect with best practices. |
 
 See [source credits](THIRD-PARTY-NOTICES.md).

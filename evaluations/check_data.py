@@ -12,13 +12,13 @@ root = Path(__file__).resolve().parents[1] / "data/skills"
 
 def run(script, args, success=True, expected=None):
     result = subprocess.run(
-        [sys.executable, str(root / script), *args],
+        [sys.executable, '-I', '-B', str(root / script), *args],
         text=True, capture_output=True, cwd=t,
         env={**os.environ, 'OPENBLAS_NUM_THREADS':'1', 'OMP_NUM_THREADS':'1'},
     )
     output = result.stdout + result.stderr
-    assert (result.returncode == 0) == success, output[:1200]
-    assert expected is None or expected.lower() in output.lower(), output[:1200]
+    if (result.returncode == 0) != success or (expected and expected.lower() not in output.lower()):
+        raise RuntimeError(f"{script} returned {result.returncode}: {output[:1200]}")
     print('PASS', script, *args)
 
 

@@ -1,6 +1,6 @@
 ---
 name: prototype
-description: Build a disposable interactive experiment to answer a specific question about business logic, state transitions or a UI layout. Use when someone wants to try alternatives before committing to production code.
+description: Build a disposable interactive experiment to answer a specific question about business logic, state transitions or a UI layout. Use for "let me try this flow" or "compare these layouts" before committing to production code. Deliver a runnable demo and a scenario to try.
 ---
 
 # Prototype one decision

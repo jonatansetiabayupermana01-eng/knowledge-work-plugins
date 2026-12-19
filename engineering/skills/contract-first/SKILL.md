@@ -1,6 +1,6 @@
 ---
 name: contract-first
-description: Align independently deployed API or event consumers and providers using a versioned schema, compatible fixtures and contract tests. Use for payload drift, incompatible generated clients or shared schema changes.
+description: Align independently deployed API or event consumers and providers using a versioned schema, compatible fixtures and contract tests. Use for "the client rejects null" or "will the old consumer still work?" Report compatibility by consumer and version.
 ---
 
 # Verify a shared contract

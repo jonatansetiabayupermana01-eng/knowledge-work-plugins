@@ -1,6 +1,6 @@
 ---
 name: homelab-network-setup
-description: Plan a home network or homelab with a gateway, switch, access points, address reservations, local DNS, VLANs or WireGuard remote access. Use for topology and migration decisions.
+description: Plan a home network or homelab with a gateway, switch, access points, address reservations, local DNS, VLANs or WireGuard remote access. Use for topology, migration readiness, DHCP and Pi-hole resolver troubleshooting. For a port negotiating at the wrong speed, start with interface diagnostics.
 ---
 
 # Homelab network planning

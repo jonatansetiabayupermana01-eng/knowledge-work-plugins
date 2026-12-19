@@ -1,6 +1,6 @@
 ---
 name: benchmark
-description: Measure web page performance, HTTP latency or build and test duration before and after a change. Use to investigate a software performance regression. Excludes agent and model evaluation.
+description: Measure web page performance, HTTP latency or build and test duration before and after a change. Use for "did this change slow down the page?" or "compare cold and warm builds". Return timings and a reproducible comparison. Excludes agent and model evaluation.
 ---
 
 # Measure a performance change

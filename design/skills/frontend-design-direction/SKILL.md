@@ -1,6 +1,6 @@
 ---
 name: frontend-design-direction
-description: Choose a visual direction for a web page, application, or dashboard before implementation or redesign. Use when deciding hierarchy, density, typography, and interaction priorities for a specific audience.
+description: Choose a visual direction for a web page, application, or dashboard before implementation or redesign. Use for "propose a visual direction for our dashboard" or a shortlist of layout choices. Leave an audit of an existing screen to design critique.
 ---
 
 # Choose a direction for the interface

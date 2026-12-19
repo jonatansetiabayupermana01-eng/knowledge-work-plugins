@@ -5,7 +5,7 @@ A design productivity plugin primarily designed for [Cowork](https://claude.com/
 ## Installation
 
 ```bash
-claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
+claude plugin marketplace add .
 claude plugin install design@knowledge-work-plugins
 ```
 
@@ -15,11 +15,11 @@ Explicit workflows you invoke with a slash command:
 
 | Command | Description |
 |---|---|
-| `/critique` | Get structured design feedback — usability, visual hierarchy, accessibility, and consistency |
+| `/design-critique` | Get structured design feedback — usability, visual hierarchy, accessibility, and consistency |
 | `/design-system` | Audit, document, or extend your design system — components, tokens, patterns |
-| `/handoff` | Generate developer handoff specs — measurements, tokens, states, interactions, and edge cases |
+| `/design-handoff` | Generate developer handoff specs — measurements, tokens, states, interactions, and edge cases |
 | `/ux-copy` | Write or review UX copy — microcopy, error messages, empty states, onboarding flows |
-| `/accessibility` | Run an accessibility audit — WCAG compliance, color contrast, screen reader, and keyboard navigation |
+| `/accessibility-review` | Run an accessibility audit — WCAG compliance, color contrast, screen reader, and keyboard navigation |
 | `/research-synthesis` | Synthesize user research — interviews, surveys, usability tests into actionable insights |
 
 All commands work **standalone** (describe your design or paste screenshots) and get **supercharged** with MCP connectors.
@@ -42,7 +42,7 @@ Domain knowledge Claude uses automatically when relevant:
 ### Getting Design Feedback
 
 ```
-/critique
+/design-critique
 ```
 
 Share a Figma link, screenshot, or describe your design. Get structured feedback on usability, visual hierarchy, consistency, and accessibility.
@@ -66,7 +66,7 @@ Get context-appropriate copy with tone guidance, alternatives, and localization 
 ### Developer Handoff
 
 ```
-/handoff
+/design-handoff
 ```
 
 Share a Figma link and get a complete spec: measurements, design tokens, component states, interaction notes, and edge cases.
@@ -74,7 +74,7 @@ Share a Figma link and get a complete spec: measurements, design tokens, compone
 ### Accessibility Check
 
 ```
-/accessibility
+/accessibility-review
 ```
 
 Share a design or URL. Get a WCAG 2.1 AA compliance report with specific issues, severity, and remediation steps.
@@ -116,10 +116,18 @@ Connect your tools for a richer experience:
 
 See [CONNECTORS.md](CONNECTORS.md) for the full list of supported integrations.
 
-## Changes in this fork
+## Skill guide
 
-- **[accessibility-review](skills/accessibility-review/SKILL.md)** (extended) — Run an accessibility review for WCAG 2.1 or 2.2 AA on a design or page, or inspect native mobile interactions. Trigger with "audit accessibility", "check a11y", "is this accessible?", or when reviewing a design for color contrast, keyboard navigation, touch target size, or screen reader behavior before handoff.
-- **[frontend-design-direction](skills/frontend-design-direction/SKILL.md)** (adapted) — Choose a visual direction for a web page, application, or dashboard before implementation or redesign. Use when deciding hierarchy, density, typography, and interaction priorities for a specific audience.
-- **[motion-design](skills/motion-design/SKILL.md)** (adapted) — Design or implement web interface motion for state changes, transitions, dragging, and gestures. Use for component animation, reduced motion, or React interaction behavior. Excludes editing video and producing standalone animation.
+| Skill | When to use it |
+|---|---|
+| [accessibility-review](skills/accessibility-review/SKILL.md) | Run an accessibility review for WCAG 2.1 or 2.2 AA on a design or page, or inspect native mobile interactions. |
+| [design-critique](skills/design-critique/SKILL.md) | Get structured design feedback on usability, hierarchy, and consistency. |
+| [design-handoff](skills/design-handoff/SKILL.md) | Generate developer handoff specs from a design. |
+| [design-system](skills/design-system/SKILL.md) | Audit, document, or extend your design system. |
+| [frontend-design-direction](skills/frontend-design-direction/SKILL.md) | Choose a visual direction for a web page, application, or dashboard before implementation or redesign. |
+| [motion-design](skills/motion-design/SKILL.md) | Design or implement web interface motion for state changes, transitions, dragging, and gestures. |
+| [research-synthesis](skills/research-synthesis/SKILL.md) | Synthesize user research into themes, insights, and recommendations. |
+| [user-research](skills/user-research/SKILL.md) | Plan, conduct, and synthesize user research. |
+| [ux-copy](skills/ux-copy/SKILL.md) | Write or review UX copy — microcopy, error messages, empty states, CTAs. |
 
 See [source credits](THIRD-PARTY-NOTICES.md).

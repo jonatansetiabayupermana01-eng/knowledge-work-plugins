@@ -72,6 +72,8 @@ For native apps, use [WCAG2ICT](https://www.w3.org/TR/wcag2ict-22/) as informati
 4. Color contrast verification
 5. Zoom to 200% — does layout break?
 
+For a screenshot-only review, report observable issues and list runtime checks separately. A visible focus ring in one frame cannot establish tab order. Treat examples in the template as placeholders, omit untested results from issue counts and include an explicit "Unverified" list.
+
 ## Output
 
 ```markdown
@@ -131,8 +133,7 @@ If **~~design tool** is connected:
 - Check component ARIA roles and keyboard behavior in the design spec
 
 If **~~project tracker** is connected:
-- Create tickets for each accessibility finding with severity and WCAG criterion
-- Link findings to existing accessibility remediation epics
+- Draft findings with severity and criterion. Create or link tracker items only when requested.
 
 ## Tips
 

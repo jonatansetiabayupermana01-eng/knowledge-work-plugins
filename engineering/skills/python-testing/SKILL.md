@@ -1,6 +1,6 @@
 ---
 name: python-testing
-description: Write, run or troubleshoot Python tests with pytest fixtures, parametrization, exception checks and mocks. Use testing-strategy for a general testing plan across components.
+description: Write, run or troubleshoot Python tests with pytest fixtures, parametrization, exception checks and mocks. Use for "parametrize this test" or "why is this fixture leaking state?" Return test cases and results. Use testing-strategy for cross-component plans.
 ---
 
 # Test Python behavior with pytest
@@ -9,7 +9,7 @@ Inspect the project's Python version, package layout, test configuration, existi
 
 ## Example
 
-For a job exporter whose public function returns the number of data records, adapt this fixture and import to the project's actual interface.
+In this example, the exporter always writes a UTF-8 CSV with a fixed `name` column. An empty input produces a header-only file. The return value counts data records, excluding the header. Adapt the expectations and import to the project's actual contract.
 
 ```python
 import csv

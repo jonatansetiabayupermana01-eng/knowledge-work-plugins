@@ -36,7 +36,7 @@ Size means actual PNG pixels or PDF points. Use --allow-empty only for intention
 
 ### Setup and Style
 
-Run setup once. For money set `unit, currency = 'Revenue (USD)', '$'` or `'Revenue (IDR)', 'Rp'`. Otherwise leave currency empty. Set decimal_comma for the audience. Convert timestamps to the reporting zone before grouping. Adjust titles, periods and labels to the audience. Fixed canvases preserve pixel dimensions. Check exported files after resizing.
+Run setup once. For money set `unit, currency = 'Revenue (USD)', '$'` or `'Revenue (IDR)', 'Rp'`. Otherwise leave currency empty. Set decimal_comma=True for Indonesian readers. With Rp, 2,500,000 renders as Rp2,5 jt and 2,500,000,000 as Rp2,5 M. Convert timestamps to the reporting zone before grouping. Adjust titles, periods and labels to the audience. Fixed canvases preserve pixel dimensions. Check exported files after resizing.
 
 ```python
 import warnings
@@ -70,40 +70,52 @@ def no_data(path):
     fig, ax = plt.subplots()
     ax.set_axis_off()
     ax.text(.5, .5, 'No data', ha='center', va='center')
-    pdf = str(path).lower().endswith('.pdf')
-    fig.savefig(path, metadata={'Keywords': 'DataStatus=empty'} if pdf else {'DataStatus': 'empty'})
-    plt.close(fig)
+    from pathlib import Path
+    metadata = {'.pdf': {'Keywords': 'DataStatus=empty'}, '.png': {'DataStatus': 'empty'},
+                '.svg': {'Description': 'DataStatus=empty'}}
+    tags = metadata.get(Path(path).suffix.lower())
+    try:
+        fig.savefig(path, **({'metadata': tags} if tags else {}))
+    finally:
+        plt.close(fig)
 
-def format_number(val, format_type='number', compact=True):
+def format_number(val, format_type='number', compact=True, *, prefix=None, exact=False):
     if pd.isna(val) or not np.isfinite(val):
         return '—'
+    if prefix is None:
+        prefix = currency if format_type == 'currency' else ''
     pct = format_type in ('fraction', 'percent')
-    x = val * 100 if format_type == 'fraction' else val
+    x = abs(float(val)) * (100 if format_type == 'fraction' else 1)
     suffix = '%' if pct else ''
-    if compact and not pct:
-        for power, symbol in [(15,'Q'), (12,'T'), (9,'B'), (6,'M'), (3,'K')]:
-            if abs(x) >= 10**power * .99995:
-                x, suffix = x / 10**power, symbol
-                break
-    places = 2 if pct else 1 if suffix else 3
-    if x and abs(x) < .01:
-        places = max(places, 1 - int(np.floor(np.log10(abs(x)))))
-    text = f'{x:,.{places}f}'.rstrip('0').rstrip('.')
-    if suffix and '.' not in text:
-        text += '.0'
+    if exact:
+        text = np.format_float_positional(x, trim='-')
+    else:
+        if compact and not pct:
+            scales = ([(12,' T'), (9,' M'), (6,' jt'), (3,' rb')] if prefix == 'Rp'
+                      else [(15,'Q'), (12,'T'), (9,'B'), (6,'M'), (3,'K')])
+            for power, symbol in scales:
+                if x >= 10**power:
+                    x, suffix = x / 10**power, symbol
+                    break
+        places = 2 if pct else 1 if suffix else 3
+        if 0 < x < .01:
+            places = max(places, 1 - int(np.floor(np.log10(x))))
+        text = f'{x:,.{places}f}'.rstrip('0').rstrip('.')
+        if suffix and '.' not in text:
+            text += '.0'
     if decimal_comma:
         text = text.translate(str.maketrans(',.', '.,'))
-    return ((currency or '$') if format_type == 'currency' else '') + text + suffix
+    return ('-' if val < 0 else '') + prefix + text + suffix
 
 def labels_for(values, prefix=None):
     prefix = currency if prefix is None else prefix
-    unique = set(pd.Series(values).dropna())
+    values = list(values)
+    unique = {x for x in values if pd.notna(x) and np.isfinite(x)}
     for compact in (True, False):
-        labels = ['—' if pd.isna(x) else prefix + format_number(x, compact=compact) for x in values]
+        labels = [format_number(x, compact=compact, prefix=prefix) for x in values]
         if len(set(labels) - {'—'}) == len(unique):
             return labels
-    return ['—' if pd.isna(x) else prefix + np.format_float_positional(x, trim='-').replace(
-        '.', ',' if decimal_comma else '.') for x in values]
+    return [format_number(x, prefix=prefix, exact=True) for x in values]
 
 def ticks(axis, counts=False):
     if decimal_comma or (currency and not counts):
@@ -111,7 +123,7 @@ def ticks(axis, counts=False):
         prefix = '' if counts else currency
         class Scale(Formatter):
             def __call__(self, x, pos=None):
-                return prefix + format_number(x)
+                return format_number(x, prefix=prefix)
 
             def format_ticks(self, values):
                 return labels_for(values, prefix)
@@ -272,13 +284,15 @@ else:
 
 ### Number Formatting Helpers
 
-Fractions scale by 100. Percentages are already scaled. Keep exact values in the table alongside compact K/M/B/T/Q labels.
+Fractions scale by 100. Percentages are already scaled. Keep exact values in the table. Use rb/jt/M/T for rupiah and K/M/B/T/Q for other units. Leave the currency prefix empty when the unit is unknown.
 
 ```python
 format_number(1/3, 'fraction')  # 33.33% with decimal_comma=False
 ```
 
 ### Interactive Charts with Plotly
+
+The trend uses the same unit and tick labels as the static chart. For scatter plots, set each metric’s unit separately. Supply a prefix only for monetary axes.
 
 ```python
 import plotly.express as px
@@ -294,8 +308,14 @@ elif series.empty:
 else:
     long = pd.concat([pd.DataFrame(dict(date=y.index, category=str(k), value=y.to_numpy()))
                       for k, y in series.items()], ignore_index=True)
-    fig = px.line(long, x='date', y='value', markers=True, **style)
-    fig.update_traces(connectgaps=False)
+    from matplotlib.ticker import MaxNLocator
+    long['label'] = [format_number(v, 'currency', exact=True) for v in long.value]
+    fig = px.line(long, x='date', y='value', markers=True, custom_data=['label'], **style)
+    fig.update_traces(connectgaps=False, hovertemplate='%{customdata[0]}<extra>%{fullData.name}</extra>')
+    lo, hi = long.value.min(), long.value.max()
+    if pd.notna(lo):
+        vals = [lo] if lo == hi else MaxNLocator(6).tick_values(lo, hi)
+        fig.update_yaxes(tickmode='array', tickvals=vals, ticktext=labels_for(vals))
     fig.update_layout(title='Metric Trend by Category', yaxis_title=unit,
                       separators=',.' if decimal_comma else '.,', hovermode='x unified')
     fig.write_html('interactive_chart.html')
@@ -305,6 +325,13 @@ if {'metric_a', 'metric_b'} <= set(df) and not df.empty:
     fig = px.scatter(df.assign(category=df['category'].astype(str)),
                      x='metric_a', y='metric_b', size='size_metric' if 'size_metric' in df else None,
                      hover_data=[c for c in ['name', 'detail_field'] if c in df], **style)
+    # For two monetary metrics, set both prefixes to currency.
+    for field, update, prefix in [('metric_a', fig.update_xaxes, ''), ('metric_b', fig.update_yaxes, '')]:
+        data = numbers(df[field]).dropna()
+        if prefix and not data.empty:
+            from matplotlib.ticker import MaxNLocator
+            vals = MaxNLocator(6).tick_values(data.min(), data.max())
+            update(tickmode='array', tickvals=vals, ticktext=labels_for(vals, prefix))
     fig.update_layout(separators=',.' if decimal_comma else '.,')
     fig.show()
 ```

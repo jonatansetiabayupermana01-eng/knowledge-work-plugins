@@ -16,3 +16,14 @@ Existing plugin directories and skill IDs remain intact. The fork keeps the mark
 | [infrastructure](infrastructure/README.md) | 7 | 7 | 0 |
 | [multimedia](multimedia/README.md) | 4 | 4 | 0 |
 | [security](security/README.md) | 3 | 3 | 0 |
+
+## 1.1 · Audit fixes
+
+- Restore all six connector manifests in the ZIP and leave Definite unconfigured until a real endpoint is supplied.
+- Align rupiah and signed currency labels across charts, handle SVG/JPEG placeholders and tighten PDF checks.
+- Reject malformed CSV rows, numeric copies of the target and inconsistent replay metadata. Keep valid quoted multiline fields.
+- Keep generated skills under hidden parent directories in the ZIP. Validate YAML and exclude symlinks, caches and the output itself.
+- Verify skill resources, connectors and more examples with optimization-safe checks. Add [reproducible Data history](provenance/README.md).
+- Clarify installation, search scope, CSV headers, defensive application review and container deployment decisions.
+
+The table counts SKILL.md entries. Script-only fixes, including the data context packager, do not change those counts.

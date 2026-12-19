@@ -21,7 +21,7 @@ moved {
 }
 ```
 
-This example assumes the old module call was renamed to the new address with equivalent inputs. A move cannot resolve an incompatible provider change.
+This example assumes the old module call was renamed to the new address with equivalent inputs. A move cannot resolve an incompatible provider change. If an address maps to a different object or the old and new module instances differ, obtain the full mapping before proposing a move.
 
 ## Evidence to return
 

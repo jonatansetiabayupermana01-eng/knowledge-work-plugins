@@ -1,6 +1,6 @@
 ---
 name: api-design
-description: Design REST endpoints, HTTP semantics, pagination, filtering, retries and error responses. Use for concrete API choices. Use contract-first when the central question is whether independent consumers and providers agree.
+description: Design REST endpoints, HTTP semantics, pagination, filtering, retries and error responses. Use for "how should this collection paginate?" or "what should POST return?" For mismatched client and server schemas use contract-first.
 ---
 
 # Design a REST API

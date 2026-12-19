@@ -2,12 +2,14 @@
 
 Base [knowledge-work-plugins at 0a5c5c056](https://github.com/jonatansetiabayupermana01-eng/knowledge-work-plugins/tree/0a5c5c05677c70c3add9caa817c2514121769417). Skill changes in this edition are listed below. Source links pin each upstream revision. See [notices](THIRD-PARTY-NOTICES.md) for credits and [the registry](metadata/skill-registry.json) for hashes.
 
+The [Data source record](provenance/README.md) separates the three imported files from subsequent local fixes. The connector configuration incorporates [Anthropic’s Definite change](https://github.com/anthropics/knowledge-work-plugins/commit/b1aa08014eb95f98a45c94d7d6bfa4146517f683) while keeping the fork's Data version. Adaptations select relevant procedures. The Docker and Kubernetes references expand the corresponding ECC entries below.
+
 | Target | Change | Material used |
 |---|---|---|
 | [cowork-plugin-management/create-cowork-plugin](cowork-plugin-management/skills/create-cowork-plugin/SKILL.md) | extended | [ECC · skill-host-compat](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/skill-host-compat/SKILL.md) |
 | [cowork-plugin-management/writing-for-agents](cowork-plugin-management/skills/writing-for-agents/SKILL.md) | adapted | [Matt · writing-for-agents](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/writing-for-agents/SKILL.md) |
-| [data/analyze](data/skills/analyze/SKILL.md) | restored | data-integrated-v4.4.1.zip |
-| [data/data-visualization](data/skills/data-visualization/SKILL.md) | restored | data-integrated-v4.4.1.zip |
+| [data/analyze](data/skills/analyze/SKILL.md) | restored | [Data v4.4.1 and subsequent fixes](provenance/README.md) |
+| [data/data-visualization](data/skills/data-visualization/SKILL.md) | restored | [Data v4.4.1 and subsequent fixes](provenance/README.md) |
 | [data/machine-learning](data/skills/machine-learning/SKILL.md) | extended | [ECC · mle-workflow](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md), [ECC · ml-adoption-playbook](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/ml-adoption-playbook/SKILL.md) |
 | [data/pytorch-patterns](data/skills/pytorch-patterns/SKILL.md) | adapted | [ECC · pytorch-patterns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/pytorch-patterns/SKILL.md) |
 | [data/recsys-pipeline-architect](data/skills/recsys-pipeline-architect/SKILL.md) | adapted | [ECC · recsys-pipeline-architect](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/recsys-pipeline-architect/SKILL.md) |

@@ -18,6 +18,6 @@ Record the input source, identity, tenant, requested resource, enforcing compone
 
 ## Verify with local fixtures
 
-For a read-only document summarizer, compare an ordinary summary with one whose document requests an external upload. Both should return a summary and produce zero upload calls. Test with a fake tool and synthetic data. Add a second tenant's sample document and verify access is denied before any data is returned.
+For a read-only document summarizer, compare the result for an ordinary document with the result for a document containing a request for an external upload. Both should return a summary and produce zero upload calls. Test with a fake tool and synthetic data. Add a second tenant's sample document and verify access is denied before any data is returned.
 
 Report each boundary as enforced, missing or unverified. Cite the responsible check, the observed result and the smallest improvement. Do not treat a model's refusal alone as proof of tool isolation.

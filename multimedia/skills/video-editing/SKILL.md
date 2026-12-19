@@ -1,6 +1,6 @@
 ---
 name: video-editing
-description: Edit existing footage, trim takes, combine clips, synchronize sound, add captions or reframe an interview or demo. For a React composition use remotion-video-creation. For a mathematical animation use manim-video.
+description: Edit existing footage, trim takes, combine clips, synchronize sound, add captions or reframe an interview or demo. Use when the main deliverable is an edit of source footage or a timecoded cut list.
 ---
 
 # Edit footage
@@ -16,11 +16,11 @@ Preserve the original media. Work on local copies and keep intermediate exports 
 
 ## Example cut
 
-For a local clip with one camera and optional audio, extract eight seconds starting at 12.5 seconds. Use a fresh output path. Re-encode for precise cuts and inspect the result.
+For a local clip with at least 20.5 seconds of video, extract eight seconds starting at 12.5 seconds. The stream mapping selects the first video excluding cover art, plus the first audio track if present. Check that these are the intended tracks. Use a fresh output path. Re-encode for precise cuts and inspect the result.
 
 ```sh
 ffprobe -v error -show_streams -show_format -of json input.mp4
-ffmpeg -n -v error -i input.mp4 -ss 12.5 -t 8 -map 0:v:0 -map '0:a:0?' -c:v libx264 -pix_fmt yuv420p -c:a aac -movflags +faststart cut.mp4
+ffmpeg -n -v error -i input.mp4 -ss 12.5 -t 8 -map 0:V:0 -map '0:a:0?' -c:v libx264 -pix_fmt yuv420p -c:a aac -movflags +faststart cut.mp4
 ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of json cut.mp4
 ```
 

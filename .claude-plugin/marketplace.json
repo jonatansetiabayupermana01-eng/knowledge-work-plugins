@@ -28,7 +28,7 @@
       "name": "enterprise-search",
       "displayName": "Enterprise Search",
       "source": "./enterprise-search",
-      "description": "Search across all of your company's tools in one place. Find anything across email, chat, documents, and wikis without switching between apps."
+      "description": "Find and cite evidence in connected email, chat, documents and wikis within the requested scope."
     },
     {
       "name": "cowork-plugin-management",
@@ -1474,27 +1474,32 @@
     {
       "name": "academic-research",
       "source": "./academic-research",
-      "description": "Investigate primary sources, plan literature reviews and evaluate scholarly evidence."
+      "description": "Investigate primary sources, plan literature reviews and evaluate scholarly evidence.",
+      "displayName": "Academic Research"
     },
     {
       "name": "ai-engineering",
       "source": "./ai-engineering",
-      "description": "Design LLM evaluations, compare recorded trials and trace application failures using supplied evidence."
+      "description": "Design LLM evaluations, compare recorded trials and trace application failures using supplied evidence.",
+      "displayName": "AI Engineering"
     },
     {
       "name": "infrastructure",
       "source": "./infrastructure",
-      "description": "Plan deployments, containers, infrastructure as code and home networks. Check network configurations and interface symptoms."
+      "description": "Plan deployments, containers, infrastructure as code and home networks. Check network configurations and interface symptoms.",
+      "displayName": "Infrastructure"
     },
     {
       "name": "multimedia",
       "source": "./multimedia",
-      "description": "Plan and verify video edits, Remotion compositions, Manim explainers and Blender motion inspections."
+      "description": "Plan and verify video edits, Remotion compositions, Manim explainers and Blender motion inspections.",
+      "displayName": "Multimedia"
     },
     {
       "name": "security",
       "source": "./security",
-      "description": "Review application safeguards, agent permissions and MCP dependencies defensively."
+      "description": "Review application safeguards, agent permissions and MCP dependencies defensively.",
+      "displayName": "Security"
     }
   ]
 }

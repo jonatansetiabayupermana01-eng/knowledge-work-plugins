@@ -1,6 +1,6 @@
 ---
 name: mcp-server-patterns
-description: Design, implement or debug a Model Context Protocol server. Use for tool registration, resources, prompts, transport selection, schema validation and client compatibility.
+description: Design, implement or debug a Model Context Protocol server. Use for "my client cannot see this tool", resource and prompt registration, transport selection or validating tool arguments. Return the server design or fix and client checks.
 ---
 
 # Build an MCP server
@@ -20,11 +20,11 @@ Inspect the installed SDK version, dependency lockfile, client capabilities and 
   "description": "Read one invoice visible to the caller by invoice ID.",
   "inputSchema": {
     "type": "object",
-    "properties": {"invoice_id": {"type": "string", "minLength": 1, "maxLength": 64}},
+    "properties": {"invoice_id": {"type": "string", "minLength": 1, "maxLength": 64, "not": {"pattern": "[^a-zA-Z0-9_-]"}}},
     "required": ["invoice_id"],
     "additionalProperties": false
   }
 }
 ```
 
-For a synthetic invoice, check the returned identifier, currency and amount. Reject empty identifiers and unexpected fields. Verify that access from another tenant returns no invoice data. Exercise a timeout and check that the response contains no credentials or internal traces. For writes, test duplicate requests and document whether retries are safe.
+This example assumes IDs contain ASCII letters, digits, underscores or hyphens. Match the real format before use. For a synthetic invoice, check the returned identifier, currency and amount. Reject empty identifiers, whitespace and unexpected fields. Verify that access from another tenant returns no invoice data. Exercise a timeout and check that the response contains no credentials or internal traces. For writes, test duplicate requests and document whether retries are safe.

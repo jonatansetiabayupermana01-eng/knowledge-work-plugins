@@ -31,6 +31,20 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def validate_csv(path):
+    """Prevent implicit index inference and silent padding of short rows."""
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        records = csv.reader(stream, strict=True)
+        try:
+            header = next(records, [])
+            require(header and all(header) and len(header) == len(set(header)), "Check blank or duplicate headers.")
+            for row in records:
+                if row:
+                    require(len(row) == len(header), f"Wrong CSV field count near line {records.line_num}.")
+        except csv.Error as exc:
+            raise ValueError(f"Malformed CSV near line {records.line_num}: {exc}") from exc
+
+
 def validate_keys(values, field):
     """Flag ambiguous IDs rather than merge distinct legitimate codes."""
     seen = {}
@@ -127,9 +141,7 @@ def compare(cfg):
     meta = [c for c in [cfg.target, cfg.time, cfg.group] if c is not None]
     cols = cfg.features + meta
     require(len(set(cols)) == len(cols), "Exclude target and split keys. Use unique features.")
-    with cfg.csv.open(encoding="utf-8-sig", newline="") as stream:
-        header = next(csv.reader(stream), [])
-    require(header and all(header) and len(header) == len(set(header)), "Check blank or duplicate headers.")
+    validate_csv(cfg.csv)
     frame = pd.read_csv(cfg.csv, dtype={c: str for c in meta})
     require(set(cols) <= set(frame), "Missing columns in CSV.")
     x, y = frame[cfg.features], frame[cfg.target]
@@ -137,8 +149,9 @@ def compare(cfg):
     require(all(not x[c].astype(str).equals(y) for c in x), "Exact target copy in features.")
     numeric_y = pd.to_numeric(y, errors="coerce")
     if numeric_y.notna().all():
-        for c in x.select_dtypes(include="number"):
-            require(not np.array_equal(x[c], numeric_y), "Numeric target copy in features.")
+        for c in x:
+            values = pd.to_numeric(x[c], errors="coerce")
+            require(not np.array_equal(values, numeric_y), "Numeric target copy in features.")
     if category:
         validate_keys(y, "class label")
         require(y.nunique() >= 2, "Classification needs two or more classes.")
