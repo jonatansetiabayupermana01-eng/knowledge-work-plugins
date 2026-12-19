@@ -1,4 +1,4 @@
-# Knowledge edition · 2026-12-19
+# Knowledge Work Plugins · 2026-12-19
 
 Existing plugin directories and skill IDs remain intact. The fork keeps the marketplace ID `knowledge-work-plugins`. Five local plugins were added. No external marketplace entries were imported from Matt or ECC. The Data plugin restores the owner’s v4.4.1 text routing and visualization fixes, including PDF placeholder handling. See [the source map](SKILL-SOURCES.md).
 
@@ -16,6 +16,13 @@ Existing plugin directories and skill IDs remain intact. The fork keeps the mark
 | [infrastructure](infrastructure/README.md) | 7 | 7 | 0 |
 | [multimedia](multimedia/README.md) | 4 | 4 | 0 |
 | [security](security/README.md) | 3 | 3 | 0 |
+
+## 1.2 · Skills update against cec41a2
+
+- Data adds structured text extraction, including a local orders example. Validation can reconcile two reports and check the residual with decimal arithmetic.
+- Engineering adds commit and PR drafting, plus explicit implementation from tickets. The existing guides add domain vocabulary, codebase onboarding and pre-PR verification.
+- Cowork Plugin Management adds session retrospectives and a read-only scan of explicitly changed skills.
+- The 12-plugin registry now contains 91 skills. The table above records the previous release. Three of the five additions require explicit invocation. The marketplace ID stays unchanged. No hooks, scheduler or orchestration runtime are installed.
 
 ## 1.1 · Audit fixes
 

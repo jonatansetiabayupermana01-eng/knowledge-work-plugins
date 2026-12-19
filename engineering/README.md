@@ -140,14 +140,14 @@ The plugin will ask you for this information interactively if it's not configure
 | Skill | When to use it |
 |---|---|
 | [api-design](skills/api-design/SKILL.md) | Design REST endpoints, HTTP semantics, pagination, filtering, retries and error responses. |
-| [architecture](skills/architecture/SKILL.md) | Create or evaluate an architecture decision record (ADR). |
+| [architecture](skills/architecture/SKILL.md) | Record architecture decisions and define terms in a project glossary. |
 | [benchmark](skills/benchmark/SKILL.md) | Measure web page performance, HTTP latency or build and test duration before and after a change. |
 | [code-review](skills/code-review/SKILL.md) | Review code changes for security, performance, and correctness. |
 | [contract-first](skills/contract-first/SKILL.md) | Align independently deployed API or event consumers and providers using a versioned schema, compatible fixtures and contract tests. |
 | [database-migrations](skills/database-migrations/SKILL.md) | Plan or implement database schema changes, data backfills and index rollouts. |
 | [debug](skills/debug/SKILL.md) | Structured debugging session — reproduce, isolate, diagnose, and fix. |
 | [deploy-checklist](skills/deploy-checklist/SKILL.md) | Pre-deployment verification checklist. |
-| [documentation](skills/documentation/SKILL.md) | Write and maintain technical documentation. |
+| [documentation](skills/documentation/SKILL.md) | Document a project and trace an onboarding path through its code. |
 | [incident-response](skills/incident-response/SKILL.md) | Run an incident response workflow — triage, communicate, and write postmortem. |
 | [mcp-server-patterns](skills/mcp-server-patterns/SKILL.md) | Design, implement or debug a Model Context Protocol server. |
 | [prototype](skills/prototype/SKILL.md) | Build a disposable interactive experiment to answer a specific question about business logic, state transitions or a UI layout. |
@@ -155,6 +155,8 @@ The plugin will ask you for this information interactively if it's not configure
 | [standup](skills/standup/SKILL.md) | Generate a standup update from recent activity. |
 | [system-design](skills/system-design/SKILL.md) | Design systems, services, and architectures. |
 | [tech-debt](skills/tech-debt/SKILL.md) | Identify, categorize, and prioritize technical debt. |
-| [testing-strategy](skills/testing-strategy/SKILL.md) | Design test strategies and test plans, including test-driven development (TDD). |
+| [testing-strategy](skills/testing-strategy/SKILL.md) | Design a test plan and verify the change before a pull request. |
+| [commit-and-pr](skills/commit-and-pr/SKILL.md) | Draft a commit message or pull request from the appropriate Git diff. |
+| [implement](skills/implement/SKILL.md) | Manual only. `/engineering:implement` · Implement a specification or ticket with tests and local review. |
 
 See [source credits](THIRD-PARTY-NOTICES.md).

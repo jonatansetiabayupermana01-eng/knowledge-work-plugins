@@ -1,6 +1,6 @@
 ---
 name: validate-data
-description: QA an analysis before sharing -- methodology, accuracy, and bias checks. Use when reviewing an analysis before a stakeholder presentation, spot-checking calculations and aggregation logic, verifying a SQL query's results look right, or assessing whether conclusions are actually supported by the data.
+description: Check an analysis for accuracy and bias or reconcile conflicting totals for the same metric across dashboards, exports or reports. Use when reviewing an analysis before a stakeholder presentation, spot-checking calculations and aggregation logic, verifying a SQL query's results look right, or assessing whether conclusions are actually supported by the data.
 argument-hint: "<analysis to review>"
 ---
 
@@ -22,6 +22,10 @@ The analysis can be:
 - SQL queries and their results
 - Charts and their underlying data
 - A description of methodology and findings
+
+## When two reports disagree
+
+Use [metric reconciliation](references/metric-reconciliation.md) to match definitions, quantify each adjustment and report the remaining difference. For a reconciliation request, focus on that comparison. For a broader review, include any unresolved gap in the confidence assessment.
 
 ## Workflow
 

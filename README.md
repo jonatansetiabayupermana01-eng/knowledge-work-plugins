@@ -23,13 +23,15 @@ This is a community fork of [anthropics/knowledge-work-plugins](https://github.c
 
 | Plugin | New skills | Updated skills |
 |---|---|---|
-| [cowork-plugin-management](cowork-plugin-management/README.md) | writing-for-agents | create-cowork-plugin |
-| [data](data/README.md) | machine-learning, validate-model, pytorch-patterns, recsys-pipeline-architect | analyze, create-viz, data-visualization, statistical-analysis |
+| [cowork-plugin-management](cowork-plugin-management/README.md) | writing-for-agents, retro, skill-stocktake | create-cowork-plugin |
+| [data](data/README.md) | machine-learning, validate-model, pytorch-patterns, recsys-pipeline-architect, structured-text-extraction | validate-data, analyze, create-viz, data-visualization, statistical-analysis |
 | [design](design/README.md) | frontend-design-direction, motion-design | accessibility-review |
-| [engineering](engineering/README.md) | api-design, benchmark, contract-first, database-migrations, mcp-server-patterns, prototype, python-testing | architecture, code-review, debug, deploy-checklist, system-design, testing-strategy |
+| [engineering](engineering/README.md) | api-design, benchmark, contract-first, database-migrations, mcp-server-patterns, prototype, python-testing, commit-and-pr, implement | documentation, architecture, code-review, debug, deploy-checklist, system-design, testing-strategy |
 | [enterprise-search](enterprise-search/README.md) | — | search, search-strategy |
 | [product-management](product-management/README.md) | wayfinder | sprint-planning, write-spec |
 | [productivity](productivity/README.md) | decision-interview, handoff, planning, teach, to-questionnaire | — |
+
+**Using the additions.** Ask for a draft commit message or PR, or extract structured records from text. To explain a gap between reports, use `validate-data`. To run a manual workflow, use `/engineering:implement`, `/cowork-plugin-management:retro` or `/cowork-plugin-management:skill-stocktake`. The plugins work independently of any external orchestrator.
 
 **Data plugin.** Compared with upstream:
 

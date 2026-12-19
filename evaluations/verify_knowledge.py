@@ -120,6 +120,7 @@ for name in scope:
         doc = path.read_text()
         require(doc.startswith('---\n') and '\n---\n' in doc, key)
         header = yaml.safe_load(doc.split('---', 2)[1])
+        require(header.get('disable-model-invocation', False) is record.get('manual', False), f'Invocation policy mismatch: {key}')
         require(header['name'] == path.parent.name and header['description'].strip(), key)
         require(record['skill'] == name + '/' + header['name'], key)
         require(str(path.relative_to(folder)) in readme, f'Missing guide entry: {key}')

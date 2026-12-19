@@ -1,6 +1,6 @@
 ---
 name: testing-strategy
-description: Design test strategies and test plans, including test-driven development (TDD). Trigger with "how should we test", "test strategy for", "write tests for", "test plan", "what tests do we need", or when the user needs help with testing approaches, coverage, or test architecture. For concrete pytest fixtures or failing Python tests, use python-testing.
+description: Design test plans, select coverage, apply test-driven development (TDD) or verify a change before a pull request. Use python-testing for concrete pytest fixtures and failing Python tests.
 ---
 
 # Testing Strategy
@@ -34,6 +34,12 @@ Exercise a public interface. Derive expected values independently from a specifi
 
 When implementing TDD, link each requirement to a test and observe the intended failure before writing the smallest change that passes. Missing dependencies or unrelated setup errors leave the behavior untested. Recheck after refactoring. Report the failed assertion, successful rerun and remaining gaps. Follow the project's coverage and commit policies. For planning requests, describe the checks without editing code.
 
+## Verify a change before a PR
+
+For a verification request, identify the base revision and inspect the proposed diff. Use the repository's own CI and contributor guide to select the applicable build, type, lint, test and security checks in dependency order. Confirm which files each check covers. A working tree can differ from the staged patch or PR head.
+
+Record the command, revision or working state, result and any skipped cases. When a check fails, isolate the first relevant failure. After a fix, repeat the failed check and any dependent checks. A missing tool, an empty test selection or an unavailable service leaves verification incomplete. Report required checks that failed or remain blocked. Track any target-environment test separately with its own evidence.
+
 ## Output
 
-Produce a test plan with: what to test, test type for each area, coverage targets, and example test cases. Identify gaps in existing coverage.
+For planning, give the behaviors, test types, coverage targets, examples and gaps. For verification, return the check results, unresolved risks and next action.

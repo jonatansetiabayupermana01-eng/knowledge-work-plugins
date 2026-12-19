@@ -146,8 +146,9 @@ Snowflake, Databricks and Definite require a configured endpoint. See [Connector
 | [recsys-pipeline-architect](skills/recsys-pipeline-architect/SKILL.md) | Design or implement a top-K recommendation pipeline, feed or reranker around an existing scorer. |
 | [sql-queries](skills/sql-queries/SKILL.md) | Write correct, performant SQL across all major data warehouse dialects (Snowflake, BigQuery, Databricks, PostgreSQL, etc.). |
 | [statistical-analysis](skills/statistical-analysis/SKILL.md) | Apply statistical methods including descriptive stats, trend analysis, outlier detection, and hypothesis testing. |
-| [validate-data](skills/validate-data/SKILL.md) | QA an analysis before sharing -- methodology, accuracy, and bias checks. |
+| [validate-data](skills/validate-data/SKILL.md) | Check an analysis and reconcile differences between two reports using evidence for each adjustment. |
 | [validate-model](skills/validate-model/SKILL.md) | Audit existing models, experiments, notebooks and predictions. |
 | [write-query](skills/write-query/SKILL.md) | Write optimized SQL for your dialect with best practices. |
+| [structured-text-extraction](skills/structured-text-extraction/SKILL.md) | Extract records from repeated text layouts, preserve their sources and flag ambiguous fields. |
 
 See [source credits](THIRD-PARTY-NOTICES.md).
