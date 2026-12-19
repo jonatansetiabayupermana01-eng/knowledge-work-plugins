@@ -1,0 +1,13 @@
+diff --git a/data/skills/statistical-analysis/SKILL.md b/data/skills/statistical-analysis/SKILL.md
+index 59cc87de24a0c1b2b5b1d7ba2d8d10eb314a6557..7717fec1b83ccc780b5864b0e1f78fd76cfd6517 100644
+--- a/data/skills/statistical-analysis/SKILL.md
++++ b/data/skills/statistical-analysis/SKILL.md
+@@ -8,6 +8,8 @@ user-invocable: false
+ 
+ Descriptive statistics, trend analysis, outlier detection, hypothesis testing, and guidance on when to be cautious about statistical claims.
+ 
++For predictive training and comparison use [machine-learning](../machine-learning/SKILL.md). For independent evaluation, leakage or overfitting checks use [validate-model](../validate-model/SKILL.md).
++
+ ## Descriptive Statistics Methodology
+ 
+ ### Central Tendency

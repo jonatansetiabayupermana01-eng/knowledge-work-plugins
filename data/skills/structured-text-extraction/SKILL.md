@@ -15,12 +15,8 @@ Define the output fields, units, required values and record boundaries from repr
 4. Review ambiguous records against the source. If model assistance is authorized, provide only the necessary redacted excerpts and schema. Require evidence for corrections and repeat the checks. Leave unresolved fields unknown.
 5. Report counts by status and show examples with source locations. Measure accuracy only on independently labeled examples, including unusual layouts. Successful parsing alone measures coverage.
 
-## Local example
+## Choose a parsing strategy
 
-The [sample parser](scripts/extract_orders.py) accepts one order per nonblank line with a unique numeric ID and an ungrouped whole-rupiah amount. Run from the skill directory with Python 3.10+.
+Use [ECC’s confidence scoring](references/ecc-regex-vs-llm-structured-text.md) to guide review. Calibrate on labeled development data. Reported rates are illustrative. The validator sketch leaves `corrected_item` undefined. Do not run the sketch. External calls require authorization.
 
-```sh
-printf '%s\n' 'Order 001 | Rp 2500000' 'Order 002 | Rp 2,5' | python3 scripts/extract_orders.py
-```
-
-The first line keeps ID `001` and amount `2500000`. The second is flagged for review because its amount format is ambiguous. The example reads standard input, emits JSON and makes no network calls. Adapt the schema and validation rules before using a different layout.
+For a working offline example, see the [order parser](extensions/order-parser.md).

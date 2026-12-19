@@ -1,0 +1,520 @@
+{
+  "schema": 1,
+  "base": "83d6b333806148cd578fdd648a76f4726f7abc4f",
+  "repositories": {
+    "affaan-m/ECC": {
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "license": "MIT"
+    },
+    "anthropics/knowledge-work-plugins": {
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0"
+    },
+    "humanlayer/skills": {
+      "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+      "license": "MIT"
+    },
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins": {
+      "commit": "0a5c5c05677c70c3add9caa817c2514121769417",
+      "license": "Apache-2.0"
+    },
+    "mattpocock/skills": {
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "license": "MIT"
+    }
+  },
+  "files": {
+    "affaan-m/ECC/LICENSE": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+    "affaan-m/ECC/skills/accessibility/SKILL.md": "09910fdadf0d7e6ce8a40708f02909491b22a1964aa5f71f7fa3258921c6d300",
+    "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md": "64f57e232c3533877403703bc95b3c75df9de23f657899a306f13c703009ff57",
+    "affaan-m/ECC/skills/agent-eval/SKILL.md": "57fa683e356b6f5612bc6d7dc101ae39c126e6edf9a48f4ec53afea3e80d7e5d",
+    "affaan-m/ECC/skills/agent-security-hardening/SKILL.md": "0e0895ada90aa8fa085e4257961ebe15f2dff43b843785b1533d4c731186ad81",
+    "affaan-m/ECC/skills/agentic-engineering/SKILL.md": "c626eb66387447af2878a686977e3e95476fe441a46dcab82f3163d7f8e2b66d",
+    "affaan-m/ECC/skills/api-design/SKILL.md": "250e464413a13c0eb93cc73447b423df1f9aa8e4f80e5e68c41f895b2c33e352",
+    "affaan-m/ECC/skills/architecture-decision-records/SKILL.md": "263b20e81801aa5fa7e75eaec6c38345c0ac028ca0edbd67b1b9071c5fcbe11f",
+    "affaan-m/ECC/skills/benchmark/SKILL.md": "58e34c3ccf60ee5155e3db74357b73770015a7aad3594649b6758ba8375ab6ff",
+    "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md": "85f6ad9b0a54de1e4f6ff93ae0d681da25ffcdfe1fc67b9e3261fe1b6da11ee5",
+    "affaan-m/ECC/skills/canary-watch/SKILL.md": "e0c1dbbacd42e8e001a3d06cc79907329407d374ffec7f64655b2fc9e180d09d",
+    "affaan-m/ECC/skills/change-impact/SKILL.md": "b8d8a11417af8b84e93983a8eb682e3b9a16d04f926778eb635c96e90019bf18",
+    "affaan-m/ECC/skills/codebase-onboarding/SKILL.md": "ef88873a4b0d0fe155c0a196ffecd5c7b5e28edd00fbbdb5c1fd2ca8fd0eb6f0",
+    "affaan-m/ECC/skills/content-hash-cache-pattern/SKILL.md": "c0242ee2fcb5c096d0625cb6957481fce2266e92985036795f5b5c13c329d802",
+    "affaan-m/ECC/skills/contract-first/SKILL.md": "3eaacf16a9bbd92888659e9c1e15b0fa4eb96a41c257dd9e08f2e63b824f0cea",
+    "affaan-m/ECC/skills/conventional-commit-review/SKILL.md": "c81397a4bfc2ec66986aae7a4dff5a02f78c519bc9774a80778fa9055e7fa2fe",
+    "affaan-m/ECC/skills/database-migrations/SKILL.md": "34c3735e759063f8a0c5c36a4974af7baf99c05b206c761a4e42e9584f5fb34f",
+    "affaan-m/ECC/skills/deep-research/SKILL.md": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319",
+    "affaan-m/ECC/skills/deployment-patterns/SKILL.md": "b864abd1954570c4a469b7e1deb897e57858d25db2fd98d035ff7bca4a15b9b6",
+    "affaan-m/ECC/skills/django-security/SKILL.md": "9bee68f0fd5ae193693745c1fdc99b6335d30f9b113aebe171fe3d675cf5ad8e",
+    "affaan-m/ECC/skills/docker-patterns/SKILL.md": "c0cedeb9b64d4468f5af3bb0a97659c654f0ceb916acbec867a29dc682dd633f",
+    "affaan-m/ECC/skills/eval-harness/SKILL.md": "3a5339a5a80099a5c9d55da9b6c8e05a690f5befc6f78d779c75dd79d818ca07",
+    "affaan-m/ECC/skills/frontend-design-direction/SKILL.md": "71a40f7bc4a28da01b54527fe5590f6055c93adc630e6ceee8c892b35c980893",
+    "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md": "22ca735343716f296daa024c57128ceb6d5c38d54b3edb3045f6a9ef376a61f8",
+    "affaan-m/ECC/skills/homelab-network-setup/SKILL.md": "8104e87516857c7f773da9aba0dd13b61c3e490913adb4555d036614a9a937be",
+    "affaan-m/ECC/skills/homelab-pihole-dns/SKILL.md": "23a801545a4839c4fc04dc287e1122cc3913016a116b2cb5c7720e193edfa6c2",
+    "affaan-m/ECC/skills/homelab-vlan-segmentation/SKILL.md": "a6e5d6574566881d31e949cc0fad927e1e547d2ebe6f11d1f94f2890ed6ddd5e",
+    "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md": "38df424e399549d3ba42d6f50c77554d9a88a46b3bac4dd1436158874535c13c",
+    "affaan-m/ECC/skills/iterative-retrieval/SKILL.md": "b453b16d3e36174b8487c05ab807d0321a66c2d058812b2ae129d82824183725",
+    "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md": "270926ac55c5419e315870769e41b30e1b4e057d557d3cc40eda78c58a409b05",
+    "affaan-m/ECC/skills/laravel-security/SKILL.md": "1300ff41c52cef3f868f651427aa331971c48a53fe1492e0024d0ae0468d3198",
+    "affaan-m/ECC/skills/manim-video/SKILL.md": "bb890b019664a995ca2bf6c08add444a85099caf4c0085de50e9ad6f62d62d5f",
+    "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md": "766536baa981710a85c8f761675f6a57f58600fff42b23ccf6171606180f4c12",
+    "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md": "eacb07c953e0440c758e3ee7d92984d2c9128e3444005ea7ad5da7bc0201d43d",
+    "affaan-m/ECC/skills/metric-reconciliation/SKILL.md": "918bc38158432f28e2d2469dc4c5512621628a312fdebe677dc6734743f68cec",
+    "affaan-m/ECC/skills/metric-reconciliation/scripts/bridge_check.py": "3491c35d1d29a6e594b3084ef92c0fab28e3525a18c5ecbe0c1f7355fd379277",
+    "affaan-m/ECC/skills/ml-adoption-playbook/SKILL.md": "488f83a5c3766043e0ff98466f8d5534f69863d9adebda8b4d2903f00860e312",
+    "affaan-m/ECC/skills/mle-workflow/SKILL.md": "2497888dd543ca7bdf5d0cb4d90fce023eb2c1c14f860f0af8e8be42423131b4",
+    "affaan-m/ECC/skills/motion-advanced/SKILL.md": "1ee09b942bf328ffa97148bed838ecc8789c1891ca441abccdca52b4c47a9742",
+    "affaan-m/ECC/skills/motion-foundations/SKILL.md": "ac0dd6de088e8cf2bff57230b365469e893c5f3a9578815a7f113689d0401972",
+    "affaan-m/ECC/skills/motion-patterns/SKILL.md": "9d78bcd2c3b52abdb6fb29162f289b9c709547de264ad064b12e00bedb031907",
+    "affaan-m/ECC/skills/network-config-validation/SKILL.md": "08ba871a685d55e14e0866de27eb98a37ebf91dc2d0d06976c4acb4e99f76550",
+    "affaan-m/ECC/skills/network-interface-health/SKILL.md": "612cd44e1b80e10dd56f9a2296348cb48882fe24e2435654dae3b6447555e0a3",
+    "affaan-m/ECC/skills/postgres-patterns/SKILL.md": "9c8c391ae9e9aa87faa7ca091e1d395c97766df14080d0bfbea8a97721776163",
+    "affaan-m/ECC/skills/product-capability/SKILL.md": "c26114356edb15f0340e5af66b6f4444892bdf376b053a7152312fd04d22aced",
+    "affaan-m/ECC/skills/python-patterns/SKILL.md": "103e0130dac33a49d26705fc5a2df804980fcab6a0138d65bc7f370a987d49f6",
+    "affaan-m/ECC/skills/python-testing/SKILL.md": "8f8c24020abbf953727c5995abce8aabeb28d2a593cbc39b7e5de36cf5002abd",
+    "affaan-m/ECC/skills/pytorch-patterns/SKILL.md": "168c8740f548414a75f576265ddb03329be98ed57f06c5edaf79c7cd4b6a9cf4",
+    "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md": "309fe65f0ffdb44b62005c63ab9f460ddbe813f994e010316f7a2e55fc52e436",
+    "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md": "5d7d04591ad656ba7b8064b2fa25e83936f8bd077449dac6cc599b4c41ce662a",
+    "affaan-m/ECC/skills/remotion-video-creation/SKILL.md": "dd727cadc4c1e179932b9736955ff3e537f75eeb759c038345ad9fe7d1bc55a9",
+    "affaan-m/ECC/skills/research-ops/SKILL.md": "114d0e5480ce3ad263316c639ce0c401396e1d9fbec3cf15b3c962ae16f376db",
+    "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md": "4a15e81704db628e135785e588aa7962045ad77487c00c5819be312245cd5efe",
+    "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md": "5b4c406c73b0fdee3dbbc352fd7d51ee28702d589ea44f3229402fb513354a54",
+    "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md": "aeb87193dbafc68b5218612e4845ae3d6c3a040203ff8a625ed98661255fef58",
+    "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md": "66d6aae4c290dd41bc541f4ff8dc26dcc391da7e1f271133cda36914cc25cc32",
+    "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md": "079ed9182c086fbb2168b723f36cb167d4cb2272a10a41b131f38945d2f0b145",
+    "affaan-m/ECC/skills/search-first/SKILL.md": "7d79d88b98436d7e75799ad07c3ba0b44bb95a65fe93dba7338a078e0a2c8c85",
+    "affaan-m/ECC/skills/security-review/SKILL.md": "b9e8fec532aee270df810f980eb9b9f5a929bd5c0150c2b907e363e316252903",
+    "affaan-m/ECC/skills/skill-host-compat/SKILL.md": "246242187c2da04369c23d782ba0970bcb9b9fb74acb421161649e4c572d4b54",
+    "affaan-m/ECC/skills/skill-stocktake/SKILL.md": "3de326f8f87216b024bf524433b91607068d805286394d5ed8e293b4799b7314",
+    "affaan-m/ECC/skills/springboot-security/SKILL.md": "566ecf928bf76812d15efd62e2f00841652e1618f0a97d8dda93e1c247a162c5",
+    "affaan-m/ECC/skills/tdd-workflow/SKILL.md": "3fce3cbbb8d4568532a7cc9d62178674558b142ca0a6346e99deab334490f4da",
+    "affaan-m/ECC/skills/terraform-patterns/SKILL.md": "9e0639e9b04f66b42dee3ff7255e1486727da8b915f1c350420bd425d62d16e2",
+    "affaan-m/ECC/skills/verification-loop/SKILL.md": "8c8baef37f3c46435ff528be1196457d3d6e332d20d5eadaf2ddcbca2b72abb9",
+    "affaan-m/ECC/skills/video-editing/SKILL.md": "4ab8c9ef5a511e8a0de9ed375b9edbbfa74f23a0881519d2aceea67e7252b197",
+    "anthropics/knowledge-work-plugins/LICENSE": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
+    "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/LICENSE.txt": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/SKILL.md": "d7a9455692f26479806b837aef09d4711b74f82b6e32ef304a5c33ae8feb441f",
+    "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/examples/customized-mcp.json": "1a04cd378d4e1266b05f1e42b2655592a5fdad47ca189aca169da9a05fcda721",
+    "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/references/mcp-servers.md": "d373337fe74fc77a2d0f648819c05aa9988e53eba53ad55edadec47bd8a451a1",
+    "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/references/search-strategies.md": "66a53f10aac4738b8fd091de6054145511f8416e8633627f8a5a4dd9250f355a",
+    "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/SKILL.md": "4769717426502a5517ae9d512095b49c223cccb0223e20268dfa6a44ef18ab94",
+    "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/references/component-schemas.md": "730109622d18337565504557086632ed08c877e766bcf11fa507a5929d50d0c6",
+    "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/references/example-plugins.md": "b7da48c779986eaec9a9d97e8b49654452b85d7b3874fb968fd03826e09ec52e",
+    "anthropics/knowledge-work-plugins/data/skills/analyze/SKILL.md": "4ee816363d944c7a959e43384576d979a414f37fff7071c0bfb8935aae10143e",
+    "anthropics/knowledge-work-plugins/data/skills/build-dashboard/SKILL.md": "6f23faa0b266820a23096f76df9d83e6b67597af4fc8c3306b4eba7e9f409f99",
+    "anthropics/knowledge-work-plugins/data/skills/create-viz/SKILL.md": "3b13a9c2c9d2b1d36f9c323d952d93f578216f2094bc80d4be6fd4ccbfe9b77d",
+    "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/SKILL.md": "6d05dec52ac3667b551898b9eb943f5ee08141bc8d2fabb69a8e39bb9ce7c754",
+    "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/domain-template.md": "ad5658dba15bf15faae05ade116cdb9bc5c7cac2057a3dbd56a52556bf25faba",
+    "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/example-output.md": "b19e188ed03d9417ff1136187944a6f9125c7da40b6ecb22abe096edd985932e",
+    "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/skill-template.md": "0ceedd25de9a1e278832fc84e6124334af1bc6eaf7e4d3a29f31c23451cb3a71",
+    "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/sql-dialects.md": "a62f61bf64699f7919f4360cce7255794522406c36689069c78c95796fce0ba0",
+    "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/scripts/package_data_skill.py": "ce79da32ea049db99c91fff0dfcc8ba1ece91940bbbf992de9283cdebe5a4d64",
+    "anthropics/knowledge-work-plugins/data/skills/data-visualization/SKILL.md": "5811e8b3547cda6bc8af118aaf0d7589e8861cdc9facce6372dc78aea99ab87d",
+    "anthropics/knowledge-work-plugins/data/skills/explore-data/SKILL.md": "af7590fa616360259da712b5ede5f79b817beb854c47a465f95774354988e8a2",
+    "anthropics/knowledge-work-plugins/data/skills/sql-queries/SKILL.md": "dbd5a5e2d563d83ca6d4d033206f285f503296eabff4a35545cdb4cb5302bd9a",
+    "anthropics/knowledge-work-plugins/data/skills/statistical-analysis/SKILL.md": "91a15cfc144efffcd622b09827362a73993a3ff30e3a78114801832477c9f8a0",
+    "anthropics/knowledge-work-plugins/data/skills/validate-data/SKILL.md": "1e424822043480375b80aef9416227b1c8083af749ca536568716265f79ca54b",
+    "anthropics/knowledge-work-plugins/data/skills/write-query/SKILL.md": "4c7ef791db1f23504c457cc52de0d8855d26f176d5acf037260deb1b98e5e34e",
+    "anthropics/knowledge-work-plugins/design/skills/accessibility-review/SKILL.md": "ef42982af0d51238dda2ab16d08626712891bdd41864876c32d1e7b13fb3124f",
+    "anthropics/knowledge-work-plugins/design/skills/design-critique/SKILL.md": "3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd",
+    "anthropics/knowledge-work-plugins/design/skills/design-handoff/SKILL.md": "38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7",
+    "anthropics/knowledge-work-plugins/design/skills/design-system/SKILL.md": "fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445",
+    "anthropics/knowledge-work-plugins/design/skills/research-synthesis/SKILL.md": "40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1",
+    "anthropics/knowledge-work-plugins/design/skills/user-research/SKILL.md": "fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156",
+    "anthropics/knowledge-work-plugins/design/skills/ux-copy/SKILL.md": "d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7",
+    "anthropics/knowledge-work-plugins/engineering/skills/architecture/SKILL.md": "de7db3170a3ae1a894c70ef6cb555fe15618ed9b9674d20895eda3d2a0a5f9a2",
+    "anthropics/knowledge-work-plugins/engineering/skills/code-review/SKILL.md": "6303932f1b301c614a6f5a0099cd87a19e1cd1b7cbfa1a1e11e996edbca6426b",
+    "anthropics/knowledge-work-plugins/engineering/skills/debug/SKILL.md": "e50bb92cbcb2715139f3a3cb9ff282a8f0f9ae794f8f35d81338654e2601d32a",
+    "anthropics/knowledge-work-plugins/engineering/skills/deploy-checklist/SKILL.md": "85ca53dc471970e3e12c36ec814ebf5f6cb9419016c55adb05ff34789bae3be9",
+    "anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md": "1d469418f786a05be83d2a05f04d68788aeed584d13863a650f5ad73c6c4cf50",
+    "anthropics/knowledge-work-plugins/engineering/skills/incident-response/SKILL.md": "9eaa7a974c90395ac7116e82710f74546f38e69f735d78f684ee13fd79646e9a",
+    "anthropics/knowledge-work-plugins/engineering/skills/standup/SKILL.md": "598d9082631326ee810056c787188ee021c6325f990989732ba178ea111adf45",
+    "anthropics/knowledge-work-plugins/engineering/skills/system-design/SKILL.md": "8f28eca99f2208872fc2483fcc93326b628f4f73116e91309a95e05da86a0ab5",
+    "anthropics/knowledge-work-plugins/engineering/skills/tech-debt/SKILL.md": "ed3b4b1450c0fd9b8dad17313b5a4fafd8e6947d380b79b36a2e8259f3b1df0f",
+    "anthropics/knowledge-work-plugins/engineering/skills/testing-strategy/SKILL.md": "5c5e95830754bbdd838213fa05fc8f07523f591fd558fd3c86031ffd479f7a9e",
+    "anthropics/knowledge-work-plugins/enterprise-search/skills/digest/SKILL.md": "d711d49b898eb303b74488dce75308e8737786d87210f1dca13ec325bc7f5737",
+    "anthropics/knowledge-work-plugins/enterprise-search/skills/knowledge-synthesis/SKILL.md": "8dc66c66ef0004010bbf2d569251163e90a6675b982e0cb99ef26b4dd1c5a0f6",
+    "anthropics/knowledge-work-plugins/enterprise-search/skills/search/SKILL.md": "5330512ac1f71c4526a7cb8a072902053220a924db052fbace20d584d7cf1d52",
+    "anthropics/knowledge-work-plugins/enterprise-search/skills/search-strategy/SKILL.md": "71d5ba2d219a72d696e079885cba2fb5455ba5da6b1404491f8b945bdd8694c6",
+    "anthropics/knowledge-work-plugins/enterprise-search/skills/source-management/SKILL.md": "221d8acdc5c686033bb073d2bba83841892f6b8be0888c0267247fd1dd34461d",
+    "anthropics/knowledge-work-plugins/product-management/skills/competitive-brief/SKILL.md": "720916695f99a70e723be02d0123908c9c968ce56e1ffdeeb423014587017cd2",
+    "anthropics/knowledge-work-plugins/product-management/skills/metrics-review/SKILL.md": "e92f364b668074c72b36fd0f69a6adef2ead66640b2c17dc824c043fb613d278",
+    "anthropics/knowledge-work-plugins/product-management/skills/product-brainstorming/SKILL.md": "53ee71b6863b277aba87002d8a5bb58bd2a4172d7cfeb2e282a0161958edc8e7",
+    "anthropics/knowledge-work-plugins/product-management/skills/roadmap-update/SKILL.md": "bdb121e290b590d60b94bca84d1700a8803c78db9f68f2a28fd04ccfe8aceb9e",
+    "anthropics/knowledge-work-plugins/product-management/skills/sprint-planning/SKILL.md": "c078d3f838c783e9ab53ca1a4b4c04dcd7930a55a995731b8c020cd656cb1edd",
+    "anthropics/knowledge-work-plugins/product-management/skills/stakeholder-update/SKILL.md": "bcdb8ee95dc34d025dcc3d98e7435c4dca45930581b3b7a8707f8770dd364e79",
+    "anthropics/knowledge-work-plugins/product-management/skills/synthesize-research/SKILL.md": "ae98c11102545c911a1ea5d8527be0e08a3db8e53327f2865f0db19bbb2d7e9c",
+    "anthropics/knowledge-work-plugins/product-management/skills/write-spec/SKILL.md": "ca6670913878b4ac4582727562bfced5271492a5a800d934f68c9e7bc1cd4dcc",
+    "anthropics/knowledge-work-plugins/productivity/skills/memory-management/SKILL.md": "ad42fd09cbab585b8ae8fcce54e711d37105d5d5b7d9ceaf9b29bf6441f7a88d",
+    "anthropics/knowledge-work-plugins/productivity/skills/start/SKILL.md": "def467be29ec60f1567c9fa92dc4b1ca9a6d3ed85f964f338a02502a44779208",
+    "anthropics/knowledge-work-plugins/productivity/skills/task-management/SKILL.md": "db1320873d68caab09cdbc1788e78d81e3b9b7cc6b499e2c4b975f25e873049f",
+    "anthropics/knowledge-work-plugins/productivity/skills/update/SKILL.md": "27dbb2c732a9140ea3f01da6cdf7e533df5e75e9614c80e7e356c8f39c959799",
+    "humanlayer/skills/LICENSE": "5f13c18ea00ea5c1384f41745feeca774079164f7f59a92e4ac0899ad217b26f",
+    "humanlayer/skills/plugins/show-me/skills/show-me/SKILL.md": "434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md": "1512911499380652a5b38ec5da9a749985cdb46ebbd8d7517f296e5701699588",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/models.md": "4967269ae3d2279c12940e91d2929073af7e325b5ae2abbdaf43c9899c28131b",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/runner.md": "e5ff91bb3a22a97816f2176f85fca6e55b5d4e7555cb218aa9dcf87a3fc254ab",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/splits.md": "7ece9d048ff6529670b8fcbef0aa9a5356a0ab0bde3cdfae88852fdd4ce07d94",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py": "8aed60bf4c1cc1b3a8b07ac4b993230e45d9a06aafb45e11a57266a9c0a43983",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md": "d56ff3089712ca4694eb60fb1c7c349fe52ea4bb018b1e025610d8a68898f6c0",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md": "31f8a236871b4d877d79bd8c49470131af54c575b85a324e1790a4ec03a1c542",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/replay.md": "97bbee5b7caf8fd772492ab8c633613b060c3fdf47c8ba873acbb49dc02afdb2",
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py": "5da1a818c16f1cec4c14819d9c8010cc47bd2d5cdd23edf9deebf3a9b81b6b36",
+    "mattpocock/skills/LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+    "mattpocock/skills/skills/engineering/code-review/SKILL.md": "a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81",
+    "mattpocock/skills/skills/engineering/codebase-design/SKILL.md": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+    "mattpocock/skills/skills/engineering/diagnosing-bugs/SKILL.md": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d",
+    "mattpocock/skills/skills/engineering/domain-modeling/SKILL.md": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
+    "mattpocock/skills/skills/engineering/implement/SKILL.md": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
+    "mattpocock/skills/skills/engineering/implement-spec/SKILL.md": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
+    "mattpocock/skills/skills/engineering/pr/SKILL.md": "ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd",
+    "mattpocock/skills/skills/engineering/prototype/SKILL.md": "04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a",
+    "mattpocock/skills/skills/engineering/research/SKILL.md": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
+    "mattpocock/skills/skills/engineering/retro/SKILL.md": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
+    "mattpocock/skills/skills/engineering/tdd/SKILL.md": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
+    "mattpocock/skills/skills/engineering/to-spec/SKILL.md": "43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088",
+    "mattpocock/skills/skills/engineering/to-tickets/SKILL.md": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
+    "mattpocock/skills/skills/engineering/wayfinder/SKILL.md": "b607096a028c2c22e51d332beca34f31ae03c51a52d2e4c6aed3a2e7561ac514",
+    "mattpocock/skills/skills/productivity/grilling/SKILL.md": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
+    "mattpocock/skills/skills/productivity/handoff/SKILL.md": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
+    "mattpocock/skills/skills/productivity/teach/SKILL.md": "daddaa2b6bfad40135e2b422be1b9a6e8b240552d39177264c56ead9b3284add",
+    "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md": "b5eb929842ee0e93d867c5e906d183d350f2f2d149eaeaa86967d94d8eda1d3b",
+    "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a"
+  },
+  "skills": {
+    "cowork-plugin-management/cowork-plugin-customizer": [
+      "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/SKILL.md",
+      "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/LICENSE.txt",
+      "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/examples/customized-mcp.json",
+      "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/references/mcp-servers.md",
+      "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/references/search-strategies.md"
+    ],
+    "cowork-plugin-management/create-cowork-plugin": [
+      "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/SKILL.md",
+      "affaan-m/ECC/skills/skill-host-compat/SKILL.md",
+      "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/references/component-schemas.md",
+      "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/references/example-plugins.md"
+    ],
+    "cowork-plugin-management/retro": [
+      "mattpocock/skills/skills/engineering/retro/SKILL.md"
+    ],
+    "cowork-plugin-management/skill-stocktake": [
+      "affaan-m/ECC/skills/skill-stocktake/SKILL.md"
+    ],
+    "cowork-plugin-management/writing-for-agents": [
+      "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md"
+    ],
+    "data/analyze": [
+      "anthropics/knowledge-work-plugins/data/skills/analyze/SKILL.md"
+    ],
+    "data/build-dashboard": [
+      "anthropics/knowledge-work-plugins/data/skills/build-dashboard/SKILL.md"
+    ],
+    "data/create-viz": [
+      "anthropics/knowledge-work-plugins/data/skills/create-viz/SKILL.md"
+    ],
+    "data/data-context-extractor": [
+      "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/SKILL.md",
+      "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/domain-template.md",
+      "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/example-output.md",
+      "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/skill-template.md",
+      "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/sql-dialects.md",
+      "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/scripts/package_data_skill.py"
+    ],
+    "data/data-visualization": [
+      "anthropics/knowledge-work-plugins/data/skills/data-visualization/SKILL.md"
+    ],
+    "data/explore-data": [
+      "anthropics/knowledge-work-plugins/data/skills/explore-data/SKILL.md"
+    ],
+    "data/machine-learning": [
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+      "affaan-m/ECC/skills/mle-workflow/SKILL.md",
+      "affaan-m/ECC/skills/ml-adoption-playbook/SKILL.md",
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/models.md",
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/runner.md",
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/splits.md",
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py"
+    ],
+    "data/pytorch-patterns": [
+      "affaan-m/ECC/skills/pytorch-patterns/SKILL.md"
+    ],
+    "data/recsys-pipeline-architect": [
+      "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md"
+    ],
+    "data/sql-queries": [
+      "anthropics/knowledge-work-plugins/data/skills/sql-queries/SKILL.md"
+    ],
+    "data/statistical-analysis": [
+      "anthropics/knowledge-work-plugins/data/skills/statistical-analysis/SKILL.md"
+    ],
+    "data/structured-text-extraction": [
+      "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md"
+    ],
+    "data/validate-data": [
+      "anthropics/knowledge-work-plugins/data/skills/validate-data/SKILL.md",
+      "affaan-m/ECC/skills/metric-reconciliation/SKILL.md",
+      "affaan-m/ECC/skills/metric-reconciliation/scripts/bridge_check.py"
+    ],
+    "data/validate-model": [
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md",
+      "affaan-m/ECC/skills/mle-workflow/SKILL.md",
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md",
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/replay.md",
+      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py"
+    ],
+    "data/write-query": [
+      "anthropics/knowledge-work-plugins/data/skills/write-query/SKILL.md"
+    ],
+    "design/accessibility-review": [
+      "anthropics/knowledge-work-plugins/design/skills/accessibility-review/SKILL.md",
+      "affaan-m/ECC/skills/accessibility/SKILL.md"
+    ],
+    "design/design-critique": [
+      "anthropics/knowledge-work-plugins/design/skills/design-critique/SKILL.md"
+    ],
+    "design/design-handoff": [
+      "anthropics/knowledge-work-plugins/design/skills/design-handoff/SKILL.md"
+    ],
+    "design/design-system": [
+      "anthropics/knowledge-work-plugins/design/skills/design-system/SKILL.md"
+    ],
+    "design/frontend-design-direction": [
+      "affaan-m/ECC/skills/frontend-design-direction/SKILL.md"
+    ],
+    "design/motion-design": [
+      "affaan-m/ECC/skills/motion-foundations/SKILL.md",
+      "affaan-m/ECC/skills/motion-patterns/SKILL.md",
+      "affaan-m/ECC/skills/motion-advanced/SKILL.md"
+    ],
+    "design/research-synthesis": [
+      "anthropics/knowledge-work-plugins/design/skills/research-synthesis/SKILL.md"
+    ],
+    "design/user-research": [
+      "anthropics/knowledge-work-plugins/design/skills/user-research/SKILL.md"
+    ],
+    "design/ux-copy": [
+      "anthropics/knowledge-work-plugins/design/skills/ux-copy/SKILL.md"
+    ],
+    "engineering/api-design": [
+      "affaan-m/ECC/skills/api-design/SKILL.md"
+    ],
+    "engineering/architecture": [
+      "anthropics/knowledge-work-plugins/engineering/skills/architecture/SKILL.md",
+      "affaan-m/ECC/skills/architecture-decision-records/SKILL.md",
+      "mattpocock/skills/skills/engineering/domain-modeling/SKILL.md"
+    ],
+    "engineering/benchmark": [
+      "affaan-m/ECC/skills/benchmark/SKILL.md"
+    ],
+    "engineering/code-review": [
+      "anthropics/knowledge-work-plugins/engineering/skills/code-review/SKILL.md",
+      "mattpocock/skills/skills/engineering/code-review/SKILL.md",
+      "affaan-m/ECC/skills/change-impact/SKILL.md",
+      "affaan-m/ECC/skills/postgres-patterns/SKILL.md",
+      "affaan-m/ECC/skills/python-patterns/SKILL.md"
+    ],
+    "engineering/commit-and-pr": [
+      "mattpocock/skills/skills/engineering/pr/SKILL.md",
+      "affaan-m/ECC/skills/conventional-commit-review/SKILL.md",
+      "humanlayer/skills/plugins/show-me/skills/show-me/SKILL.md"
+    ],
+    "engineering/contract-first": [
+      "affaan-m/ECC/skills/contract-first/SKILL.md"
+    ],
+    "engineering/database-migrations": [
+      "affaan-m/ECC/skills/database-migrations/SKILL.md"
+    ],
+    "engineering/debug": [
+      "anthropics/knowledge-work-plugins/engineering/skills/debug/SKILL.md",
+      "mattpocock/skills/skills/engineering/diagnosing-bugs/SKILL.md"
+    ],
+    "engineering/deploy-checklist": [
+      "anthropics/knowledge-work-plugins/engineering/skills/deploy-checklist/SKILL.md",
+      "affaan-m/ECC/skills/canary-watch/SKILL.md"
+    ],
+    "engineering/documentation": [
+      "anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md",
+      "affaan-m/ECC/skills/codebase-onboarding/SKILL.md"
+    ],
+    "engineering/implement": [
+      "mattpocock/skills/skills/engineering/implement/SKILL.md",
+      "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
+    ],
+    "engineering/incident-response": [
+      "anthropics/knowledge-work-plugins/engineering/skills/incident-response/SKILL.md"
+    ],
+    "engineering/mcp-server-patterns": [
+      "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md"
+    ],
+    "engineering/prototype": [
+      "mattpocock/skills/skills/engineering/prototype/SKILL.md"
+    ],
+    "engineering/python-testing": [
+      "affaan-m/ECC/skills/python-testing/SKILL.md"
+    ],
+    "engineering/standup": [
+      "anthropics/knowledge-work-plugins/engineering/skills/standup/SKILL.md"
+    ],
+    "engineering/system-design": [
+      "anthropics/knowledge-work-plugins/engineering/skills/system-design/SKILL.md",
+      "mattpocock/skills/skills/engineering/codebase-design/SKILL.md",
+      "affaan-m/ECC/skills/content-hash-cache-pattern/SKILL.md",
+      "affaan-m/ECC/skills/search-first/SKILL.md"
+    ],
+    "engineering/tech-debt": [
+      "anthropics/knowledge-work-plugins/engineering/skills/tech-debt/SKILL.md"
+    ],
+    "engineering/testing-strategy": [
+      "anthropics/knowledge-work-plugins/engineering/skills/testing-strategy/SKILL.md",
+      "mattpocock/skills/skills/engineering/tdd/SKILL.md",
+      "affaan-m/ECC/skills/tdd-workflow/SKILL.md",
+      "affaan-m/ECC/skills/verification-loop/SKILL.md"
+    ],
+    "enterprise-search/digest": [
+      "anthropics/knowledge-work-plugins/enterprise-search/skills/digest/SKILL.md"
+    ],
+    "enterprise-search/knowledge-synthesis": [
+      "anthropics/knowledge-work-plugins/enterprise-search/skills/knowledge-synthesis/SKILL.md"
+    ],
+    "enterprise-search/search": [
+      "anthropics/knowledge-work-plugins/enterprise-search/skills/search/SKILL.md",
+      "affaan-m/ECC/skills/iterative-retrieval/SKILL.md"
+    ],
+    "enterprise-search/search-strategy": [
+      "anthropics/knowledge-work-plugins/enterprise-search/skills/search-strategy/SKILL.md",
+      "affaan-m/ECC/skills/iterative-retrieval/SKILL.md"
+    ],
+    "enterprise-search/source-management": [
+      "anthropics/knowledge-work-plugins/enterprise-search/skills/source-management/SKILL.md"
+    ],
+    "product-management/competitive-brief": [
+      "anthropics/knowledge-work-plugins/product-management/skills/competitive-brief/SKILL.md"
+    ],
+    "product-management/metrics-review": [
+      "anthropics/knowledge-work-plugins/product-management/skills/metrics-review/SKILL.md"
+    ],
+    "product-management/product-brainstorming": [
+      "anthropics/knowledge-work-plugins/product-management/skills/product-brainstorming/SKILL.md"
+    ],
+    "product-management/roadmap-update": [
+      "anthropics/knowledge-work-plugins/product-management/skills/roadmap-update/SKILL.md"
+    ],
+    "product-management/sprint-planning": [
+      "anthropics/knowledge-work-plugins/product-management/skills/sprint-planning/SKILL.md",
+      "mattpocock/skills/skills/engineering/to-tickets/SKILL.md"
+    ],
+    "product-management/stakeholder-update": [
+      "anthropics/knowledge-work-plugins/product-management/skills/stakeholder-update/SKILL.md"
+    ],
+    "product-management/synthesize-research": [
+      "anthropics/knowledge-work-plugins/product-management/skills/synthesize-research/SKILL.md"
+    ],
+    "product-management/wayfinder": [
+      "mattpocock/skills/skills/engineering/wayfinder/SKILL.md"
+    ],
+    "product-management/write-spec": [
+      "anthropics/knowledge-work-plugins/product-management/skills/write-spec/SKILL.md",
+      "mattpocock/skills/skills/engineering/to-spec/SKILL.md",
+      "affaan-m/ECC/skills/product-capability/SKILL.md"
+    ],
+    "productivity/decision-interview": [
+      "mattpocock/skills/skills/productivity/grilling/SKILL.md"
+    ],
+    "productivity/handoff": [
+      "mattpocock/skills/skills/productivity/handoff/SKILL.md"
+    ],
+    "productivity/memory-management": [
+      "anthropics/knowledge-work-plugins/productivity/skills/memory-management/SKILL.md"
+    ],
+    "productivity/planning": [
+      "affaan-m/ECC/skills/agentic-engineering/SKILL.md"
+    ],
+    "productivity/start": [
+      "anthropics/knowledge-work-plugins/productivity/skills/start/SKILL.md"
+    ],
+    "productivity/task-management": [
+      "anthropics/knowledge-work-plugins/productivity/skills/task-management/SKILL.md"
+    ],
+    "productivity/teach": [
+      "mattpocock/skills/skills/productivity/teach/SKILL.md"
+    ],
+    "productivity/to-questionnaire": [
+      "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md"
+    ],
+    "productivity/update": [
+      "anthropics/knowledge-work-plugins/productivity/skills/update/SKILL.md"
+    ],
+    "academic-research/literature-review": [
+      "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
+      "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md",
+      "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md",
+      "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md"
+    ],
+    "academic-research/research": [
+      "mattpocock/skills/skills/engineering/research/SKILL.md",
+      "affaan-m/ECC/skills/deep-research/SKILL.md",
+      "affaan-m/ECC/skills/research-ops/SKILL.md"
+    ],
+    "academic-research/scholar-evaluation": [
+      "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md"
+    ],
+    "ai-engineering/agent-architecture-audit": [
+      "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md"
+    ],
+    "ai-engineering/agent-eval": [
+      "affaan-m/ECC/skills/agent-eval/SKILL.md"
+    ],
+    "ai-engineering/eval-harness": [
+      "affaan-m/ECC/skills/eval-harness/SKILL.md"
+    ],
+    "infrastructure/deployment-patterns": [
+      "affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+    ],
+    "infrastructure/docker-patterns": [
+      "affaan-m/ECC/skills/docker-patterns/SKILL.md"
+    ],
+    "infrastructure/homelab-network-setup": [
+      "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
+      "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md",
+      "affaan-m/ECC/skills/homelab-pihole-dns/SKILL.md",
+      "affaan-m/ECC/skills/homelab-vlan-segmentation/SKILL.md",
+      "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md"
+    ],
+    "infrastructure/kubernetes-patterns": [
+      "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md"
+    ],
+    "infrastructure/network-config-validation": [
+      "affaan-m/ECC/skills/network-config-validation/SKILL.md"
+    ],
+    "infrastructure/network-interface-health": [
+      "affaan-m/ECC/skills/network-interface-health/SKILL.md"
+    ],
+    "infrastructure/terraform-patterns": [
+      "affaan-m/ECC/skills/terraform-patterns/SKILL.md"
+    ],
+    "multimedia/blender-motion-state-inspection": [
+      "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md"
+    ],
+    "multimedia/manim-video": [
+      "affaan-m/ECC/skills/manim-video/SKILL.md"
+    ],
+    "multimedia/remotion-video-creation": [
+      "affaan-m/ECC/skills/remotion-video-creation/SKILL.md"
+    ],
+    "multimedia/video-editing": [
+      "affaan-m/ECC/skills/video-editing/SKILL.md"
+    ],
+    "security/agent-security-hardening": [
+      "affaan-m/ECC/skills/agent-security-hardening/SKILL.md"
+    ],
+    "security/mcp-dependency-review": [
+      "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md"
+    ],
+    "security/security-review": [
+      "affaan-m/ECC/skills/security-review/SKILL.md",
+      "affaan-m/ECC/skills/django-security/SKILL.md",
+      "affaan-m/ECC/skills/laravel-security/SKILL.md",
+      "affaan-m/ECC/skills/springboot-security/SKILL.md"
+    ]
+  }
+}

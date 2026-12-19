@@ -1,0 +1,380 @@
+{
+  "snapshot": "83d6b333806148cd578fdd648a76f4726f7abc4f",
+  "tokenizer": "anthropics/anthropic-tokenizer-typescript/4d75e64d32fe5cd2b5a24d954242f9fab12e8b4b/claude.json",
+  "guide_tokens": 108754,
+  "description_tokens": 4384,
+  "automatic_description_tokens": 4308,
+  "lexical_review": [
+    [
+      "design/research-synthesis",
+      "product-management/synthesize-research",
+      0.372
+    ]
+  ],
+  "skills": {
+    "cowork-plugin-management/cowork-plugin-customizer": [
+      51,
+      2318
+    ],
+    "cowork-plugin-management/create-cowork-plugin": [
+      71,
+      3289
+    ],
+    "cowork-plugin-management/retro": [
+      27,
+      379
+    ],
+    "cowork-plugin-management/skill-stocktake": [
+      26,
+      439
+    ],
+    "cowork-plugin-management/writing-for-agents": [
+      60,
+      335
+    ],
+    "data/analyze": [
+      39,
+      666
+    ],
+    "data/build-dashboard": [
+      56,
+      6716
+    ],
+    "data/create-viz": [
+      41,
+      589
+    ],
+    "data/data-context-extractor": [
+      165,
+      1801
+    ],
+    "data/data-visualization": [
+      35,
+      4712
+    ],
+    "data/explore-data": [
+      52,
+      2905
+    ],
+    "data/machine-learning": [
+      51,
+      512
+    ],
+    "data/pytorch-patterns": [
+      49,
+      694
+    ],
+    "data/recsys-pipeline-architect": [
+      46,
+      595
+    ],
+    "data/sql-queries": [
+      57,
+      3402
+    ],
+    "data/statistical-analysis": [
+      37,
+      2637
+    ],
+    "data/structured-text-extraction": [
+      40,
+      458
+    ],
+    "data/validate-data": [
+      63,
+      3597
+    ],
+    "data/validate-model": [
+      44,
+      388
+    ],
+    "data/write-query": [
+      63,
+      1175
+    ],
+    "design/accessibility-review": [
+      69,
+      1676
+    ],
+    "design/design-critique": [
+      56,
+      999
+    ],
+    "design/design-handoff": [
+      45,
+      1053
+    ],
+    "design/design-system": [
+      48,
+      1509
+    ],
+    "design/frontend-design-direction": [
+      50,
+      343
+    ],
+    "design/motion-design": [
+      52,
+      311
+    ],
+    "design/research-synthesis": [
+      53,
+      775
+    ],
+    "design/user-research": [
+      51,
+      436
+    ],
+    "design/ux-copy": [
+      63,
+      922
+    ],
+    "engineering/api-design": [
+      44,
+      475
+    ],
+    "engineering/architecture": [
+      37,
+      851
+    ],
+    "engineering/benchmark": [
+      52,
+      414
+    ],
+    "engineering/code-review": [
+      55,
+      1101
+    ],
+    "engineering/commit-and-pr": [
+      31,
+      471
+    ],
+    "engineering/contract-first": [
+      45,
+      450
+    ],
+    "engineering/database-migrations": [
+      47,
+      455
+    ],
+    "engineering/debug": [
+      52,
+      967
+    ],
+    "engineering/deploy-checklist": [
+      45,
+      725
+    ],
+    "engineering/documentation": [
+      44,
+      467
+    ],
+    "engineering/implement": [
+      23,
+      369
+    ],
+    "engineering/incident-response": [
+      56,
+      1299
+    ],
+    "engineering/mcp-server-patterns": [
+      43,
+      481
+    ],
+    "engineering/prototype": [
+      56,
+      250
+    ],
+    "engineering/python-testing": [
+      55,
+      487
+    ],
+    "engineering/standup": [
+      52,
+      680
+    ],
+    "engineering/system-design": [
+      63,
+      427
+    ],
+    "engineering/tech-debt": [
+      53,
+      377
+    ],
+    "engineering/testing-strategy": [
+      38,
+      574
+    ],
+    "enterprise-search/digest": [
+      47,
+      1403
+    ],
+    "enterprise-search/knowledge-synthesis": [
+      36,
+      2049
+    ],
+    "enterprise-search/search": [
+      61,
+      1804
+    ],
+    "enterprise-search/search-strategy": [
+      41,
+      1977
+    ],
+    "enterprise-search/source-management": [
+      33,
+      1467
+    ],
+    "product-management/competitive-brief": [
+      47,
+      3314
+    ],
+    "product-management/metrics-review": [
+      51,
+      4183
+    ],
+    "product-management/product-brainstorming": [
+      59,
+      3730
+    ],
+    "product-management/roadmap-update": [
+      56,
+      2905
+    ],
+    "product-management/sprint-planning": [
+      61,
+      1183
+    ],
+    "product-management/stakeholder-update": [
+      55,
+      3557
+    ],
+    "product-management/synthesize-research": [
+      60,
+      3468
+    ],
+    "product-management/wayfinder": [
+      49,
+      354
+    ],
+    "product-management/write-spec": [
+      57,
+      3003
+    ],
+    "productivity/decision-interview": [
+      55,
+      288
+    ],
+    "productivity/handoff": [
+      50,
+      339
+    ],
+    "productivity/memory-management": [
+      56,
+      2504
+    ],
+    "productivity/planning": [
+      58,
+      344
+    ],
+    "productivity/start": [
+      55,
+      1344
+    ],
+    "productivity/task-management": [
+      35,
+      723
+    ],
+    "productivity/teach": [
+      37,
+      288
+    ],
+    "productivity/to-questionnaire": [
+      38,
+      288
+    ],
+    "productivity/update": [
+      56,
+      1359
+    ],
+    "academic-research/literature-review": [
+      45,
+      654
+    ],
+    "academic-research/research": [
+      41,
+      496
+    ],
+    "academic-research/scholar-evaluation": [
+      36,
+      436
+    ],
+    "ai-engineering/agent-architecture-audit": [
+      35,
+      315
+    ],
+    "ai-engineering/agent-eval": [
+      44,
+      464
+    ],
+    "ai-engineering/eval-harness": [
+      39,
+      387
+    ],
+    "infrastructure/deployment-patterns": [
+      44,
+      442
+    ],
+    "infrastructure/docker-patterns": [
+      37,
+      513
+    ],
+    "infrastructure/homelab-network-setup": [
+      61,
+      547
+    ],
+    "infrastructure/kubernetes-patterns": [
+      35,
+      474
+    ],
+    "infrastructure/network-config-validation": [
+      27,
+      409
+    ],
+    "infrastructure/network-interface-health": [
+      27,
+      407
+    ],
+    "infrastructure/terraform-patterns": [
+      36,
+      431
+    ],
+    "multimedia/blender-motion-state-inspection": [
+      38,
+      666
+    ],
+    "multimedia/manim-video": [
+      24,
+      492
+    ],
+    "multimedia/remotion-video-creation": [
+      39,
+      652
+    ],
+    "multimedia/video-editing": [
+      42,
+      560
+    ],
+    "security/agent-security-hardening": [
+      32,
+      427
+    ],
+    "security/mcp-dependency-review": [
+      49,
+      513
+    ],
+    "security/security-review": [
+      49,
+      644
+    ]
+  }
+}

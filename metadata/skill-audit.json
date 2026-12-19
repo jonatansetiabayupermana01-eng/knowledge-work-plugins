@@ -1,0 +1,3613 @@
+{
+  "snapshot": "83d6b333806148cd578fdd648a76f4726f7abc4f",
+  "tokenizer": "anthropics/anthropic-tokenizer-typescript/4d75e64d32fe5cd2b5a24d954242f9fab12e8b4b/claude.json",
+  "scope": [
+    "cowork-plugin-management",
+    "data",
+    "design",
+    "engineering",
+    "enterprise-search",
+    "product-management",
+    "productivity",
+    "academic-research",
+    "ai-engineering",
+    "infrastructure",
+    "multimedia",
+    "security"
+  ],
+  "files": 149,
+  "status_counts": {
+    "upstream": 27,
+    "extended": 14,
+    "patched": 41,
+    "custom": 2,
+    "composed": 7
+  },
+  "description_tokens": 4384,
+  "automatic_description_tokens": 4308,
+  "guide_tokens": 106532,
+  "long_descriptions": [
+    "data/data-context-extractor"
+  ],
+  "lexical_review": [
+    [
+      "design/research-synthesis",
+      "product-management/synthesize-research",
+      0.372
+    ]
+  ],
+  "skills": [
+    {
+      "skill": "cowork-plugin-management/cowork-plugin-customizer",
+      "path": "cowork-plugin-management/skills/cowork-plugin-customizer/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/SKILL.md",
+        "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/LICENSE.txt",
+        "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/examples/customized-mcp.json",
+        "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/references/mcp-servers.md",
+        "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/references/search-strategies.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 277,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 9702,
+        "new_bytes": 9702
+      },
+      "changes": {},
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 51,
+      "guide_tokens": 2318
+    },
+    {
+      "skill": "cowork-plugin-management/create-cowork-plugin",
+      "path": "cowork-plugin-management/skills/create-cowork-plugin/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/SKILL.md",
+        "affaan-m/ECC/skills/skill-host-compat/SKILL.md",
+        "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/references/component-schemas.md",
+        "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/references/example-plugins.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 344,
+      "primary_diff": {
+        "added": 2,
+        "removed": 0,
+        "old_bytes": 13354,
+        "new_bytes": 13876
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/SKILL.md",
+          "added": 2,
+          "removed": 0,
+          "old_bytes": 13354,
+          "new_bytes": 13876
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 71,
+      "guide_tokens": 3289
+    },
+    {
+      "skill": "cowork-plugin-management/retro",
+      "path": "cowork-plugin-management/skills/retro/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/engineering/retro/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/engineering/retro/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "manual",
+      "description_chars": 154,
+      "primary_diff": {
+        "added": 10,
+        "removed": 34,
+        "old_bytes": 4379,
+        "new_bytes": 1780
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/engineering/retro/SKILL.md",
+          "added": 10,
+          "removed": 34,
+          "old_bytes": 4379,
+          "new_bytes": 1780
+        }
+      },
+      "dependencies": [
+        "../writing-for-agents/SKILL.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 27,
+      "guide_tokens": 379
+    },
+    {
+      "skill": "cowork-plugin-management/skill-stocktake",
+      "path": "cowork-plugin-management/skills/skill-stocktake/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/skill-stocktake/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/skill-stocktake/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "manual",
+      "description_chars": 144,
+      "primary_diff": {
+        "added": 16,
+        "removed": 233,
+        "old_bytes": 12389,
+        "new_bytes": 2003
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/skill-stocktake/SKILL.md",
+          "added": 16,
+          "removed": 233,
+          "old_bytes": 12389,
+          "new_bytes": 2003
+        },
+        "scripts/quick_scan.py": {
+          "against": null,
+          "added": 68,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2538
+        }
+      },
+      "dependencies": [
+        "scripts/quick_scan.py"
+      ],
+      "scripts": [
+        "scripts/quick_scan.py"
+      ],
+      "sync": "review",
+      "description_tokens": 26,
+      "guide_tokens": 439
+    },
+    {
+      "skill": "cowork-plugin-management/writing-for-agents",
+      "path": "cowork-plugin-management/skills/writing-for-agents/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 251,
+      "primary_diff": {
+        "added": 9,
+        "removed": 74,
+        "old_bytes": 10886,
+        "new_bytes": 1550
+      },
+      "changes": {
+        "SKILL-MECHANICS.md": {
+          "against": null,
+          "added": 15,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1133
+        },
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
+          "added": 9,
+          "removed": 74,
+          "old_bytes": 10886,
+          "new_bytes": 1550
+        }
+      },
+      "dependencies": [
+        "SKILL-MECHANICS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 60,
+      "guide_tokens": 335
+    },
+    {
+      "skill": "data/analyze",
+      "path": "data/skills/analyze/SKILL.md",
+      "status": "patched",
+      "registry_status": "restored",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/analyze/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/analyze/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 207,
+      "primary_diff": {
+        "added": 15,
+        "removed": 10,
+        "old_bytes": 4432,
+        "new_bytes": 5973
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/data/skills/analyze/SKILL.md",
+          "added": 15,
+          "removed": 10,
+          "old_bytes": 4432,
+          "new_bytes": 5973
+        },
+        "extensions/comparisons.md": {
+          "against": null,
+          "added": 11,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1318
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md",
+        "../create-viz/SKILL.md",
+        "extensions/comparisons.md"
+      ],
+      "scripts": [],
+      "sync": "patch",
+      "description_tokens": 39,
+      "guide_tokens": 1329
+    },
+    {
+      "skill": "data/build-dashboard",
+      "path": "data/skills/build-dashboard/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/build-dashboard/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/build-dashboard/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 294,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 26002,
+        "new_bytes": 26002
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "copy",
+      "description_tokens": 56,
+      "guide_tokens": 6716
+    },
+    {
+      "skill": "data/create-viz",
+      "path": "data/skills/create-viz/SKILL.md",
+      "status": "patched",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/create-viz/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/create-viz/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 211,
+      "primary_diff": {
+        "added": 16,
+        "removed": 41,
+        "old_bytes": 5151,
+        "new_bytes": 5601
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/data/skills/create-viz/SKILL.md",
+          "added": 16,
+          "removed": 41,
+          "old_bytes": 5151,
+          "new_bytes": 5601
+        },
+        "extensions/static-example.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 462
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md",
+        "../analyze/SKILL.md",
+        "../data-visualization/SKILL.md#before-delivery",
+        "../data-visualization/SKILL.md#python-visualization-code-patterns",
+        "../data-visualization/SKILL.md#telling-the-story",
+        "extensions/static-example.md"
+      ],
+      "scripts": [],
+      "sync": "patch",
+      "description_tokens": 41,
+      "guide_tokens": 1316
+    },
+    {
+      "skill": "data/data-context-extractor",
+      "path": "data/skills/data-context-extractor/SKILL.md",
+      "status": "patched",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/SKILL.md",
+        "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/domain-template.md",
+        "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/example-output.md",
+        "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/skill-template.md",
+        "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/references/sql-dialects.md",
+        "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/scripts/package_data_skill.py"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 795,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 7233,
+        "new_bytes": 7233
+      },
+      "changes": {
+        "scripts/package_data_skill.py": {
+          "against": "anthropics/knowledge-work-plugins/data/skills/data-context-extractor/scripts/package_data_skill.py",
+          "added": 36,
+          "removed": 25,
+          "old_bytes": 3765,
+          "new_bytes": 4690
+        }
+      },
+      "dependencies": [],
+      "scripts": [
+        "scripts/package_data_skill.py"
+      ],
+      "sync": "copy",
+      "description_tokens": 165,
+      "guide_tokens": 1801
+    },
+    {
+      "skill": "data/data-visualization",
+      "path": "data/skills/data-visualization/SKILL.md",
+      "status": "patched",
+      "registry_status": "restored",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/data-visualization/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/data-visualization/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 210,
+      "primary_diff": {
+        "added": 34,
+        "removed": 269,
+        "old_bytes": 11051,
+        "new_bytes": 5593
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/data/skills/data-visualization/SKILL.md",
+          "added": 34,
+          "removed": 269,
+          "old_bytes": 11051,
+          "new_bytes": 5593
+        },
+        "extensions/interactive.md": {
+          "against": null,
+          "added": 49,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2816
+        },
+        "extensions/setup.md": {
+          "against": null,
+          "added": 105,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 4640
+        },
+        "extensions/static.md": {
+          "against": null,
+          "added": 59,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2131
+        },
+        "extensions/time-series.md": {
+          "against": null,
+          "added": 99,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 4693
+        },
+        "scripts/check_export.py": {
+          "against": null,
+          "added": 207,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 9263
+        }
+      },
+      "dependencies": [
+        "../create-viz/SKILL.md",
+        "extensions/interactive.md",
+        "extensions/setup.md",
+        "extensions/static.md",
+        "extensions/time-series.md"
+      ],
+      "scripts": [
+        "scripts/check_export.py"
+      ],
+      "sync": "patch",
+      "description_tokens": 35,
+      "guide_tokens": 1293
+    },
+    {
+      "skill": "data/explore-data",
+      "path": "data/skills/explore-data/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/explore-data/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/explore-data/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 286,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 11520,
+        "new_bytes": 11520
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "copy",
+      "description_tokens": 52,
+      "guide_tokens": 2905
+    },
+    {
+      "skill": "data/machine-learning",
+      "path": "data/skills/machine-learning/SKILL.md",
+      "status": "custom",
+      "registry_status": "extended",
+      "comparison_base": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+      "commit": "0a5c5c05677c70c3add9caa817c2514121769417",
+      "origins": [
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+        "affaan-m/ECC/skills/mle-workflow/SKILL.md",
+        "affaan-m/ECC/skills/ml-adoption-playbook/SKILL.md",
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/models.md",
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/runner.md",
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/splits.md",
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 265,
+      "primary_diff": {
+        "added": 11,
+        "removed": 6,
+        "old_bytes": 2189,
+        "new_bytes": 2622
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+          "added": 11,
+          "removed": 6,
+          "old_bytes": 2189,
+          "new_bytes": 2622
+        },
+        "extensions/experiment-rules.md": {
+          "against": null,
+          "added": 5,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 874
+        },
+        "references/adoption.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1120
+        },
+        "references/models.md": {
+          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/models.md",
+          "added": 4,
+          "removed": 0,
+          "old_bytes": 2532,
+          "new_bytes": 2633
+        },
+        "scripts/compare.py": {
+          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py",
+          "added": 18,
+          "removed": 5,
+          "old_bytes": 11756,
+          "new_bytes": 12264
+        }
+      },
+      "dependencies": [
+        "extensions/experiment-rules.md",
+        "references/adoption.md",
+        "references/ecc-mle-workflow.md",
+        "references/models.md",
+        "references/runner.md",
+        "references/splits.md"
+      ],
+      "scripts": [
+        "scripts/compare.py"
+      ],
+      "sync": "reference",
+      "description_tokens": 51,
+      "guide_tokens": 553
+    },
+    {
+      "skill": "data/pytorch-patterns",
+      "path": "data/skills/pytorch-patterns/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/pytorch-patterns/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/pytorch-patterns/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 269,
+      "primary_diff": {
+        "added": 15,
+        "removed": 383,
+        "old_bytes": 11797,
+        "new_bytes": 2731
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/pytorch-patterns/SKILL.md",
+          "added": 15,
+          "removed": 383,
+          "old_bytes": 11797,
+          "new_bytes": 2731
+        },
+        "extensions/cpu-step.md": {
+          "against": null,
+          "added": 29,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 782
+        }
+      },
+      "dependencies": [
+        "extensions/cpu-step.md",
+        "references/ecc-pytorch-patterns.md"
+      ],
+      "scripts": [],
+      "sync": "reference",
+      "description_tokens": 49,
+      "guide_tokens": 539
+    },
+    {
+      "skill": "data/recsys-pipeline-architect",
+      "path": "data/skills/recsys-pipeline-architect/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 251,
+      "primary_diff": {
+        "added": 18,
+        "removed": 102,
+        "old_bytes": 7788,
+        "new_bytes": 2830
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md",
+          "added": 18,
+          "removed": 102,
+          "old_bytes": 7788,
+          "new_bytes": 2830
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "watch",
+      "description_tokens": 46,
+      "guide_tokens": 595
+    },
+    {
+      "skill": "data/sql-queries",
+      "path": "data/skills/sql-queries/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/sql-queries/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/sql-queries/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 285,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 11126,
+        "new_bytes": 11126
+      },
+      "changes": {},
+      "dependencies": [],
+      "scripts": [],
+      "sync": "copy",
+      "description_tokens": 57,
+      "guide_tokens": 3402
+    },
+    {
+      "skill": "data/statistical-analysis",
+      "path": "data/skills/statistical-analysis/SKILL.md",
+      "status": "patched",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/statistical-analysis/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/statistical-analysis/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 255,
+      "primary_diff": {
+        "added": 2,
+        "removed": 0,
+        "old_bytes": 10434,
+        "new_bytes": 10636
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/data/skills/statistical-analysis/SKILL.md",
+          "added": 2,
+          "removed": 0,
+          "old_bytes": 10434,
+          "new_bytes": 10636
+        }
+      },
+      "dependencies": [
+        "../machine-learning/SKILL.md",
+        "../validate-model/SKILL.md"
+      ],
+      "scripts": [],
+      "sync": "patch",
+      "description_tokens": 37,
+      "guide_tokens": 2637
+    },
+    {
+      "skill": "data/structured-text-extraction",
+      "path": "data/skills/structured-text-extraction/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 217,
+      "primary_diff": {
+        "added": 13,
+        "removed": 212,
+        "old_bytes": 6749,
+        "new_bytes": 1997
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md",
+          "added": 13,
+          "removed": 212,
+          "old_bytes": 6749,
+          "new_bytes": 1997
+        },
+        "extensions/order-parser.md": {
+          "against": null,
+          "added": 9,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 603
+        },
+        "scripts/extract_orders.py": {
+          "against": null,
+          "added": 38,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1200
+        }
+      },
+      "dependencies": [
+        "extensions/order-parser.md",
+        "references/ecc-regex-vs-llm-structured-text.md"
+      ],
+      "scripts": [
+        "scripts/extract_orders.py"
+      ],
+      "sync": "reference",
+      "description_tokens": 40,
+      "guide_tokens": 403
+    },
+    {
+      "skill": "data/validate-data",
+      "path": "data/skills/validate-data/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/validate-data/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/validate-data/SKILL.md",
+        "affaan-m/ECC/skills/metric-reconciliation/SKILL.md",
+        "affaan-m/ECC/skills/metric-reconciliation/scripts/bridge_check.py"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 359,
+      "primary_diff": {
+        "added": 5,
+        "removed": 1,
+        "old_bytes": 14916,
+        "new_bytes": 15289
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/data/skills/validate-data/SKILL.md",
+          "added": 5,
+          "removed": 1,
+          "old_bytes": 14916,
+          "new_bytes": 15289
+        },
+        "references/metric-reconciliation.md": {
+          "against": null,
+          "added": 44,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2366
+        },
+        "scripts/bridge_check.py": {
+          "against": "affaan-m/ECC/skills/metric-reconciliation/scripts/bridge_check.py",
+          "added": 28,
+          "removed": 7,
+          "old_bytes": 5553,
+          "new_bytes": 6247
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md",
+        "references/metric-reconciliation.md"
+      ],
+      "scripts": [
+        "scripts/bridge_check.py"
+      ],
+      "sync": "patch",
+      "description_tokens": 63,
+      "guide_tokens": 3597
+    },
+    {
+      "skill": "data/validate-model",
+      "path": "data/skills/validate-model/SKILL.md",
+      "status": "custom",
+      "registry_status": "extended",
+      "comparison_base": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md",
+      "commit": "0a5c5c05677c70c3add9caa817c2514121769417",
+      "origins": [
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md",
+        "affaan-m/ECC/skills/mle-workflow/SKILL.md",
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md",
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/replay.md",
+        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 237,
+      "primary_diff": {
+        "added": 4,
+        "removed": 4,
+        "old_bytes": 1810,
+        "new_bytes": 1785
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md",
+          "added": 4,
+          "removed": 4,
+          "old_bytes": 1810,
+          "new_bytes": 1785
+        },
+        "extensions/serving-parity.md": {
+          "against": null,
+          "added": 5,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 784
+        },
+        "references/audit.md": {
+          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md",
+          "added": 4,
+          "removed": 0,
+          "old_bytes": 2571,
+          "new_bytes": 2646
+        },
+        "scripts/replay.py": {
+          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py",
+          "added": 22,
+          "removed": 1,
+          "old_bytes": 11116,
+          "new_bytes": 12221
+        }
+      },
+      "dependencies": [
+        "extensions/serving-parity.md",
+        "references/audit.md",
+        "references/replay.md"
+      ],
+      "scripts": [
+        "scripts/replay.py"
+      ],
+      "sync": "local",
+      "description_tokens": 44,
+      "guide_tokens": 364
+    },
+    {
+      "skill": "data/write-query",
+      "path": "data/skills/write-query/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/data/skills/write-query/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/data/skills/write-query/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 302,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 4753,
+        "new_bytes": 4753
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "copy",
+      "description_tokens": 63,
+      "guide_tokens": 1175
+    },
+    {
+      "skill": "design/accessibility-review",
+      "path": "design/skills/accessibility-review/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/design/skills/accessibility-review/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/design/skills/accessibility-review/SKILL.md",
+        "affaan-m/ECC/skills/accessibility/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 312,
+      "primary_diff": {
+        "added": 21,
+        "removed": 7,
+        "old_bytes": 4278,
+        "new_bytes": 6131
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/design/skills/accessibility-review/SKILL.md",
+          "added": 21,
+          "removed": 7,
+          "old_bytes": 4278,
+          "new_bytes": 6131
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 69,
+      "guide_tokens": 1676
+    },
+    {
+      "skill": "design/design-critique",
+      "path": "design/skills/design-critique/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/design/skills/design-critique/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/design/skills/design-critique/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 271,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 3923,
+        "new_bytes": 3923
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 56,
+      "guide_tokens": 999
+    },
+    {
+      "skill": "design/design-handoff",
+      "path": "design/skills/design-handoff/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/design/skills/design-handoff/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/design/skills/design-handoff/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 241,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 3953,
+        "new_bytes": 3953
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 45,
+      "guide_tokens": 1053
+    },
+    {
+      "skill": "design/design-system",
+      "path": "design/skills/design-system/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/design/skills/design-system/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/design/skills/design-system/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 271,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 5600,
+        "new_bytes": 5600
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 48,
+      "guide_tokens": 1509
+    },
+    {
+      "skill": "design/frontend-design-direction",
+      "path": "design/skills/frontend-design-direction/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/frontend-design-direction/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 248,
+      "primary_diff": {
+        "added": 9,
+        "removed": 165,
+        "old_bytes": 8820,
+        "new_bytes": 1679
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
+          "added": 9,
+          "removed": 165,
+          "old_bytes": 8820,
+          "new_bytes": 1679
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 50,
+      "guide_tokens": 343
+    },
+    {
+      "skill": "design/motion-design",
+      "path": "design/skills/motion-design/SKILL.md",
+      "status": "composed",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/motion-foundations/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/motion-foundations/SKILL.md",
+        "affaan-m/ECC/skills/motion-patterns/SKILL.md",
+        "affaan-m/ECC/skills/motion-advanced/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 263,
+      "primary_diff": {
+        "added": 9,
+        "removed": 294,
+        "old_bytes": 9797,
+        "new_bytes": 1521
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/motion-foundations/SKILL.md",
+          "added": 9,
+          "removed": 294,
+          "old_bytes": 9797,
+          "new_bytes": 1521
+        },
+        "references/components.md": {
+          "against": null,
+          "added": 17,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1285
+        },
+        "references/gestures.md": {
+          "against": null,
+          "added": 8,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1093
+        }
+      },
+      "dependencies": [
+        "references/components.md",
+        "references/gestures.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 52,
+      "guide_tokens": 311
+    },
+    {
+      "skill": "design/research-synthesis",
+      "path": "design/skills/research-synthesis/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/design/skills/research-synthesis/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/design/skills/research-synthesis/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 265,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 3014,
+        "new_bytes": 3014
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 53,
+      "guide_tokens": 775
+    },
+    {
+      "skill": "design/user-research",
+      "path": "design/skills/user-research/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/design/skills/user-research/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/design/skills/user-research/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 246,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 1751,
+        "new_bytes": 1751
+      },
+      "changes": {},
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 51,
+      "guide_tokens": 436
+    },
+    {
+      "skill": "design/ux-copy",
+      "path": "design/skills/ux-copy/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/design/skills/ux-copy/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/design/skills/ux-copy/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 269,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 3436,
+        "new_bytes": 3436
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 63,
+      "guide_tokens": 922
+    },
+    {
+      "skill": "engineering/api-design",
+      "path": "engineering/skills/api-design/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/api-design/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/api-design/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 228,
+      "primary_diff": {
+        "added": 14,
+        "removed": 508,
+        "old_bytes": 13224,
+        "new_bytes": 2141
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/api-design/SKILL.md",
+          "added": 14,
+          "removed": 508,
+          "old_bytes": 13224,
+          "new_bytes": 2141
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 44,
+      "guide_tokens": 475
+    },
+    {
+      "skill": "engineering/architecture",
+      "path": "engineering/skills/architecture/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/architecture/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/architecture/SKILL.md",
+        "affaan-m/ECC/skills/architecture-decision-records/SKILL.md",
+        "mattpocock/skills/skills/engineering/domain-modeling/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 202,
+      "primary_diff": {
+        "added": 11,
+        "removed": 1,
+        "old_bytes": 2410,
+        "new_bytes": 3444
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/engineering/skills/architecture/SKILL.md",
+          "added": 11,
+          "removed": 1,
+          "old_bytes": 2410,
+          "new_bytes": 3444
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 37,
+      "guide_tokens": 851
+    },
+    {
+      "skill": "engineering/benchmark",
+      "path": "engineering/skills/benchmark/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/benchmark/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/benchmark/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 260,
+      "primary_diff": {
+        "added": 12,
+        "removed": 85,
+        "old_bytes": 2630,
+        "new_bytes": 2030
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/benchmark/SKILL.md",
+          "added": 12,
+          "removed": 85,
+          "old_bytes": 2630,
+          "new_bytes": 2030
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 52,
+      "guide_tokens": 414
+    },
+    {
+      "skill": "engineering/code-review",
+      "path": "engineering/skills/code-review/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/code-review/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/code-review/SKILL.md",
+        "mattpocock/skills/skills/engineering/code-review/SKILL.md",
+        "affaan-m/ECC/skills/change-impact/SKILL.md",
+        "affaan-m/ECC/skills/postgres-patterns/SKILL.md",
+        "affaan-m/ECC/skills/python-patterns/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 250,
+      "primary_diff": {
+        "added": 8,
+        "removed": 0,
+        "old_bytes": 4285,
+        "new_bytes": 5062
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/engineering/skills/code-review/SKILL.md",
+          "added": 8,
+          "removed": 0,
+          "old_bytes": 4285,
+          "new_bytes": 5062
+        },
+        "references/postgres-patterns.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 881
+        },
+        "references/python-patterns.md": {
+          "against": null,
+          "added": 11,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 928
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md",
+        "references/postgres-patterns.md",
+        "references/python-patterns.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 55,
+      "guide_tokens": 1101
+    },
+    {
+      "skill": "engineering/commit-and-pr",
+      "path": "engineering/skills/commit-and-pr/SKILL.md",
+      "status": "composed",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/engineering/pr/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/engineering/pr/SKILL.md",
+        "affaan-m/ECC/skills/conventional-commit-review/SKILL.md",
+        "humanlayer/skills/plugins/show-me/skills/show-me/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 163,
+      "primary_diff": {
+        "added": 16,
+        "removed": 158,
+        "old_bytes": 4169,
+        "new_bytes": 2166
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/engineering/pr/SKILL.md",
+          "added": 16,
+          "removed": 158,
+          "old_bytes": 4169,
+          "new_bytes": 2166
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 31,
+      "guide_tokens": 471
+    },
+    {
+      "skill": "engineering/contract-first",
+      "path": "engineering/skills/contract-first/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/contract-first/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/contract-first/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 250,
+      "primary_diff": {
+        "added": 17,
+        "removed": 274,
+        "old_bytes": 9761,
+        "new_bytes": 2076
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/contract-first/SKILL.md",
+          "added": 17,
+          "removed": 274,
+          "old_bytes": 9761,
+          "new_bytes": 2076
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 45,
+      "guide_tokens": 450
+    },
+    {
+      "skill": "engineering/database-migrations",
+      "path": "engineering/skills/database-migrations/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/database-migrations/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 236,
+      "primary_diff": {
+        "added": 16,
+        "removed": 488,
+        "old_bytes": 16232,
+        "new_bytes": 2263
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+          "added": 16,
+          "removed": 488,
+          "old_bytes": 16232,
+          "new_bytes": 2263
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 47,
+      "guide_tokens": 455
+    },
+    {
+      "skill": "engineering/debug",
+      "path": "engineering/skills/debug/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/debug/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/debug/SKILL.md",
+        "mattpocock/skills/skills/engineering/diagnosing-bugs/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 258,
+      "primary_diff": {
+        "added": 10,
+        "removed": 3,
+        "old_bytes": 4074,
+        "new_bytes": 4932
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/engineering/skills/debug/SKILL.md",
+          "added": 10,
+          "removed": 3,
+          "old_bytes": 4074,
+          "new_bytes": 4932
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 52,
+      "guide_tokens": 967
+    },
+    {
+      "skill": "engineering/deploy-checklist",
+      "path": "engineering/skills/deploy-checklist/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/deploy-checklist/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/deploy-checklist/SKILL.md",
+        "affaan-m/ECC/skills/canary-watch/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 244,
+      "primary_diff": {
+        "added": 8,
+        "removed": 2,
+        "old_bytes": 2389,
+        "new_bytes": 3065
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/engineering/skills/deploy-checklist/SKILL.md",
+          "added": 8,
+          "removed": 2,
+          "old_bytes": 2389,
+          "new_bytes": 3065
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 45,
+      "guide_tokens": 725
+    },
+    {
+      "skill": "engineering/documentation",
+      "path": "engineering/skills/documentation/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md",
+        "affaan-m/ECC/skills/codebase-onboarding/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 219,
+      "primary_diff": {
+        "added": 5,
+        "removed": 1,
+        "old_bytes": 1507,
+        "new_bytes": 2074
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md",
+          "added": 5,
+          "removed": 1,
+          "old_bytes": 1507,
+          "new_bytes": 2074
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 44,
+      "guide_tokens": 467
+    },
+    {
+      "skill": "engineering/implement",
+      "path": "engineering/skills/implement/SKILL.md",
+      "status": "composed",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/engineering/implement/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/engineering/implement/SKILL.md",
+        "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "manual",
+      "description_chars": 129,
+      "primary_diff": {
+        "added": 16,
+        "removed": 7,
+        "old_bytes": 699,
+        "new_bytes": 1725
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/engineering/implement/SKILL.md",
+          "added": 16,
+          "removed": 7,
+          "old_bytes": 699,
+          "new_bytes": 1725
+        }
+      },
+      "dependencies": [
+        "../code-review/SKILL.md",
+        "../testing-strategy/SKILL.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 23,
+      "guide_tokens": 369
+    },
+    {
+      "skill": "engineering/incident-response",
+      "path": "engineering/skills/incident-response/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/incident-response/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/incident-response/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 264,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 5669,
+        "new_bytes": 5669
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 56,
+      "guide_tokens": 1299
+    },
+    {
+      "skill": "engineering/mcp-server-patterns",
+      "path": "engineering/skills/mcp-server-patterns/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 236,
+      "primary_diff": {
+        "added": 20,
+        "removed": 60,
+        "old_bytes": 4192,
+        "new_bytes": 2322
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md",
+          "added": 20,
+          "removed": 60,
+          "old_bytes": 4192,
+          "new_bytes": 2322
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 43,
+      "guide_tokens": 481
+    },
+    {
+      "skill": "engineering/prototype",
+      "path": "engineering/skills/prototype/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/engineering/prototype/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/engineering/prototype/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 270,
+      "primary_diff": {
+        "added": 7,
+        "removed": 18,
+        "old_bytes": 2603,
+        "new_bytes": 1190
+      },
+      "changes": {
+        "LOGIC.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 918
+        },
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/engineering/prototype/SKILL.md",
+          "added": 7,
+          "removed": 18,
+          "old_bytes": 2603,
+          "new_bytes": 1190
+        },
+        "UI.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 862
+        }
+      },
+      "dependencies": [
+        "LOGIC.md",
+        "UI.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 56,
+      "guide_tokens": 250
+    },
+    {
+      "skill": "engineering/python-testing",
+      "path": "engineering/skills/python-testing/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/python-testing/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/python-testing/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 257,
+      "primary_diff": {
+        "added": 25,
+        "removed": 811,
+        "old_bytes": 19552,
+        "new_bytes": 2127
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/python-testing/SKILL.md",
+          "added": 25,
+          "removed": 811,
+          "old_bytes": 19552,
+          "new_bytes": 2127
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 55,
+      "guide_tokens": 487
+    },
+    {
+      "skill": "engineering/standup",
+      "path": "engineering/skills/standup/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/standup/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/standup/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 248,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 3315,
+        "new_bytes": 3315
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 52,
+      "guide_tokens": 680
+    },
+    {
+      "skill": "engineering/system-design",
+      "path": "engineering/skills/system-design/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/system-design/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/system-design/SKILL.md",
+        "mattpocock/skills/skills/engineering/codebase-design/SKILL.md",
+        "affaan-m/ECC/skills/content-hash-cache-pattern/SKILL.md",
+        "affaan-m/ECC/skills/search-first/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 307,
+      "primary_diff": {
+        "added": 5,
+        "removed": 1,
+        "old_bytes": 1310,
+        "new_bytes": 1890
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/engineering/skills/system-design/SKILL.md",
+          "added": 5,
+          "removed": 1,
+          "old_bytes": 1310,
+          "new_bytes": 1890
+        },
+        "references/content-hash-cache.md": {
+          "against": null,
+          "added": 24,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1407
+        },
+        "references/search-first.md": {
+          "against": null,
+          "added": 5,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 744
+        }
+      },
+      "dependencies": [
+        "references/content-hash-cache.md",
+        "references/search-first.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 63,
+      "guide_tokens": 427
+    },
+    {
+      "skill": "engineering/tech-debt",
+      "path": "engineering/skills/tech-debt/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/tech-debt/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/tech-debt/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 234,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 1458,
+        "new_bytes": 1458
+      },
+      "changes": {},
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 53,
+      "guide_tokens": 377
+    },
+    {
+      "skill": "engineering/testing-strategy",
+      "path": "engineering/skills/testing-strategy/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/engineering/skills/testing-strategy/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/engineering/skills/testing-strategy/SKILL.md",
+        "mattpocock/skills/skills/engineering/tdd/SKILL.md",
+        "affaan-m/ECC/skills/tdd-workflow/SKILL.md",
+        "affaan-m/ECC/skills/verification-loop/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 187,
+      "primary_diff": {
+        "added": 14,
+        "removed": 2,
+        "old_bytes": 1279,
+        "new_bytes": 2764
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/engineering/skills/testing-strategy/SKILL.md",
+          "added": 14,
+          "removed": 2,
+          "old_bytes": 1279,
+          "new_bytes": 2764
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 38,
+      "guide_tokens": 574
+    },
+    {
+      "skill": "enterprise-search/digest",
+      "path": "enterprise-search/skills/digest/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/enterprise-search/skills/digest/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/enterprise-search/skills/digest/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 255,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 5587,
+        "new_bytes": 5587
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 47,
+      "guide_tokens": 1403
+    },
+    {
+      "skill": "enterprise-search/knowledge-synthesis",
+      "path": "enterprise-search/skills/knowledge-synthesis/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/enterprise-search/skills/knowledge-synthesis/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/enterprise-search/skills/knowledge-synthesis/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 213,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 8526,
+        "new_bytes": 8526
+      },
+      "changes": {},
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 36,
+      "guide_tokens": 2049
+    },
+    {
+      "skill": "enterprise-search/search",
+      "path": "enterprise-search/skills/search/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/enterprise-search/skills/search/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/enterprise-search/skills/search/SKILL.md",
+        "affaan-m/ECC/skills/iterative-retrieval/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 306,
+      "primary_diff": {
+        "added": 14,
+        "removed": 8,
+        "old_bytes": 6581,
+        "new_bytes": 7666
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/enterprise-search/skills/search/SKILL.md",
+          "added": 14,
+          "removed": 8,
+          "old_bytes": 6581,
+          "new_bytes": 7666
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 61,
+      "guide_tokens": 1804
+    },
+    {
+      "skill": "enterprise-search/search-strategy",
+      "path": "enterprise-search/skills/search-strategy/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/enterprise-search/skills/search-strategy/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/enterprise-search/skills/search-strategy/SKILL.md",
+        "affaan-m/ECC/skills/iterative-retrieval/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 250,
+      "primary_diff": {
+        "added": 10,
+        "removed": 10,
+        "old_bytes": 7198,
+        "new_bytes": 7712
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/enterprise-search/skills/search-strategy/SKILL.md",
+          "added": 10,
+          "removed": 10,
+          "old_bytes": 7198,
+          "new_bytes": 7712
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 41,
+      "guide_tokens": 1977
+    },
+    {
+      "skill": "enterprise-search/source-management",
+      "path": "enterprise-search/skills/source-management/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/enterprise-search/skills/source-management/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/enterprise-search/skills/source-management/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 184,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 5734,
+        "new_bytes": 5734
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 33,
+      "guide_tokens": 1467
+    },
+    {
+      "skill": "product-management/competitive-brief",
+      "path": "product-management/skills/competitive-brief/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/product-management/skills/competitive-brief/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/product-management/skills/competitive-brief/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 267,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 14774,
+        "new_bytes": 14774
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 47,
+      "guide_tokens": 3314
+    },
+    {
+      "skill": "product-management/metrics-review",
+      "path": "product-management/skills/metrics-review/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/product-management/skills/metrics-review/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/product-management/skills/metrics-review/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 287,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 18038,
+        "new_bytes": 18038
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 51,
+      "guide_tokens": 4183
+    },
+    {
+      "skill": "product-management/product-brainstorming",
+      "path": "product-management/skills/product-brainstorming/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/product-management/skills/product-brainstorming/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/product-management/skills/product-brainstorming/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 304,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 15944,
+        "new_bytes": 15944
+      },
+      "changes": {},
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 59,
+      "guide_tokens": 3730
+    },
+    {
+      "skill": "product-management/roadmap-update",
+      "path": "product-management/skills/roadmap-update/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/product-management/skills/roadmap-update/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/product-management/skills/roadmap-update/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 267,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 12372,
+        "new_bytes": 12372
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 56,
+      "guide_tokens": 2905
+    },
+    {
+      "skill": "product-management/sprint-planning",
+      "path": "product-management/skills/sprint-planning/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/product-management/skills/sprint-planning/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/product-management/skills/sprint-planning/SKILL.md",
+        "mattpocock/skills/skills/engineering/to-tickets/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 271,
+      "primary_diff": {
+        "added": 16,
+        "removed": 8,
+        "old_bytes": 4144,
+        "new_bytes": 5171
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/product-management/skills/sprint-planning/SKILL.md",
+          "added": 16,
+          "removed": 8,
+          "old_bytes": 4144,
+          "new_bytes": 5171
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 61,
+      "guide_tokens": 1183
+    },
+    {
+      "skill": "product-management/stakeholder-update",
+      "path": "product-management/skills/stakeholder-update/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/product-management/skills/stakeholder-update/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/product-management/skills/stakeholder-update/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 273,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 14677,
+        "new_bytes": 14677
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 55,
+      "guide_tokens": 3557
+    },
+    {
+      "skill": "product-management/synthesize-research",
+      "path": "product-management/skills/synthesize-research/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/product-management/skills/synthesize-research/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/product-management/skills/synthesize-research/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 314,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 16135,
+        "new_bytes": 16135
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 60,
+      "guide_tokens": 3468
+    },
+    {
+      "skill": "product-management/wayfinder",
+      "path": "product-management/skills/wayfinder/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/engineering/wayfinder/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/engineering/wayfinder/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 272,
+      "primary_diff": {
+        "added": 13,
+        "removed": 120,
+        "old_bytes": 12452,
+        "new_bytes": 1715
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/engineering/wayfinder/SKILL.md",
+          "added": 13,
+          "removed": 120,
+          "old_bytes": 12452,
+          "new_bytes": 1715
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 49,
+      "guide_tokens": 354
+    },
+    {
+      "skill": "product-management/write-spec",
+      "path": "product-management/skills/write-spec/SKILL.md",
+      "status": "extended",
+      "registry_status": "extended",
+      "comparison_base": "anthropics/knowledge-work-plugins/product-management/skills/write-spec/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/product-management/skills/write-spec/SKILL.md",
+        "mattpocock/skills/skills/engineering/to-spec/SKILL.md",
+        "affaan-m/ECC/skills/product-capability/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 279,
+      "primary_diff": {
+        "added": 6,
+        "removed": 2,
+        "old_bytes": 12326,
+        "new_bytes": 12957
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "anthropics/knowledge-work-plugins/product-management/skills/write-spec/SKILL.md",
+          "added": 6,
+          "removed": 2,
+          "old_bytes": 12326,
+          "new_bytes": 12957
+        }
+      },
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 57,
+      "guide_tokens": 3003
+    },
+    {
+      "skill": "productivity/decision-interview",
+      "path": "productivity/skills/decision-interview/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/productivity/grilling/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/productivity/grilling/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 256,
+      "primary_diff": {
+        "added": 9,
+        "removed": 25,
+        "old_bytes": 1921,
+        "new_bytes": 1423
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/productivity/grilling/SKILL.md",
+          "added": 9,
+          "removed": 25,
+          "old_bytes": 1921,
+          "new_bytes": 1423
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 55,
+      "guide_tokens": 288
+    },
+    {
+      "skill": "productivity/handoff",
+      "path": "productivity/skills/handoff/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/productivity/handoff/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/productivity/handoff/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 263,
+      "primary_diff": {
+        "added": 11,
+        "removed": 9,
+        "old_bytes": 1136,
+        "new_bytes": 1611
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/productivity/handoff/SKILL.md",
+          "added": 11,
+          "removed": 9,
+          "old_bytes": 1136,
+          "new_bytes": 1611
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 50,
+      "guide_tokens": 339
+    },
+    {
+      "skill": "productivity/memory-management",
+      "path": "productivity/skills/memory-management/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/productivity/skills/memory-management/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/productivity/skills/memory-management/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 265,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 8742,
+        "new_bytes": 8742
+      },
+      "changes": {},
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 56,
+      "guide_tokens": 2504
+    },
+    {
+      "skill": "productivity/planning",
+      "path": "productivity/skills/planning/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/agentic-engineering/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/agentic-engineering/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 294,
+      "primary_diff": {
+        "added": 10,
+        "removed": 135,
+        "old_bytes": 5527,
+        "new_bytes": 1635
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/agentic-engineering/SKILL.md",
+          "added": 10,
+          "removed": 135,
+          "old_bytes": 5527,
+          "new_bytes": 1635
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 58,
+      "guide_tokens": 344
+    },
+    {
+      "skill": "productivity/start",
+      "path": "productivity/skills/start/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/productivity/skills/start/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/productivity/skills/start/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 258,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 4919,
+        "new_bytes": 4919
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 55,
+      "guide_tokens": 1344
+    },
+    {
+      "skill": "productivity/task-management",
+      "path": "productivity/skills/task-management/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/productivity/skills/task-management/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/productivity/skills/task-management/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 170,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 2604,
+        "new_bytes": 2604
+      },
+      "changes": {},
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 35,
+      "guide_tokens": 723
+    },
+    {
+      "skill": "productivity/teach",
+      "path": "productivity/skills/teach/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/productivity/teach/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/productivity/teach/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 178,
+      "primary_diff": {
+        "added": 9,
+        "removed": 135,
+        "old_bytes": 9779,
+        "new_bytes": 1371
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/productivity/teach/SKILL.md",
+          "added": 9,
+          "removed": 135,
+          "old_bytes": 9779,
+          "new_bytes": 1371
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 37,
+      "guide_tokens": 288
+    },
+    {
+      "skill": "productivity/to-questionnaire",
+      "path": "productivity/skills/to-questionnaire/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 208,
+      "primary_diff": {
+        "added": 9,
+        "removed": 46,
+        "old_bytes": 2904,
+        "new_bytes": 1448
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md",
+          "added": 9,
+          "removed": 46,
+          "old_bytes": 2904,
+          "new_bytes": 1448
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 38,
+      "guide_tokens": 288
+    },
+    {
+      "skill": "productivity/update",
+      "path": "productivity/skills/update/SKILL.md",
+      "status": "upstream",
+      "registry_status": "unchanged",
+      "comparison_base": "anthropics/knowledge-work-plugins/productivity/skills/update/SKILL.md",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "origins": [
+        "anthropics/knowledge-work-plugins/productivity/skills/update/SKILL.md"
+      ],
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "invocation": "auto",
+      "description_chars": 289,
+      "primary_diff": {
+        "added": 0,
+        "removed": 0,
+        "old_bytes": 5061,
+        "new_bytes": 5061
+      },
+      "changes": {},
+      "dependencies": [
+        "../../CONNECTORS.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 56,
+      "guide_tokens": 1359
+    },
+    {
+      "skill": "academic-research/literature-review",
+      "path": "academic-research/skills/literature-review/SKILL.md",
+      "status": "composed",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
+        "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md",
+        "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md",
+        "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 246,
+      "primary_diff": {
+        "added": 18,
+        "removed": 182,
+        "old_bytes": 5227,
+        "new_bytes": 3309
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
+          "added": 18,
+          "removed": 182,
+          "old_bytes": 5227,
+          "new_bytes": 3309
+        },
+        "references/openalex.md": {
+          "against": null,
+          "added": 8,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1000
+        },
+        "references/pubmed.md": {
+          "against": null,
+          "added": 12,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 948
+        },
+        "references/uspto.md": {
+          "against": null,
+          "added": 8,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1017
+        }
+      },
+      "dependencies": [
+        "references/openalex.md",
+        "references/pubmed.md",
+        "references/uspto.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 45,
+      "guide_tokens": 654
+    },
+    {
+      "skill": "academic-research/research",
+      "path": "academic-research/skills/research/SKILL.md",
+      "status": "composed",
+      "registry_status": "adapted",
+      "comparison_base": "mattpocock/skills/skills/engineering/research/SKILL.md",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "origins": [
+        "mattpocock/skills/skills/engineering/research/SKILL.md",
+        "affaan-m/ECC/skills/deep-research/SKILL.md",
+        "affaan-m/ECC/skills/research-ops/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 253,
+      "primary_diff": {
+        "added": 14,
+        "removed": 6,
+        "old_bytes": 832,
+        "new_bytes": 2642
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "mattpocock/skills/skills/engineering/research/SKILL.md",
+          "added": 14,
+          "removed": 6,
+          "old_bytes": 832,
+          "new_bytes": 2642
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 41,
+      "guide_tokens": 496
+    },
+    {
+      "skill": "academic-research/scholar-evaluation",
+      "path": "academic-research/skills/scholar-evaluation/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 202,
+      "primary_diff": {
+        "added": 13,
+        "removed": 152,
+        "old_bytes": 4906,
+        "new_bytes": 2328
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md",
+          "added": 13,
+          "removed": 152,
+          "old_bytes": 4906,
+          "new_bytes": 2328
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 36,
+      "guide_tokens": 436
+    },
+    {
+      "skill": "ai-engineering/agent-architecture-audit",
+      "path": "ai-engineering/skills/agent-architecture-audit/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 199,
+      "primary_diff": {
+        "added": 12,
+        "removed": 248,
+        "old_bytes": 10278,
+        "new_bytes": 1615
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md",
+          "added": 12,
+          "removed": 248,
+          "old_bytes": 10278,
+          "new_bytes": 1615
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 35,
+      "guide_tokens": 315
+    },
+    {
+      "skill": "ai-engineering/agent-eval",
+      "path": "ai-engineering/skills/agent-eval/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/agent-eval/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/agent-eval/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 216,
+      "primary_diff": {
+        "added": 13,
+        "removed": 137,
+        "old_bytes": 4696,
+        "new_bytes": 2270
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/agent-eval/SKILL.md",
+          "added": 13,
+          "removed": 137,
+          "old_bytes": 4696,
+          "new_bytes": 2270
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 44,
+      "guide_tokens": 464
+    },
+    {
+      "skill": "ai-engineering/eval-harness",
+      "path": "ai-engineering/skills/eval-harness/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/eval-harness/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/eval-harness/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 211,
+      "primary_diff": {
+        "added": 10,
+        "removed": 293,
+        "old_bytes": 8738,
+        "new_bytes": 1966
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/eval-harness/SKILL.md",
+          "added": 10,
+          "removed": 293,
+          "old_bytes": 8738,
+          "new_bytes": 1966
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 39,
+      "guide_tokens": 387
+    },
+    {
+      "skill": "infrastructure/deployment-patterns",
+      "path": "infrastructure/skills/deployment-patterns/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/deployment-patterns/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 225,
+      "primary_diff": {
+        "added": 15,
+        "removed": 416,
+        "old_bytes": 11113,
+        "new_bytes": 2239
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/deployment-patterns/SKILL.md",
+          "added": 15,
+          "removed": 416,
+          "old_bytes": 11113,
+          "new_bytes": 2239
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 44,
+      "guide_tokens": 442
+    },
+    {
+      "skill": "infrastructure/docker-patterns",
+      "path": "infrastructure/skills/docker-patterns/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/docker-patterns/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/docker-patterns/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 214,
+      "primary_diff": {
+        "added": 17,
+        "removed": 543,
+        "old_bytes": 16807,
+        "new_bytes": 2519
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/docker-patterns/SKILL.md",
+          "added": 17,
+          "removed": 543,
+          "old_bytes": 16807,
+          "new_bytes": 2519
+        },
+        "references/compose-checks.md": {
+          "against": null,
+          "added": 24,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2104
+        }
+      },
+      "dependencies": [
+        "references/compose-checks.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 37,
+      "guide_tokens": 513
+    },
+    {
+      "skill": "infrastructure/homelab-network-setup",
+      "path": "infrastructure/skills/homelab-network-setup/SKILL.md",
+      "status": "composed",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
+        "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md",
+        "affaan-m/ECC/skills/homelab-pihole-dns/SKILL.md",
+        "affaan-m/ECC/skills/homelab-vlan-segmentation/SKILL.md",
+        "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 295,
+      "primary_diff": {
+        "added": 16,
+        "removed": 118,
+        "old_bytes": 4432,
+        "new_bytes": 2482
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
+          "added": 16,
+          "removed": 118,
+          "old_bytes": 4432,
+          "new_bytes": 2482
+        },
+        "references/homelab-network-readiness.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 843
+        },
+        "references/homelab-pihole-dns.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 882
+        },
+        "references/homelab-vlan-segmentation.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 897
+        },
+        "references/homelab-wireguard-vpn.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 924
+        }
+      },
+      "dependencies": [
+        "references/homelab-network-readiness.md",
+        "references/homelab-pihole-dns.md",
+        "references/homelab-vlan-segmentation.md",
+        "references/homelab-wireguard-vpn.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 61,
+      "guide_tokens": 547
+    },
+    {
+      "skill": "infrastructure/kubernetes-patterns",
+      "path": "infrastructure/skills/kubernetes-patterns/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 174,
+      "primary_diff": {
+        "added": 17,
+        "removed": 468,
+        "old_bytes": 16627,
+        "new_bytes": 2428
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",
+          "added": 17,
+          "removed": 468,
+          "old_bytes": 16627,
+          "new_bytes": 2428
+        },
+        "references/object-checks.md": {
+          "against": null,
+          "added": 25,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2376
+        }
+      },
+      "dependencies": [
+        "references/object-checks.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 35,
+      "guide_tokens": 474
+    },
+    {
+      "skill": "infrastructure/network-config-validation",
+      "path": "infrastructure/skills/network-config-validation/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/network-config-validation/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/network-config-validation/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 171,
+      "primary_diff": {
+        "added": 12,
+        "removed": 200,
+        "old_bytes": 7727,
+        "new_bytes": 2111
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/network-config-validation/SKILL.md",
+          "added": 12,
+          "removed": 200,
+          "old_bytes": 7727,
+          "new_bytes": 2111
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 27,
+      "guide_tokens": 409
+    },
+    {
+      "skill": "infrastructure/network-interface-health",
+      "path": "infrastructure/skills/network-interface-health/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/network-interface-health/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/network-interface-health/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 147,
+      "primary_diff": {
+        "added": 14,
+        "removed": 142,
+        "old_bytes": 5754,
+        "new_bytes": 1908
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/network-interface-health/SKILL.md",
+          "added": 14,
+          "removed": 142,
+          "old_bytes": 5754,
+          "new_bytes": 1908
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 27,
+      "guide_tokens": 407
+    },
+    {
+      "skill": "infrastructure/terraform-patterns",
+      "path": "infrastructure/skills/terraform-patterns/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/terraform-patterns/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 189,
+      "primary_diff": {
+        "added": 14,
+        "removed": 469,
+        "old_bytes": 17777,
+        "new_bytes": 2184
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+          "added": 14,
+          "removed": 469,
+          "old_bytes": 17777,
+          "new_bytes": 2184
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 36,
+      "guide_tokens": 431
+    },
+    {
+      "skill": "multimedia/blender-motion-state-inspection",
+      "path": "multimedia/skills/blender-motion-state-inspection/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 206,
+      "primary_diff": {
+        "added": 28,
+        "removed": 149,
+        "old_bytes": 8124,
+        "new_bytes": 2946
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md",
+          "added": 28,
+          "removed": 149,
+          "old_bytes": 8124,
+          "new_bytes": 2946
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 38,
+      "guide_tokens": 666
+    },
+    {
+      "skill": "multimedia/manim-video",
+      "path": "multimedia/skills/manim-video/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/manim-video/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/manim-video/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 118,
+      "primary_diff": {
+        "added": 21,
+        "removed": 78,
+        "old_bytes": 2906,
+        "new_bytes": 1947
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/manim-video/SKILL.md",
+          "added": 21,
+          "removed": 78,
+          "old_bytes": 2906,
+          "new_bytes": 1947
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 24,
+      "guide_tokens": 492
+    },
+    {
+      "skill": "multimedia/remotion-video-creation",
+      "path": "multimedia/skills/remotion-video-creation/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/remotion-video-creation/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 185,
+      "primary_diff": {
+        "added": 32,
+        "removed": 35,
+        "old_bytes": 3642,
+        "new_bytes": 2883
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
+          "added": 32,
+          "removed": 35,
+          "old_bytes": 3642,
+          "new_bytes": 2883
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 39,
+      "guide_tokens": 652
+    },
+    {
+      "skill": "multimedia/video-editing",
+      "path": "multimedia/skills/video-editing/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/video-editing/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/video-editing/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 198,
+      "primary_diff": {
+        "added": 16,
+        "removed": 324,
+        "old_bytes": 11754,
+        "new_bytes": 2412
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/video-editing/SKILL.md",
+          "added": 16,
+          "removed": 324,
+          "old_bytes": 11754,
+          "new_bytes": 2412
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 42,
+      "guide_tokens": 560
+    },
+    {
+      "skill": "security/agent-security-hardening",
+      "path": "security/skills/agent-security-hardening/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/agent-security-hardening/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/agent-security-hardening/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 201,
+      "primary_diff": {
+        "added": 12,
+        "removed": 166,
+        "old_bytes": 10678,
+        "new_bytes": 2264
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/agent-security-hardening/SKILL.md",
+          "added": 12,
+          "removed": 166,
+          "old_bytes": 10678,
+          "new_bytes": 2264
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 32,
+      "guide_tokens": 427
+    },
+    {
+      "skill": "security/mcp-dependency-review",
+      "path": "security/skills/mcp-dependency-review/SKILL.md",
+      "status": "patched",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 242,
+      "primary_diff": {
+        "added": 18,
+        "removed": 162,
+        "old_bytes": 10245,
+        "new_bytes": 2430
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md",
+          "added": 18,
+          "removed": 162,
+          "old_bytes": 10245,
+          "new_bytes": 2430
+        }
+      },
+      "dependencies": [],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 49,
+      "guide_tokens": 513
+    },
+    {
+      "skill": "security/security-review",
+      "path": "security/skills/security-review/SKILL.md",
+      "status": "composed",
+      "registry_status": "adapted",
+      "comparison_base": "affaan-m/ECC/skills/security-review/SKILL.md",
+      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "origins": [
+        "affaan-m/ECC/skills/security-review/SKILL.md",
+        "affaan-m/ECC/skills/django-security/SKILL.md",
+        "affaan-m/ECC/skills/laravel-security/SKILL.md",
+        "affaan-m/ECC/skills/springboot-security/SKILL.md"
+      ],
+      "licenses": [
+        "MIT"
+      ],
+      "invocation": "auto",
+      "description_chars": 266,
+      "primary_diff": {
+        "added": 19,
+        "removed": 609,
+        "old_bytes": 20736,
+        "new_bytes": 3376
+      },
+      "changes": {
+        "SKILL.md": {
+          "against": "affaan-m/ECC/skills/security-review/SKILL.md",
+          "added": 19,
+          "removed": 609,
+          "old_bytes": 20736,
+          "new_bytes": 3376
+        },
+        "references/django-security.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 868
+        },
+        "references/laravel-security.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 860
+        },
+        "references/springboot-security.md": {
+          "against": null,
+          "added": 7,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 870
+        }
+      },
+      "dependencies": [
+        "references/django-security.md",
+        "references/laravel-security.md",
+        "references/springboot-security.md"
+      ],
+      "scripts": [],
+      "sync": "review",
+      "description_tokens": 49,
+      "guide_tokens": 644
+    }
+  ]
+}
