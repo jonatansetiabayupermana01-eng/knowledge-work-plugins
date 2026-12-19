@@ -40,6 +40,8 @@ This is a community fork of [anthropics/knowledge-work-plugins](https://github.c
 
 **Sources and credits.** Added and extended skills adapt material from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [ECC](https://github.com/affaan-m/ECC), both under the MIT License. [SKILL-SOURCES.md](SKILL-SOURCES.md) maps every changed skill to the pinned upstream file it draws on, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) holds the licenses and credits. The original authors do not endorse this fork. See also the [changelog](CHANGELOG.md) and the [checks](evaluations/README.md).
 
+**Updates.** This fork is planned to be updated about once a month, syncing with [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) and adding the maintainer's own changes. Between updates, recent upstream changes may not be here yet.
+
 **Installing this fork.** The marketplace ID stays `knowledge-work-plugins`, so plugin names such as `data@knowledge-work-plugins` are the same as upstream. The Cowork directory at claude.com/plugins installs the upstream versions. To get this fork's versions, use the Claude Code commands under [Getting Started](#getting-started), or register a local checkout from the directory that holds this README:
 
 ```bash
