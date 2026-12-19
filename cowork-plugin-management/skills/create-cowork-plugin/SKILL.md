@@ -242,6 +242,8 @@ If the user says "whatever you think is best," provide specific recommendations 
    - Report what passed and what didn't, the same way the CLI validator would
 
    Fix any errors before proceeding.
+
+   For a plugin targeting several hosts, check each distributed copy separately. Parse YAML, compare required fields and permitted extensions with the target host, and resolve relative links from the installed location. Check command examples for unsupported substitutions such as `$ARGUMENTS` and `${CLAUDE_PLUGIN_ROOT}`. Keep valid Claude-specific configuration in its own copy. Test one intended invocation and one nearby request that should take another path. Report runtime checks separately from static validation.
 4. Package as a `.plugin` file:
 
 ```bash

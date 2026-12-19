@@ -44,6 +44,12 @@ Plan a sprint by scoping work, estimating capacity, and setting clear goals.
 - **Carryover**: Anything unfinished from last sprint?
 - **Dependencies**: Anything blocked on other teams?
 
+## Turning a specification into backlog items
+
+Break the work into independently demonstrable outcomes. Give each item a local ID, acceptance check and actual blockers. An initial export could deliver fixed columns to authorized users. A later item could add column selection. Check for missing dependencies and cycles before allocating capacity.
+
+For an incompatible migration, introduce a compatible transition, move consumers in batches and retire the old form only after verifying every affected consumer. Keep proposed assignments and tickets in the draft unless the user requests changes to the tracker.
+
 ## Output
 
 ```markdown

@@ -5,8 +5,8 @@ A product management plugin primarily designed for [Cowork](https://claude.com/p
 ## Installation
 
 ```
-claude plugin marketplace add anthropics/knowledge-work-plugins
-claude plugin install product-management@knowledge-work-plugins
+claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
+claude plugin install product-management@jonatan-work-plugins
 ```
 
 ## What It Does
@@ -116,3 +116,11 @@ Connect your project management and communication tools for the best experience.
 
 **Additional options:**
 - See [CONNECTORS.md](CONNECTORS.md) for alternative tools in each category
+
+## Changes in this fork
+
+- **[sprint-planning](skills/sprint-planning/SKILL.md)** (extended) — Plan a sprint — scope work, estimate capacity, set goals, and draft a sprint plan. Use when kicking off a new sprint, sizing a backlog against team availability (accounting for PTO and meetings), deciding what's P0 vs. stretch, or handling carryover from the last sprint.
+- **[wayfinder](skills/wayfinder/SKILL.md)** (adapted) — Map a large product decision across multiple sessions when the destination is clear but several dependent choices remain open. Use to resume a decision map or identify the next decision before writing a delivery plan.
+- **[write-spec](skills/write-spec/SKILL.md)** (extended) — Write a feature spec or PRD from a problem statement or feature idea. Use when turning a vague idea or user request into a structured document, scoping a feature with goals and non-goals, defining success metrics and acceptance criteria, or breaking a big ask into a phased spec.
+
+See [source credits](THIRD-PARTY-NOTICES.md).

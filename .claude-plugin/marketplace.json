@@ -1,7 +1,7 @@
 {
-  "name": "knowledge-work-plugins",
+  "name": "jonatan-work-plugins",
   "owner": {
-    "name": "Anthropic"
+    "name": "jonatansetiabayupermana01-eng"
   },
   "plugins": [
     {
@@ -1470,6 +1470,31 @@
         "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
       },
       "homepage": "https://govtribe.com"
+    },
+    {
+      "name": "academic-research",
+      "source": "./academic-research",
+      "description": "Investigate primary sources, plan literature reviews and evaluate scholarly evidence."
+    },
+    {
+      "name": "ai-engineering",
+      "source": "./ai-engineering",
+      "description": "Design LLM evaluations, compare recorded trials and trace application failures using supplied evidence."
+    },
+    {
+      "name": "infrastructure",
+      "source": "./infrastructure",
+      "description": "Plan deployments, containers, infrastructure as code and home networks. Check network configurations and interface symptoms."
+    },
+    {
+      "name": "multimedia",
+      "source": "./multimedia",
+      "description": "Plan and verify video edits, Remotion compositions, Manim explainers and Blender motion inspections."
+    },
+    {
+      "name": "security",
+      "source": "./security",
+      "description": "Review application safeguards, agent permissions and MCP dependencies defensively."
     }
   ]
 }

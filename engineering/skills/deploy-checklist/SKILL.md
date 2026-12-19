@@ -35,7 +35,7 @@ Generate a pre-deployment checklist to verify readiness before shipping.
 - [ ] Deploy to staging and verify
 - [ ] Run smoke tests
 - [ ] Deploy to production (canary if available)
-- [ ] Monitor error rates and latency for 15 min
+- [ ] Compare errors and latency with the healthy baseline over the agreed observation window. Record sample counts and flag low traffic.
 - [ ] Verify key user flows
 
 ### Post-Deploy
@@ -49,6 +49,12 @@ Generate a pre-deployment checklist to verify readiness before shipping.
 - P50 latency exceeds [X]ms
 - [Critical user flow] fails
 ```
+
+## Canary evidence
+
+For a web release verify that critical UI renders and required assets load with the expected content type. An HTTP 200 returning fallback HTML for a JavaScript file can still leave a blank page. For streaming endpoints, verify that the first event or heartbeat arrives within the agreed interval.
+
+Record the release, observation window, baseline, result and applicable rollback criterion. Leave unverified items unchecked. Generating a checklist alone does not authorize deployment, active monitoring, notification or rollback.
 
 ## Customization
 
@@ -69,7 +75,7 @@ If **~~CI/CD** is connected:
 
 If **~~monitoring** is connected:
 - Pre-fill rollback trigger thresholds from current baselines
-- Set up post-deploy metric watch
+- Describe a post-deploy metric watch and start it only when requested
 
 ## Tips
 

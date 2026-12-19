@@ -5,8 +5,8 @@ A productivity plugin primarily designed for [Cowork](https://claude.com/product
 ## Installation
 
 ```
-claude plugin marketplace add anthropics/knowledge-work-plugins
-claude plugin install productivity@knowledge-work-plugins
+claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
+claude plugin install productivity@jonatan-work-plugins
 ```
 
 ## What It Does
@@ -95,3 +95,13 @@ Connect your communication and project management tools for the best experience.
 
 **Additional options:**
 - See [CONNECTORS.md](CONNECTORS.md) for alternative tools in each category
+
+## Changes in this fork
+
+- **[decision-interview](skills/decision-interview/SKILL.md)** (adapted) — Stress-test a plan or design by interviewing the current user about unresolved choices. Use when asked to challenge assumptions, grill an idea, or narrow competing approaches through dialogue.
+- **[handoff](skills/handoff/SKILL.md)** (adapted) — Prepare a concise continuation brief when a user wants to resume work in another session or transfer a project to a colleague. Use for a restart note, handover, or "pick this up tomorrow."
+- **[planning](skills/planning/SKILL.md)** (adapted) — Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. Use for "plan my approach" or "how do I tackle this?" Leave task list updates and sprint allocation to their own workflows.
+- **[teach](skills/teach/SKILL.md)** (adapted) — Teach a concept or practical skill through a short lesson, guided practice, and feedback. Use for tutoring or step-by-step learning when the learner wants to build understanding.
+- **[to-questionnaire](skills/to-questionnaire/SKILL.md)** (adapted) — Draft an asynchronous questionnaire or meeting worksheet for someone else whose information is needed to make a decision. Use when the user wants questions to send to a stakeholder, vendor, or subject expert.
+
+See [source credits](THIRD-PARTY-NOTICES.md).

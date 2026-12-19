@@ -1,0 +1,8 @@
+{
+  "name": "security",
+  "version": "1.0.0",
+  "description": "Review application safeguards, agent permissions and MCP dependencies defensively.",
+  "author": {
+    "name": "jonatansetiabayupermana01-eng"
+  }
+}

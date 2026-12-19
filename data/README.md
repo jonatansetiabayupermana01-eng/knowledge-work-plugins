@@ -2,13 +2,13 @@
 
 A data analyst plugin primarily designed for [Cowork](https://claude.com/product/cowork), Anthropic's agentic desktop application — though it also works in Claude Code. SQL queries, data exploration, visualization, dashboards, and insight generation. Works with any data warehouse, any SQL dialect, and any analytics stack.
 
-This fork adds [machine-learning](skills/machine-learning/SKILL.md) for development and [validate-model](skills/validate-model/SKILL.md) for independent review. Use this fork’s Data directory for those commands. The upstream installation below provides the upstream version.
+This fork adds [machine-learning](skills/machine-learning/SKILL.md) for development and [validate-model](skills/validate-model/SKILL.md) for independent review. Use this fork’s Data directory for those commands.
 
-## Upstream installation
+## Installation
 
 ```
-claude plugin marketplace add anthropics/knowledge-work-plugins
-claude plugin install data@knowledge-work-plugins
+claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
+claude plugin install data@jonatan-work-plugins
 ```
 
 ## What It Does
@@ -126,3 +126,14 @@ This plugin works best when connected to your data infrastructure. Add MCP serve
 - **Data Ingestion**: Fivetran, Airbyte, Stitch
 
 Configure MCP servers in your `.mcp.json` or Claude Code settings to enable direct data access.
+
+## Changes in this fork
+
+- **[analyze](skills/analyze/SKILL.md)** (restored) — Answer metric lookups, investigate trends, compare groups or write stakeholder reports. Use for text-only captions, slide titles and dashboard summaries. Route chart rendering or plotting code to create-viz.
+- **[data-visualization](skills/data-visualization/SKILL.md)** (restored) — Select, critique or explain charts. Use for visual storytelling, dashboard annotations, accessibility and Python plotting patterns. For chart specifications alone, describe the design without generating a file.
+- **[machine-learning](skills/machine-learning/SKILL.md)** (extended) — Train, tune or compare machine learning models for classification, regression, forecasting or clustering. Build baselines and run cross-validation on tabular data. Assess whether an existing rule needs a predictive model. Route independent audits to validate-model.
+- **[pytorch-patterns](skills/pytorch-patterns/SKILL.md)** (adapted) — Implement or debug PyTorch modules, tensor shapes, datasets, training loops, evaluation mode and checkpoints. Use for explicit PyTorch work or existing torch code. Leave general tabular baselines to machine-learning and independent performance audits to validate-model.
+- **[recsys-pipeline-architect](skills/recsys-pipeline-architect/SKILL.md)** (adapted) — Design or implement a top-K recommendation pipeline, feed or reranker around an existing scorer. Use for candidate retrieval, eligibility, ranking, diversity and selection. Exclude simple sorting questions, model training alone and independent audits.
+- **[validate-model](skills/validate-model/SKILL.md)** (extended) — Audit existing models, experiments, notebooks and predictions. Check overfitting, train-validation gaps, leakage, split validity, metric errors, test reuse, training-serving discrepancies and performance claims. Skip training and tuning.
+
+See [source credits](THIRD-PARTY-NOTICES.md).

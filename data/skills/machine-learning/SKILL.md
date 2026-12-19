@@ -1,6 +1,6 @@
 ---
 name: machine-learning
-description: Train, tune or compare machine learning models for classification, regression, forecasting or clustering. Build baselines and run cross-validation on tabular data. Route independent audits to validate-model.
+description: Train, tune or compare machine learning models for classification, regression, forecasting or clustering. Build baselines and run cross-validation on tabular data. Assess whether an existing rule needs a predictive model. Route independent audits to validate-model.
 ---
 
 # Machine learning
@@ -13,6 +13,8 @@ description: Train, tune or compare machine learning models for classification, 
 
 ## Load only what the task needs
 
+- [ML adoption](references/adoption.md) when deciding whether to add prediction to an existing application or defining a fallback.
+- [Development errors](references/models.md#from-errors-to-experiments) when deciding which change to test next.
 - [Model choices](references/models.md) for objectives, candidate families, tuning, interpretation or clustering.
 - [Splits](references/splits.md) for repeated entities, delayed outcomes, time or nested evaluation.
 - [Local comparison](references/runner.md) for the optional supervised CSV runner. Run `python scripts/compare.py --help` from this directory. Use custom code if its assumptions do not fit.
