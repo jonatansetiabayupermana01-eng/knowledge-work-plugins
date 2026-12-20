@@ -59,7 +59,7 @@ Use supplied data directly when sufficient. Otherwise follow the applicable path
 - Compare across dimensions (time periods, segments, categories)
 - For complex analyses, break the problem into sub-questions and address each
 
-For comparisons, follow [rates, uncertainty and pending outcomes](extensions/comparisons.md). Match units, populations and elapsed periods. Require a dated exchange rate before combining currencies. Deduplicate both sides of a rate by ID and pool counts only for disjoint groups. Check exposure, mix and reversals. For pending decisions, give resolved and all-eligible rates and the bounds if all pending cases fail or succeed. Account for multiple comparisons. If an interval spans zero, show both directions. Distinguish missing reports from zero and undefined rates. Round only for display. Use percentage points for rates and absolute changes across zero. Relative growth from zero is undefined. Avoid causal claims from association.
+For comparisons, follow [rates, uncertainty and pending outcomes](knowledge-base/comparisons.md). Match units, populations and elapsed periods. Require a dated exchange rate before combining currencies. Deduplicate both sides of a rate by ID and pool counts only for disjoint groups. Check exposure, mix and reversals. For pending decisions, give resolved and all-eligible rates and the bounds if all pending cases fail or succeed. Account for multiple comparisons. If an interval spans zero, show both directions. Distinguish missing reports from zero and undefined rates. Round only for display. Use percentage points for rates and absolute changes across zero. Relative growth from zero is undefined. Avoid causal claims from association.
 
 ### 4. Validate Before Presenting
 

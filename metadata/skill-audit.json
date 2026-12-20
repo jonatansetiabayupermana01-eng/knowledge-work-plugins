@@ -25,7 +25,7 @@
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 112677,
+  "guide_tokens": 112697,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -258,7 +258,7 @@
         "added": 15,
         "removed": 10,
         "old_bytes": 4432,
-        "new_bytes": 5973
+        "new_bytes": 5977
       },
       "changes": {
         "SKILL.md": {
@@ -266,9 +266,9 @@
           "added": 15,
           "removed": 10,
           "old_bytes": 4432,
-          "new_bytes": 5973
+          "new_bytes": 5977
         },
-        "extensions/comparisons.md": {
+        "knowledge-base/comparisons.md": {
           "against": null,
           "added": 11,
           "removed": 0,
@@ -279,12 +279,12 @@
       "dependencies": [
         "../../CONNECTORS.md",
         "../create-viz/SKILL.md",
-        "extensions/comparisons.md"
+        "knowledge-base/comparisons.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 39,
-      "guide_tokens": 1329
+      "guide_tokens": 1331
     },
     {
       "skill": "data/build-dashboard",
@@ -335,7 +335,7 @@
         "added": 16,
         "removed": 41,
         "old_bytes": 5151,
-        "new_bytes": 5601
+        "new_bytes": 5605
       },
       "changes": {
         "SKILL.md": {
@@ -343,9 +343,9 @@
           "added": 16,
           "removed": 41,
           "old_bytes": 5151,
-          "new_bytes": 5601
+          "new_bytes": 5605
         },
-        "extensions/static-example.md": {
+        "knowledge-base/static-example.md": {
           "against": null,
           "added": 13,
           "removed": 0,
@@ -359,12 +359,12 @@
         "../data-visualization/SKILL.md#before-delivery",
         "../data-visualization/SKILL.md#python-visualization-code-patterns",
         "../data-visualization/SKILL.md#telling-the-story",
-        "extensions/static-example.md"
+        "knowledge-base/static-example.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 41,
-      "guide_tokens": 1316
+      "guide_tokens": 1318
     },
     {
       "skill": "data/data-context-extractor",
@@ -428,7 +428,7 @@
         "added": 34,
         "removed": 269,
         "old_bytes": 11051,
-        "new_bytes": 5593
+        "new_bytes": 5609
       },
       "changes": {
         "SKILL.md": {
@@ -436,30 +436,30 @@
           "added": 34,
           "removed": 269,
           "old_bytes": 11051,
-          "new_bytes": 5593
+          "new_bytes": 5609
         },
-        "extensions/interactive.md": {
+        "knowledge-base/interactive.md": {
           "against": null,
           "added": 49,
           "removed": 0,
           "old_bytes": 0,
           "new_bytes": 2816
         },
-        "extensions/setup.md": {
+        "knowledge-base/setup.md": {
           "against": null,
           "added": 105,
           "removed": 0,
           "old_bytes": 0,
           "new_bytes": 4640
         },
-        "extensions/static.md": {
+        "knowledge-base/static.md": {
           "against": null,
           "added": 59,
           "removed": 0,
           "old_bytes": 0,
           "new_bytes": 2131
         },
-        "extensions/time-series.md": {
+        "knowledge-base/time-series.md": {
           "against": null,
           "added": 99,
           "removed": 0,
@@ -476,17 +476,17 @@
       },
       "dependencies": [
         "../create-viz/SKILL.md",
-        "extensions/interactive.md",
-        "extensions/setup.md",
-        "extensions/static.md",
-        "extensions/time-series.md"
+        "knowledge-base/interactive.md",
+        "knowledge-base/setup.md",
+        "knowledge-base/static.md",
+        "knowledge-base/time-series.md"
       ],
       "scripts": [
         "scripts/check_export.py"
       ],
       "sync": "patch",
       "description_tokens": 35,
-      "guide_tokens": 1293
+      "guide_tokens": 1301
     },
     {
       "skill": "data/explore-data",
@@ -544,7 +544,7 @@
         "added": 11,
         "removed": 6,
         "old_bytes": 2189,
-        "new_bytes": 2622
+        "new_bytes": 2626
       },
       "changes": {
         "SKILL.md": {
@@ -552,9 +552,9 @@
           "added": 11,
           "removed": 6,
           "old_bytes": 2189,
-          "new_bytes": 2622
+          "new_bytes": 2626
         },
-        "extensions/experiment-rules.md": {
+        "knowledge-base/experiment-rules.md": {
           "against": null,
           "added": 5,
           "removed": 0,
@@ -573,7 +573,7 @@
           "added": 4,
           "removed": 0,
           "old_bytes": 2532,
-          "new_bytes": 2633
+          "new_bytes": 2637
         },
         "scripts/compare.py": {
           "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py",
@@ -584,7 +584,7 @@
         }
       },
       "dependencies": [
-        "extensions/experiment-rules.md",
+        "knowledge-base/experiment-rules.md",
         "references/adoption.md",
         "references/ecc-mle-workflow.md",
         "references/models.md",
@@ -596,7 +596,7 @@
       ],
       "sync": "reference",
       "description_tokens": 51,
-      "guide_tokens": 553
+      "guide_tokens": 555
     },
     {
       "skill": "data/pytorch-patterns",
@@ -617,7 +617,7 @@
         "added": 15,
         "removed": 383,
         "old_bytes": 11797,
-        "new_bytes": 2731
+        "new_bytes": 2735
       },
       "changes": {
         "SKILL.md": {
@@ -625,9 +625,9 @@
           "added": 15,
           "removed": 383,
           "old_bytes": 11797,
-          "new_bytes": 2731
+          "new_bytes": 2735
         },
-        "extensions/cpu-step.md": {
+        "knowledge-base/cpu-step.md": {
           "against": null,
           "added": 29,
           "removed": 0,
@@ -636,13 +636,13 @@
         }
       },
       "dependencies": [
-        "extensions/cpu-step.md",
+        "knowledge-base/cpu-step.md",
         "references/ecc-pytorch-patterns.md"
       ],
       "scripts": [],
       "sync": "reference",
       "description_tokens": 49,
-      "guide_tokens": 539
+      "guide_tokens": 541
     },
     {
       "skill": "data/recsys-pipeline-architect",
@@ -766,7 +766,7 @@
         "added": 13,
         "removed": 212,
         "old_bytes": 6749,
-        "new_bytes": 1997
+        "new_bytes": 2001
       },
       "changes": {
         "SKILL.md": {
@@ -774,9 +774,9 @@
           "added": 13,
           "removed": 212,
           "old_bytes": 6749,
-          "new_bytes": 1997
+          "new_bytes": 2001
         },
-        "extensions/order-parser.md": {
+        "knowledge-base/order-parser.md": {
           "against": null,
           "added": 9,
           "removed": 0,
@@ -792,7 +792,7 @@
         }
       },
       "dependencies": [
-        "extensions/order-parser.md",
+        "knowledge-base/order-parser.md",
         "references/ecc-regex-vs-llm-structured-text.md"
       ],
       "scripts": [
@@ -800,7 +800,7 @@
       ],
       "sync": "reference",
       "description_tokens": 40,
-      "guide_tokens": 403
+      "guide_tokens": 405
     },
     {
       "skill": "data/validate-data",
@@ -884,7 +884,7 @@
         "added": 4,
         "removed": 4,
         "old_bytes": 1810,
-        "new_bytes": 1785
+        "new_bytes": 1789
       },
       "changes": {
         "SKILL.md": {
@@ -892,9 +892,9 @@
           "added": 4,
           "removed": 4,
           "old_bytes": 1810,
-          "new_bytes": 1785
+          "new_bytes": 1789
         },
-        "extensions/serving-parity.md": {
+        "knowledge-base/serving-parity.md": {
           "against": null,
           "added": 5,
           "removed": 0,
@@ -906,7 +906,7 @@
           "added": 4,
           "removed": 0,
           "old_bytes": 2571,
-          "new_bytes": 2646
+          "new_bytes": 2650
         },
         "scripts/replay.py": {
           "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py",
@@ -917,7 +917,7 @@
         }
       },
       "dependencies": [
-        "extensions/serving-parity.md",
+        "knowledge-base/serving-parity.md",
         "references/audit.md",
         "references/replay.md"
       ],
@@ -926,7 +926,7 @@
       ],
       "sync": "local",
       "description_tokens": 44,
-      "guide_tokens": 364
+      "guide_tokens": 366
     },
     {
       "skill": "data/write-query",

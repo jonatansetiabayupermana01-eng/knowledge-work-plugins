@@ -42,6 +42,15 @@ Start with the installed skill. The [maintenance guide](MAINTENANCE.md) lists up
 - **analyze and create-viz:** built on the upstream workflows. `analyze` handles text answers and reports and routes chart work to `create-viz`, which applies the storytelling rules from `data-visualization`.
 - **statistical-analysis:** routes model training to `machine-learning` and model checks to `validate-model`.
 
+**Local knowledge (`knowledge-base/`).** Some skills keep the upstream SKILL.md as their base and add this fork's own knowledge in a `knowledge-base/` folder beside it. The name avoids clashing with folders upstream already uses, such as `references/` and `scripts/`, so syncs never overwrite it. Each file is loaded only when relevant, and SKILL.md carries one pointer line per file saying when to read it; Claude does not open the folder by itself. A knowledge-base file may add to the upstream guide but must not contradict it; corrections go into SKILL.md as a stored patch. Rules that must always apply stay in SKILL.md.
+
+```text
+data/skills/data-visualization/
+├── SKILL.md          upstream guide + pointer lines (patch)
+├── knowledge-base/   local additions, e.g. time-series.md, static.md
+└── scripts/          checks that run, e.g. check_export.py
+```
+
 **Sources and credits.** Added and extended skills adapt material from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [ECC](https://github.com/affaan-m/ECC), both under the MIT License, and `extract-design-md` is modified from [Google Stitch](https://github.com/google-labs-code/stitch-skills) under Apache-2.0. The marketplace also lists Impeccable (Apache-2.0), Taste Skill (MIT) and Anthropic's financial advisors plugin as external entries pinned to a commit. [SKILL-SOURCES.md](SKILL-SOURCES.md) maps every changed skill to the pinned upstream file it draws on, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) holds the licenses and credits. The original authors do not endorse this fork. See also the [changelog](CHANGELOG.md) and the [checks](evaluations/README.md).
 
 **Updates.** This fork is planned to be updated about once a month, syncing with [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) and adding the maintainer's own changes. Between updates, recent upstream changes may not be here yet. A monthly workflow ([upstream-license-check](.github/workflows/upstream-license-check.yml)) checks the pinned ECC and Matt revisions and their license texts, and opens an issue when either moved. [MAINTENANCE.md](MAINTENANCE.md) records the current sync status and what still waits on the pilot.

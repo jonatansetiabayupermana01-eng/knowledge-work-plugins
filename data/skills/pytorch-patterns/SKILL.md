@@ -18,7 +18,7 @@ Adapt [ECC’s PyTorch examples](references/ecc-pytorch-patterns.md) for modules
 
 ## Check one step before scaling
 
-Check shape, finite loss and finite gradients for trainable paths. Take one optimizer step and test single-example inference. See the [synthetic CPU check](extensions/cpu-step.md).
+Check shape, finite loss and finite gradients for trainable paths. Take one optimizer step and test single-example inference. See the [synthetic CPU check](knowledge-base/cpu-step.md).
 
 For actual validation, use the held-out development loader with evaluation mode and gradients disabled. Keep the final partial batch. Weight each batch mean by its loss denominator, even when batch sizes differ. Compute non-additive metrics such as macro F1 from aligned predictions and labels. Restore training mode before the next training step.
 

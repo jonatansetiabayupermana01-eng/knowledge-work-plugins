@@ -17,7 +17,7 @@ For deployment, check training and serving parity. Document fallback, monitoring
 
 - [ECC’s MLE workflow](references/ecc-mle-workflow.md) for pipeline design, error costs and deployment. Adapt the examples to project thresholds and hash the full configuration. No ECC tools are required.
 - [ML adoption](references/adoption.md) for deciding whether to add prediction or use a fallback.
-- [Development errors](extensions/experiment-rules.md) when deciding which change to test next.
+- [Development errors](knowledge-base/experiment-rules.md) when deciding which change to test next.
 - [Model choices](references/models.md) for objectives, candidate families, tuning, interpretation or clustering.
 - [Splits](references/splits.md) for repeated entities, delayed outcomes, time or nested evaluation.
 - [Local comparison](references/runner.md) for supervised CSVs. Run `python scripts/compare.py --help` from this directory. Use custom code if its assumptions do not fit.

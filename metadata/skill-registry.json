@@ -94,13 +94,13 @@
       "status": "restored",
       "path": "data/skills/analyze/SKILL.md",
       "source_urls": [],
-      "sha256": "c3c6dac7e1c204d500ee33acd9d6fc9166da1c9c5362b23d0f82efb6b5170cac",
+      "sha256": "20ebde868bb3812a117268ce8061aa004956936457d7c45bdbac276fe070e507",
       "base_sha256": "ff19e62ae445e9d9baad55328cc31cce0159e185b2dff439cac997f1156e541d",
       "archive": "data-integrated-v4.4.1.zip",
       "archive_sha256": "a07a7eb2e99f9a35fcef9df8a2943a8f09796c8b7650b98c00f1fa47c0c6d3dd",
       "files": {
-        "SKILL.md": "c3c6dac7e1c204d500ee33acd9d6fc9166da1c9c5362b23d0f82efb6b5170cac",
-        "extensions/comparisons.md": "60abb5be122840ec9646e6188976f5b7fafcd4638d5879aa4e106640f958f78d"
+        "SKILL.md": "20ebde868bb3812a117268ce8061aa004956936457d7c45bdbac276fe070e507",
+        "knowledge-base/comparisons.md": "60abb5be122840ec9646e6188976f5b7fafcd4638d5879aa4e106640f958f78d"
       }
     },
     {
@@ -119,11 +119,11 @@
       "status": "unchanged",
       "path": "data/skills/create-viz/SKILL.md",
       "source_urls": [],
-      "sha256": "a01c7cee9e83cd94eae8a3b9b4f5ef02aaa6a4981f1f4d66b512e8512205b5d8",
+      "sha256": "4a588d4837762047280ac91f6f1bd43ef77dec65ecc7b7cace2d4d90d0e251ea",
       "base_sha256": "8226c8a306f4b41a5751f2eac6c7346bedfe62fde0e48bada1d9835b24ee09d3",
       "files": {
-        "SKILL.md": "a01c7cee9e83cd94eae8a3b9b4f5ef02aaa6a4981f1f4d66b512e8512205b5d8",
-        "extensions/static-example.md": "6d4aa7da208beea1e155d30c37dd53e11c769d7153a6bb62191e30ca428347b8"
+        "SKILL.md": "4a588d4837762047280ac91f6f1bd43ef77dec65ecc7b7cace2d4d90d0e251ea",
+        "knowledge-base/static-example.md": "6d4aa7da208beea1e155d30c37dd53e11c769d7153a6bb62191e30ca428347b8"
       }
     },
     {
@@ -147,16 +147,16 @@
       "status": "restored",
       "path": "data/skills/data-visualization/SKILL.md",
       "source_urls": [],
-      "sha256": "94b52da08f3a501de2e1e3465b42f283d77d7fd2dc56370dd8736b184d2957b4",
+      "sha256": "e4dd0c53dd787f6d52bdc6f4a872fe4a5f0161fc97cc75dd73fe5d9cac0516f0",
       "base_sha256": "b86b30052458c20ebf3105767b15c9293cd31e42b1886175b0ca4cff4cd01a05",
       "archive": "data-integrated-v4.4.1.zip",
       "archive_sha256": "a07a7eb2e99f9a35fcef9df8a2943a8f09796c8b7650b98c00f1fa47c0c6d3dd",
       "files": {
-        "SKILL.md": "94b52da08f3a501de2e1e3465b42f283d77d7fd2dc56370dd8736b184d2957b4",
-        "extensions/interactive.md": "9a0a0b155666d062756270d655fe3c597e293f48aaf652d0106f65b32798d987",
-        "extensions/setup.md": "4dbc8320518ba33e91096cd2bd16cd06a92057c5471f005b416a09dd5802d925",
-        "extensions/static.md": "2d0d178e0d2df1f62057072b328b3f0c6fc381de583825b0e6d67f788bd55879",
-        "extensions/time-series.md": "d8faae437d8d1234991225df90135df5516a5991d281b8a77785f5b9b63a937b",
+        "SKILL.md": "e4dd0c53dd787f6d52bdc6f4a872fe4a5f0161fc97cc75dd73fe5d9cac0516f0",
+        "knowledge-base/interactive.md": "9a0a0b155666d062756270d655fe3c597e293f48aaf652d0106f65b32798d987",
+        "knowledge-base/setup.md": "4dbc8320518ba33e91096cd2bd16cd06a92057c5471f005b416a09dd5802d925",
+        "knowledge-base/static.md": "2d0d178e0d2df1f62057072b328b3f0c6fc381de583825b0e6d67f788bd55879",
+        "knowledge-base/time-series.md": "d8faae437d8d1234991225df90135df5516a5991d281b8a77785f5b9b63a937b",
         "scripts/check_export.py": "ed3e62073fde440f3fe671c16a5ff2afb7007a05853908f75d9bc5af19b05e10"
       }
     },
@@ -179,14 +179,14 @@
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md",
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/ml-adoption-playbook/SKILL.md"
       ],
-      "sha256": "b6890edd5ba61e5e8c22a79ebeb1d709cdeeb1971ab9872418ef9b4bd692c206",
+      "sha256": "f8d678ecaf26b7a7542db627eb25220b3310251897394d4cc0ef77b1b8195fde",
       "base_sha256": "1512911499380652a5b38ec5da9a749985cdb46ebbd8d7517f296e5701699588",
       "files": {
-        "SKILL.md": "b6890edd5ba61e5e8c22a79ebeb1d709cdeeb1971ab9872418ef9b4bd692c206",
-        "extensions/experiment-rules.md": "6fd6bdc308a0480a1798a7a7d20ef648a335eff787f1ee89dc84817339b1085d",
+        "SKILL.md": "f8d678ecaf26b7a7542db627eb25220b3310251897394d4cc0ef77b1b8195fde",
+        "knowledge-base/experiment-rules.md": "6fd6bdc308a0480a1798a7a7d20ef648a335eff787f1ee89dc84817339b1085d",
         "references/adoption.md": "5d510cfe4e38dd7322df9861119550973e4f6774a21b2d8959f1435dc04f69d3",
         "references/ecc-mle-workflow.md": "2497888dd543ca7bdf5d0cb4d90fce023eb2c1c14f860f0af8e8be42423131b4",
-        "references/models.md": "f6f2b8fba71a514123cb1b3325f25cf109befc681588c4abc4a62290b02b98af",
+        "references/models.md": "2963d769a374753288af2b4e74628fbb532f753c41577bf535b71bb81af9ec80",
         "references/runner.md": "e5ff91bb3a22a97816f2176f85fca6e55b5d4e7555cb218aa9dcf87a3fc254ab",
         "references/splits.md": "7ece9d048ff6529670b8fcbef0aa9a5356a0ab0bde3cdfae88852fdd4ce07d94",
         "scripts/compare.py": "af44cc2fee90f14d5839dd9d2289cd419cf20e484e7637370cca1a2ad42b3f70"
@@ -199,11 +199,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/pytorch-patterns/SKILL.md"
       ],
-      "sha256": "7ee2fae2631692df321eef756ae5e6382afe0294c97ec0947af9991e6a21a9dd",
+      "sha256": "ad7b6e94ad536ef5ac079c9133795abc0fda7dc68f5814833856508eddf87335",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "7ee2fae2631692df321eef756ae5e6382afe0294c97ec0947af9991e6a21a9dd",
-        "extensions/cpu-step.md": "d35f6fd8c6ea09cd0e25f2163eb8c1670eeec5bb8f08dd7bcfe2f23a66d3b0f3",
+        "SKILL.md": "ad7b6e94ad536ef5ac079c9133795abc0fda7dc68f5814833856508eddf87335",
+        "knowledge-base/cpu-step.md": "d35f6fd8c6ea09cd0e25f2163eb8c1670eeec5bb8f08dd7bcfe2f23a66d3b0f3",
         "references/ecc-pytorch-patterns.md": "168c8740f548414a75f576265ddb03329be98ed57f06c5edaf79c7cd4b6a9cf4"
       }
     },
@@ -250,10 +250,10 @@
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/regex-vs-llm-structured-text/SKILL.md"
       ],
       "base_sha256": null,
-      "sha256": "665622ce4528135464b1533b634ad4d9f7b13ab88252ea7cd05b5aeacd929032",
+      "sha256": "1a099856bb24116b18c22432d1ac2f6ee83fd65b9566ded2b95fee8fef1b620e",
       "files": {
-        "SKILL.md": "665622ce4528135464b1533b634ad4d9f7b13ab88252ea7cd05b5aeacd929032",
-        "extensions/order-parser.md": "4f69e43cbc44aba0bfb3ad7f8cd562c335b7919d388fa98e656881fb6654efe2",
+        "SKILL.md": "1a099856bb24116b18c22432d1ac2f6ee83fd65b9566ded2b95fee8fef1b620e",
+        "knowledge-base/order-parser.md": "4f69e43cbc44aba0bfb3ad7f8cd562c335b7919d388fa98e656881fb6654efe2",
         "references/ecc-regex-vs-llm-structured-text.md": "5d7d04591ad656ba7b8064b2fa25e83936f8bd077449dac6cc599b4c41ce662a",
         "scripts/extract_orders.py": "11b0bce056ecd6972ef0603671b2804ffe5dedc994ad15c592e69cc175361bf3"
       }
@@ -281,12 +281,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md"
       ],
-      "sha256": "158a86c128e8abbf2463348fec415567b4bb96f150cfba0ab54116fa802990a9",
+      "sha256": "6275fd36de0d55769a427a8043f976b71948fd512df64989ea4efed457c905ff",
       "base_sha256": "d56ff3089712ca4694eb60fb1c7c349fe52ea4bb018b1e025610d8a68898f6c0",
       "files": {
-        "SKILL.md": "158a86c128e8abbf2463348fec415567b4bb96f150cfba0ab54116fa802990a9",
-        "extensions/serving-parity.md": "e44e70f19cbcfee62e614c840b67f13f9a96e19d8c32bee01b7dd310f63cb814",
-        "references/audit.md": "6da76d610f84963d3bca6c66049219626a8d04c7ed5a96430a9a6c01f588cf1c",
+        "SKILL.md": "6275fd36de0d55769a427a8043f976b71948fd512df64989ea4efed457c905ff",
+        "knowledge-base/serving-parity.md": "e44e70f19cbcfee62e614c840b67f13f9a96e19d8c32bee01b7dd310f63cb814",
+        "references/audit.md": "9e1201bdb4b9f323e59224b61972fadd1893bc5a8df6d5d197bbe80c9a62cb71",
         "references/replay.md": "97bbee5b7caf8fd772492ab8c633613b060c3fdf47c8ba873acbb49dc02afdb2",
         "scripts/replay.py": "44fffc4dbdab7791a7c15e859d79272d69be3ac73c403e3b7e63efea5b660cd5"
       }

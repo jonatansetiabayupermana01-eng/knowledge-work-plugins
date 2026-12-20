@@ -19,4 +19,4 @@ Define the output fields, units, required values and record boundaries from repr
 
 Use [ECC’s confidence scoring](references/ecc-regex-vs-llm-structured-text.md) to guide review. Calibrate on labeled development data. Reported rates are illustrative. The validator sketch leaves `corrected_item` undefined. Do not run the sketch. External calls require authorization.
 
-For a working offline example, see the [order parser](extensions/order-parser.md).
+For a working offline example, see the [order parser](knowledge-base/order-parser.md).
