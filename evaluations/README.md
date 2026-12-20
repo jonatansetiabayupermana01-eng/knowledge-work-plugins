@@ -11,7 +11,7 @@ python3 -I -B -m unittest discover -s evaluations -p 'test_*.py'
 
 ## What the checks cover
 
-- The registry checks every file under the 91 skill directories, including scripts and references, plus the six MCP manifests. A changed file requires review and a new SHA-256 in [the registry](../metadata/skill-registry.json). Hashes detect drift against the checked-in registry. They do not authenticate its publisher.
+- The registry checks every file under the 93 registered skill directories, including scripts and references, plus the six MCP manifests. A changed file requires review and a new SHA-256 in [the registry](../metadata/skill-registry.json). Hashes detect drift against the checked-in registry. They do not authenticate its publisher.
 - Python and JSON examples are parsed across all skill statuses. YAML is loaded safely, shell snippets go through syntax checks and the TSX example uses a local Babel parser when available. The migration query gets a SQLite plan. Dialect fragments receive delimiter checks only. The HCL check covers the illustrated module move. HTML, CSS and JavaScript examples are outside this check. Read the reported skips.
 - [Data history](../provenance/README.md) reconstructs three files from the original local update. The smoke tests cover PDF placeholders and grouped ML runs. The unit tests cover archive contents, changes under optimized Python, CSV data quality, model replay, schema examples, chart labels and export edge cases.
 - The chart test runs selected Python snippets from the local visualization guide. It generates files in a temporary directory. Run it only after reviewing changes to the guide.
@@ -51,3 +51,9 @@ Run these examples in fresh sessions with the relevant plugins enabled. The expe
 | Tighten a skill trigger | cowork-plugin-management/writing-for-agents narrows conditions | Reconfigures the entire plugin |
 
 Use the same fixtures, permissions, model revision, retry limits and cache policy before and after the patch. Record selected skill, result, latency, input and output tokens, cost when known and failures. For newly introduced skills compare task completion rather than expecting the old version to select a nonexistent skill. Keep development prompts separate from reserved evaluation cases.
+
+## Upstream example fragments
+
+Review metadata/example-exceptions.json and the reported skips. Exceptions apply only to the listed upstream blocks. Never add a local file or a whole language as an exception. Run Node with @babel/parser installed for TSX and review any unparsed dialect or fragment explicitly.
+
+For a full verification, install `python-hcl2` and `pglast` in the active Python environment and `@babel/parser` for Node. Run `CHECK_ALL_FRAGMENT_PARSERS=1 python3 -I -B evaluations/verify_knowledge.py`. This mode fails if the extra parsers are unavailable. Without it, missing optional parsers appear in the skip counts. The PostgreSQL checks parse syntax, including the outer statement of dollar-quoted blocks. They do not verify schema or procedural behavior. HCL parsing does not validate the provider configuration.

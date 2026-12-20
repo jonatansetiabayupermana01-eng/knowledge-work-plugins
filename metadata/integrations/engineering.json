@@ -1,9 +1,46 @@
 {
+  "engineering/api-design": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/api-design/SKILL.md"
+    },
+    "mode": "patch"
+  },
   "engineering/benchmark": {
     "mode": "patch",
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/benchmark/SKILL.md"
     }
+  },
+  "engineering/contract-first": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/contract-first/SKILL.md"
+    },
+    "mode": "patch"
+  },
+  "engineering/database-migrations": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "examples/postgres-column-rename.sql": "affaan-m/ECC/skills/database-migrations/examples/postgres-column-rename.sql",
+      "examples/postgres-add-column.sql": "affaan-m/ECC/skills/database-migrations/examples/postgres-add-column.sql"
+    },
+    "mode": "patch"
+  },
+  "engineering/mcp-server-patterns": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md"
+    },
+    "mode": "patch",
+    "auxiliary": {
+      "engineering/docs/capability-surface-selection.md": "affaan-m/ECC/docs/capability-surface-selection.md"
+    }
+  },
+  "engineering/prototype": {
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/engineering/prototype/SKILL.md",
+      "UI.md": "mattpocock/skills/skills/engineering/prototype/UI.md",
+      "LOGIC.md": "mattpocock/skills/skills/engineering/prototype/LOGIC.md"
+    },
+    "mode": "patch"
   },
   "engineering/python-testing": {
     "mode": "patch",

@@ -74,6 +74,15 @@ def verify(raw, restore=False):
         folder = (ROOT/row['path']).parent
         mapping = policy.get(key, {}).get('managed', {})
         require(mapping.keys() <= row['files'].keys(), key)
+        for aux, source in policy.get(key, {}).get('auxiliary', {}).items():
+            target = safe(ROOT / aux)
+            require(target.resolve().is_relative_to(ROOT / key.split('/')[0] / 'docs')
+                    and source in lock['skills'][key], aux)
+            if restore and (not target.is_file() or target.read_bytes() != raw[source]):
+                writes[target] = raw[source]
+            else:
+                require(target.is_file() and target.read_bytes() == raw[source], aux)
+            count += 1
         for name, digest in row['files'].items():
             path = safe(folder/name)
             rel = str(path.relative_to(ROOT))

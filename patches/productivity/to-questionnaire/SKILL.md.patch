@@ -1,0 +1,17 @@
+diff --git a/productivity/skills/to-questionnaire/SKILL.md b/productivity/skills/to-questionnaire/SKILL.md
+index dadd0c00d6a350acaa15bb9ca1b96b20ead684ca..c4a36e9390ee2f0456e65ff4b28efad0465be985 100644
+--- a/productivity/skills/to-questionnaire/SKILL.md
++++ b/productivity/skills/to-questionnaire/SKILL.md
+@@ -1,9 +1,10 @@
+ ---
+ name: to-questionnaire
+-description: Turn a decision you can't fully answer into a questionnaire for someone else to fill in.
+-disable-model-invocation: true
++description: Draft an asynchronous questionnaire or meeting worksheet for someone else whose information is needed to make a decision. Use when the user wants questions to send to a stakeholder, vendor, or subject expert.
+ ---
+ 
++Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++
+ Turn something the user can't answer alone into a **questionnaire**: a Markdown document they hand to one person to fill in async, or fill out together over a meeting. The recipient holds knowledge the user lacks; the questionnaire pulls it out of them.
+ 
+ **Grill the send, not the subject.** Interview the user only about the _send_, which they can always answer: who it goes to, and what they need back. The questions in the document then target the **gap** between what the recipient knows and what the user needs.

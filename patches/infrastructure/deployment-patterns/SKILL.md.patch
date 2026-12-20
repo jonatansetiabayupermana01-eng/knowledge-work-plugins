@@ -1,0 +1,18 @@
+diff --git a/infrastructure/skills/deployment-patterns/SKILL.md b/infrastructure/skills/deployment-patterns/SKILL.md
+index b9d279f8a99889b6f36db99b17b762374474dc99..ada295f6d87ceb61ec544c6d762a2c5552f46e83 100644
+--- a/infrastructure/skills/deployment-patterns/SKILL.md
++++ b/infrastructure/skills/deployment-patterns/SKILL.md
+@@ -1,10 +1,10 @@
+ ---
+ name: deployment-patterns
+-description: Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications. Use when setting up CI/CD, containerizing an app, or checking production readiness before a release.
+-metadata:
+-  origin: ECC
++description: Design a deployment strategy, CI/CD promotion flow or recovery plan for a service release. Use for choosing how to deliver a change. Leave a routine pre-release checklist to the existing deploy-checklist skill when available.
+ ---
+ 
++Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++
+ # Deployment Patterns
+ 
+ Production deployment workflows and CI/CD best practices.

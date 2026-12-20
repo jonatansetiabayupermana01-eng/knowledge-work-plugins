@@ -1,9 +1,27 @@
 {
+  "infrastructure/deployment-patterns": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/deployment-patterns/SKILL.md"
+    },
+    "mode": "patch"
+  },
   "infrastructure/docker-patterns": {
     "mode": "patch",
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/docker-patterns/SKILL.md"
     }
+  },
+  "infrastructure/kubernetes-patterns": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",
+      "references/kubectl-debugging.md": "affaan-m/ECC/skills/kubernetes-patterns/references/kubectl-debugging.md",
+      "references/autoscaling.md": "affaan-m/ECC/skills/kubernetes-patterns/references/autoscaling.md",
+      "references/rbac.md": "affaan-m/ECC/skills/kubernetes-patterns/references/rbac.md",
+      "references/configmaps-and-secrets.md": "affaan-m/ECC/skills/kubernetes-patterns/references/configmaps-and-secrets.md",
+      "references/networking.md": "affaan-m/ECC/skills/kubernetes-patterns/references/networking.md",
+      "references/deployment-template.md": "affaan-m/ECC/skills/kubernetes-patterns/references/deployment-template.md"
+    },
+    "mode": "patch"
   },
   "infrastructure/network-config-validation": {
     "mode": "patch",
@@ -16,5 +34,11 @@
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/network-interface-health/SKILL.md"
     }
+  },
+  "infrastructure/terraform-patterns": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/terraform-patterns/SKILL.md"
+    },
+    "mode": "patch"
   }
 }

@@ -1,0 +1,8 @@
+{
+  "product-management/wayfinder": {
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/engineering/wayfinder/SKILL.md"
+    },
+    "mode": "patch"
+  }
+}

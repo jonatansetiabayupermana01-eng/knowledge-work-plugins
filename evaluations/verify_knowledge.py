@@ -1,6 +1,7 @@
 """Verify the scoped edition and syntax of its examples without running examples."""
 from collections import Counter
 import hashlib
+import os
 import json
 from pathlib import Path
 import re
@@ -27,30 +28,81 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def tsx(code):
+def tsx(snippets):
     if not shutil.which('node'):
         return False
     parser = """
-const text = require('fs').readFileSync(0, 'utf8');
-let babel;
+const texts = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+let babel, bundle;
 try { babel = require('@babel/parser') } catch {}
-if (babel) {
-  babel.parse(text, {sourceType:'module',plugins:['typescript','jsx']});
-} else {
-  let bundle;
+if (!babel) {
   try {
     const lib = require('path').dirname(require.resolve('playwright/package.json'));
     bundle = require(require('path').join(lib, 'lib/transform/babelBundle.js'));
   } catch { process.exit(77) }
   if (!bundle.babelParse) process.exit(77);
-  bundle.babelParse(text, 'example.tsx', true);
+}
+for (const [text, component, file] of texts) {
+  try {
+    if (babel) {
+      babel.parse(text, {sourceType:'module', plugins:['typescript','jsx'],allowReturnOutsideFunction:component});
+    } else {
+      if (component) process.exit(77);
+      bundle.babelParse(text, 'example.tsx', true);
+    }
+  } catch (err) { console.error(file, err.message); process.exit(1); }
 }
 """
-    proc = subprocess.run(['node', '-e', parser], text=True, input=code)
+    proc = subprocess.run(['node', '-e', parser], text=True, input=json.dumps(snippets))
     if proc.returncode == 77:
         return False
     proc.check_returncode()
     return True
+
+
+def check_fragment(entry, lang, code, f):
+    mode = entry['parser']
+    require(entry['reason'].strip() and lang == entry['language'], f)
+    if (lang, mode) == ('tsx', 'component-return'):
+        tsx_batch.append([code, True, str(f)])
+        return
+    if (lang, mode) == ('tsx', 'jsx-siblings'):
+        start = re.search(r'^<[A-Z]', code, re.M)
+        require(start, f)
+        i = start.start()
+        tsx_batch.append([code[:i] + '\n<>\n' + code[i:] + '\n</>', False, str(f)])
+        return
+    if (lang, mode) == ('bash', 'command-template'):
+        filled, count = re.subn(r'<[a-z][a-z0-9.-]*>', 'example', code)
+        require(count, f)
+        subprocess.run(['bash','-n'], text=True, input=filled, check=True)
+    elif (lang, mode) == ('json', 'pagination-template'):
+        require(code.count('[...]') == 1, f)
+        parsed = json.loads(code.replace('[...]', '[]'))
+        require(parsed['data'] == [] and parsed['meta']['has_next'] is True, f)
+    elif (lang, mode) in (('hcl', 'terraform'), ('sql', 'postgres')):
+        try:
+            if lang == 'hcl':
+                from hcl2 import loads
+                require(loads(code), f)
+            else:
+                from pglast import parse_sql
+                require(parse_sql(code), f)
+        except ImportError:
+            if strict_fragments:
+                raise
+            skipped[mode + ' (locked block, parser missing)'] += 1
+            return
+    else:
+        raise ValueError('Unsupported exception ' + str(f))
+    checks[mode] += 1
+
+
+tsx_batch = []
+exceptions = json.loads((root / 'metadata/example-exceptions.json').read_text())
+seen = set()
+managed = {}
+strict_fragments = os.environ.get('CHECK_ALL_FRAGMENT_PARSERS') == '1'
 
 
 def example(lang, code, path):
@@ -63,9 +115,8 @@ def example(lang, code, path):
     elif lang == 'yaml':
         list(yaml.safe_load_all(code))
     elif lang == 'tsx':
-        if not tsx(code):
-            skipped['tsx (requires Node and @babel/parser)'] += 1
-            return
+        tsx_batch.append([code,False,str(path)])
+        return
     elif lang == 'hcl':
         # The guide uses a single Terraform module rename. Limit the check to that grammar.
         block = re.fullmatch(r'\s*moved\s*\{\s*from\s*=\s*module\.([\w-]+)\s+to\s*=\s*module\.([\w-]+)\s*\}\s*', code)
@@ -94,6 +145,18 @@ def example(lang, code, path):
 
 
 entries = {p['name']: p for p in market['plugins']}
+source_lock = json.loads((root / 'metadata/upstream-lock.json').read_text())
+for config in (root / 'metadata/integrations').glob('*.json'):
+    for skill, policy in json.loads(config.read_text()).items():
+        plugin,slug = skill.split('/')
+        for rel,key in policy.get('managed',{}).items():
+            require(key in source_lock['skills'][skill] and key in source_lock['files'],key)
+            require('knowledge-base' not in Path(rel).parts,rel)
+            managed[f'{plugin}/skills/{slug}/'+rel] = key
+        for aux, key in policy.get('auxiliary', {}).items():
+            path = root / aux
+            require(path.resolve().is_relative_to(root / config.stem / 'docs'), aux)
+            require(key in source_lock['skills'][skill] and digest(path) == source_lock['files'][key], aux)
 records = {s['path']: s for s in registry['skills']}
 scope = registry['scope']
 require(len(entries) == len(market['plugins']), 'Duplicate plugin')
@@ -142,7 +205,21 @@ for name in scope:
                 continue
             content = f.read_text()
             for lang, code in re.findall(r'^```([^\n]*)\n(.*?)^```[ \t]*$', content, re.S | re.M):
-                example(lang.strip(), code, f)
+                src = f.relative_to(root).as_posix()
+                block = hashlib.sha256((lang+'\n'+code).encode()).hexdigest()
+                note = exceptions.get(src,{}).get(block)
+                if note is None:
+                    example(lang.strip(), code, f)
+                    continue
+                require(src in managed and managed[src] == note['source'], src)
+                require((src,block) not in seen, 'Duplicate exception '+src)
+                seen.add((src,block))
+                check_fragment(note, lang, code, f)
+            if f.relative_to(root).as_posix() == 'product-management/skills/wayfinder/SKILL.md':
+                # Only this exact template row contains a link variable.
+                template = '- [<closed ticket title>](link): <one-line gist of the answer>'
+                require(content.splitlines().count(template) == 1, 'Wayfinder template changed')
+                content = content.replace(template, '', 1)
             for url in re.findall(r'\]\(([^)]+)\)', content):
                 if url.startswith(('https:', 'http:', '#', 'mailto:')):
                     continue
@@ -150,6 +227,16 @@ for name in scope:
                 require(dest.is_file() and folder in dest.parents, (f, url))
                 links += 1
         require(actual == record['files'], f'Missing in {key}: {record["files"].keys() - actual.keys()}')
+require(seen == {(p,h) for p,blocks in exceptions.items() for h in blocks}, 'Stale fragment exception')
+for component in (False, True):
+    batch = [item for item in tsx_batch if item[1] is component]
+    if not batch:
+        continue
+    if tsx(batch):
+        checks['tsx'] += len(batch)
+    else:
+        require(not strict_fragments, 'Install Node and @babel/parser')
+        skipped['tsx (requires Node and @babel/parser)'] += len(batch)
 require(files == records.keys(), files ^ records.keys())
 require(connectors == registry['connectors'], 'Missing, extra or changed MCP configuration')
 print(len(files), 'skills across', len(scope), 'plugins,', links, 'links,',

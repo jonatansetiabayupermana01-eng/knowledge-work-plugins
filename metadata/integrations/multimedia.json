@@ -11,5 +11,15 @@
       "SKILL.md": "affaan-m/ECC/skills/manim-video/SKILL.md",
       "assets/network_graph_scene.py": "affaan-m/ECC/skills/manim-video/assets/network_graph_scene.py"
     }
+  },
+  "multimedia/video-editing": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/video-editing/SKILL.md",
+      "assets/fusion/ito-v28/README.md": "affaan-m/ECC/skills/video-editing/assets/fusion/ito-v28/README.md",
+      "assets/fusion/ito-v28/provenance.json": "affaan-m/ECC/skills/video-editing/assets/fusion/ito-v28/provenance.json",
+      "assets/fusion/ito-production-v1/README.md": "affaan-m/ECC/skills/video-editing/assets/fusion/ito-production-v1/README.md",
+      "assets/fusion/ito-production-v1/provenance.json": "affaan-m/ECC/skills/video-editing/assets/fusion/ito-production-v1/provenance.json"
+    },
+    "mode": "patch"
   }
 }

@@ -5,6 +5,12 @@
       "SKILL.md": "mattpocock/skills/skills/engineering/retro/SKILL.md"
     }
   },
+  "cowork-plugin-management/skill-stocktake": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/skill-stocktake/SKILL.md"
+    },
+    "mode": "patch"
+  },
   "cowork-plugin-management/writing-for-agents": {
     "mode": "patch",
     "managed": {

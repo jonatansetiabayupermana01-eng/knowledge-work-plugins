@@ -48,9 +48,10 @@
     }
   },
   "data/pytorch-patterns": {
-    "mode": "reference",
+    "mode": "patch",
     "managed": {
-      "references/ecc-pytorch-patterns.md": "affaan-m/ECC/skills/pytorch-patterns/SKILL.md"
+      "references/ecc-pytorch-patterns.md": "affaan-m/ECC/skills/pytorch-patterns/SKILL.md",
+      "SKILL.md": "affaan-m/ECC/skills/pytorch-patterns/SKILL.md"
     }
   },
   "data/recsys-pipeline-architect": {
@@ -72,9 +73,10 @@
     }
   },
   "data/structured-text-extraction": {
-    "mode": "reference",
+    "mode": "patch",
     "managed": {
-      "references/ecc-regex-vs-llm-structured-text.md": "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md"
+      "references/ecc-regex-vs-llm-structured-text.md": "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md",
+      "SKILL.md": "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md"
     }
   },
   "data/validate-data": {

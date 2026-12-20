@@ -1,0 +1,35 @@
+{
+  "productivity/decision-interview": {
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/productivity/grilling/SKILL.md"
+    },
+    "mode": "patch"
+  },
+  "productivity/handoff": {
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/productivity/handoff/SKILL.md"
+    },
+    "mode": "patch"
+  },
+  "productivity/planning": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/agentic-engineering/SKILL.md"
+    },
+    "mode": "patch"
+  },
+  "productivity/teach": {
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/productivity/teach/SKILL.md",
+      "LEARNING-RECORD-FORMAT.md": "mattpocock/skills/skills/productivity/teach/LEARNING-RECORD-FORMAT.md",
+      "RESOURCES-FORMAT.md": "mattpocock/skills/skills/productivity/teach/RESOURCES-FORMAT.md",
+      "MISSION-FORMAT.md": "mattpocock/skills/skills/productivity/teach/MISSION-FORMAT.md"
+    },
+    "mode": "patch"
+  },
+  "productivity/to-questionnaire": {
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md"
+    },
+    "mode": "patch"
+  }
+}
