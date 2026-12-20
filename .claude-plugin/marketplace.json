@@ -1245,6 +1245,21 @@
       "homepage": "https://mavenbio.com/mcp/docs"
     },
     {
+      "name": "financial-advisors",
+      "displayName": "Claude for Financial Advisors",
+      "description": "Ready-to-run workflows for financial advisors in Claude Cowork, drawing live data from the tools their firm already uses through third-party connectors. The plugin holds no client data, and the advisor approves any write back to an external system. Claude gathers, organizes, summarizes, compares and presents information, while the advisor exercises judgment, makes the recommendation and gives the advice. For financial professional use only; not investment, legal, or tax advice.",
+      "author": {
+        "name": "Anthropic"
+      },
+      "category": "finance",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/anthropics/claude-for-financial-advisors.git",
+        "sha": "0ceaf1ff51be94415f5e0a8ccae81b5eb20e55b7"
+      },
+      "homepage": "https://github.com/anthropics/claude-for-financial-advisors"
+    },
+    {
       "name": "zocks-advisor",
       "displayName": "Zocks Advisor Intelligence",
       "description": "Seven skills for financial advisors built on Zocks meeting intelligence: client behavioral profiles, attrition-risk ranking, held-away asset radar, client journey dossiers, household review packs, next-best-action analysis and a tax opportunity scan. Requires the Zocks connector and a Zocks account.",
