@@ -10,7 +10,7 @@ Run from the marketplace root.
 
 ```bash
 claude plugin marketplace add .
-claude plugin install multimedia@knowledge-work-plugins
+claude plugin install multimedia@work-plugins
 ```
 
 ## Skill guide

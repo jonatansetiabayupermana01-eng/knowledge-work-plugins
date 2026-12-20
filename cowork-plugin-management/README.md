@@ -6,7 +6,7 @@ Run from the marketplace root.
 
 ```bash
 claude plugin marketplace add .
-claude plugin install cowork-plugin-management@knowledge-work-plugins
+claude plugin install cowork-plugin-management@work-plugins
 ```
 
 ## Skill guide
