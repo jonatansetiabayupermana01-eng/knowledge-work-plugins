@@ -271,7 +271,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mintlify/mintlify-claude-plugin.git",
-        "sha": "acd6d2e0128c4f235d55cfb8d8c91ecbdd5df8cc"
+        "sha": "33a41f3a2e3f430cf570d49876ead99e90cf2bcb"
       },
       "homepage": "https://www.mintlify.com/"
     },
@@ -1200,7 +1200,7 @@
         "url": "https://github.com/anthropics/claude-plugins-official.git",
         "path": "plugins/security-guidance",
         "ref": "main",
-        "sha": "f75f5b25ae94f4332be4ff5f18435741d2589bdb"
+        "sha": "2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5"
       },
       "homepage": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance"
     },
