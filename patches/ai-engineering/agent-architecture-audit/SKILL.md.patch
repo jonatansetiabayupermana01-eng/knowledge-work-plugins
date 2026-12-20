@@ -1,0 +1,21 @@
+diff --git a/ai-engineering/skills/agent-architecture-audit/SKILL.md b/ai-engineering/skills/agent-architecture-audit/SKILL.md
+index a3c2caa67b0ca7e5323d4e853d898f599694ff10..fd31135f338e838ffd0eb0b0d1fda4420b2dc799 100644
+--- a/ai-engineering/skills/agent-architecture-audit/SKILL.md
++++ b/ai-engineering/skills/agent-architecture-audit/SKILL.md
+@@ -1,13 +1,12 @@
+ ---
+ name: agent-architecture-audit
+-description: Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory pollution, tool discipline failures, hidden repair loops, and rendering corruption. Produces severity-ranked findings with code-first fixes. Essential for developers building agent applications, autonomous loops, or any LLM-powered feature. Use when an agent or LLM feature misbehaves and the failing layer is unknown, or before shipping an agent stack.
+-metadata:
+-  origin: oh-my-agent-check
+-tools: Read, Write, Edit, Bash, Grep, Glob
++description: Diagnose why an LLM application's behavior differs between a direct model call and the deployed application. Trace existing redacted evidence through prompts, retrieval, tools, retries and rendering.
+ ---
+ 
+ # Agent Architecture Audit
+ 
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++
+ A diagnostic workflow for agent systems that hide failures behind wrapper layers, stale memory, retry loops, or transport/rendering mutations.
+ 
+ ## When to Activate

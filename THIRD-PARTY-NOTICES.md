@@ -1,6 +1,6 @@
 # Third-party notices
 
-This community fork retains the original repository license and file-level notices. The additions adapt selected methods, examples and guidance from the MIT- and Apache-2.0-licensed projects below. The source map identifies the specific revisions. The original authors do not endorse this fork.
+This community fork retains the original repository license and file-level notices. The additions adapt selected methods, examples and guidance from the MIT- and Apache-2.0-licensed projects below. Fifteen skills copy the ECC or Matt Pocock SKILL.md text and linked companion files unchanged under the MIT license; see the source map. The source map identifies the specific revisions. The original authors do not endorse this fork.
 
 The recommendation design also credits [mturac](https://github.com/mturac/recsys-pipeline-architect) for the pipeline pattern described by ECC. ECC credits linus707 for frontend design direction, jeff for motion guidance and oh-my-agent-check for the architecture diagnostic. The three Data fixes come from the owner's v4.4.1 archive. Its SHA-256 is `a07a7eb2e99f9a35fcef9df8a2943a8f09796c8b7650b98c00f1fa47c0c6d3dd`.
 

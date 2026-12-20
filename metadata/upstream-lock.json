@@ -192,7 +192,9 @@
     "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/examples/DESIGN.md": "9a14478effd073d9fefc1f0e1084aab299078603d248406f1381462cd5a01c26",
     "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/scripts/extract-live-url.mjs": "6b84892bf7799d22609d0a02e4aae4b5faac45556dd1ad2822c0536c47565576",
     "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/tests/extract-live-url.test.mjs": "5965befd8b917255bd13baf6486c6a86239b9b739a6c2976d4f90f720f33a292",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "bdd05f8a4bb7d251bb7ad4ed384d600c8feaf63a75f1e890db3fc4c1b2960c6f"
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "bdd05f8a4bb7d251bb7ad4ed384d600c8feaf63a75f1e890db3fc4c1b2960c6f",
+    "mattpocock/skills/skills/productivity/writing-for-agents/SKILL-MECHANICS.md": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059",
+    "affaan-m/ECC/skills/manim-video/assets/network_graph_scene.py": "5d8ef9a5c55b244610a910229d195b10a5bb0b7d7e2add584b9915be6aa8a306"
   },
   "skills": {
     "cowork-plugin-management/cowork-plugin-customizer": [
@@ -215,7 +217,8 @@
       "affaan-m/ECC/skills/skill-stocktake/SKILL.md"
     ],
     "cowork-plugin-management/writing-for-agents": [
-      "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md"
+      "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
+      "mattpocock/skills/skills/productivity/writing-for-agents/SKILL-MECHANICS.md"
     ],
     "data/analyze": [
       "anthropics/knowledge-work-plugins/data/skills/analyze/SKILL.md"
@@ -510,7 +513,8 @@
       "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md"
     ],
     "multimedia/manim-video": [
-      "affaan-m/ECC/skills/manim-video/SKILL.md"
+      "affaan-m/ECC/skills/manim-video/SKILL.md",
+      "affaan-m/ECC/skills/manim-video/assets/network_graph_scene.py"
     ],
     "multimedia/remotion-video-creation": [
       "affaan-m/ECC/skills/remotion-video-creation/SKILL.md"

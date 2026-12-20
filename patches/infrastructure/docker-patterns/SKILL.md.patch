@@ -1,0 +1,18 @@
+diff --git a/infrastructure/skills/docker-patterns/SKILL.md b/infrastructure/skills/docker-patterns/SKILL.md
+index 36e792966e771f84ea0f2ebf48dc9577b05a07a9..e37e21eab53b5a5d3059a790f9a1172d176fd19f 100644
+--- a/infrastructure/skills/docker-patterns/SKILL.md
++++ b/infrastructure/skills/docker-patterns/SKILL.md
+@@ -1,10 +1,12 @@
+ ---
+ name: docker-patterns
+-description: Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestration. Use when creating or reviewing Dockerfiles and Compose services, testing installers across Linux distributions, or planning accurate native macOS and Windows validation.
++description: Design or review Dockerfiles and Compose services, or diagnose local container networking, startup and storage issues. Use for container-specific work, including unexpected port exposure and missing persisted data.
+ ---
+ 
+ # Docker Patterns
+ 
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++
+ Docker and Docker Compose best practices for containerized development.
+ 
+ ## Docker Compose for Local Development

@@ -27,7 +27,7 @@ class Integrity(unittest.TestCase):
             for path, reason in [
                 ('data/skills/data-visualization/SKILL.md', 'Changed:'),
                 ('data/skills/data-visualization/scripts/check_export.py', 'Changed or extra:'),
-                ('infrastructure/skills/docker-patterns/references/compose-checks.md', 'Changed or extra:'),
+                ('infrastructure/skills/docker-patterns/knowledge-base/compose-checks.md', 'Changed or extra:'),
                 ('enterprise-search/.mcp.json', 'MCP configuration'),
             ]:
                 with self.subTest(path=path):

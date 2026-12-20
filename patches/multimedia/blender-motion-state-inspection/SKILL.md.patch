@@ -1,0 +1,21 @@
+diff --git a/multimedia/skills/blender-motion-state-inspection/SKILL.md b/multimedia/skills/blender-motion-state-inspection/SKILL.md
+index 433396dc9460e432ad24702ff5eb68cdfc8ceff8..cf54de4096d43b44e2a21f26cba2571a0d2d9e19 100644
+--- a/multimedia/skills/blender-motion-state-inspection/SKILL.md
++++ b/multimedia/skills/blender-motion-state-inspection/SKILL.md
+@@ -1,13 +1,12 @@
+ ---
+ name: blender-motion-state-inspection
+-description: Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.
+-metadata:
+-  origin: ECC
+-tools: Read, Write, Edit, Bash, Grep, Glob
++description: Inspect an existing Blender rig or animation for foot sliding, retargeting errors, orientation, clipping or scale drift using evaluated scene data and frame evidence. Use for motion diagnosis before repair.
+ ---
+ 
+ # Blender Motion State Inspection
+ 
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++
+ ## When to Use
+ 
+ - A Blender character looks twisted, mirrored, flattened, offset, or foot-sliding in an animation.

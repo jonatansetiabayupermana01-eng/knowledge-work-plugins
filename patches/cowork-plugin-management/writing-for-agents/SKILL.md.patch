@@ -1,0 +1,14 @@
+diff --git a/cowork-plugin-management/skills/writing-for-agents/SKILL.md b/cowork-plugin-management/skills/writing-for-agents/SKILL.md
+index a37608daf6e835e767deecfb498facecaaba82ba..2791cbb1298c2d819a8ee12c6f3a3c86e8f22917 100644
+--- a/cowork-plugin-management/skills/writing-for-agents/SKILL.md
++++ b/cowork-plugin-management/skills/writing-for-agents/SKILL.md
+@@ -1,7 +1,8 @@
+ ---
+ name: writing-for-agents
+-description: Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.
++description: Write or tighten instructions for an AI assistant in SKILL.md, AGENTS.md, or project guidance. Use for "rewrite this skill trigger," "shorten AGENTS.md," or a request for clearer completion checks. Leave whole-plugin packaging to create-cowork-plugin.
+ ---
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+ 
+ Reference for writing any document an agent consumes: a skill, an `AGENTS.md` / `CLAUDE.md`, a doc reached by a pointer. The packaging differs; the writing does not: the same levers make each one predictable, since the agent takes the same _process_ every run rather than producing the same output.
+ 

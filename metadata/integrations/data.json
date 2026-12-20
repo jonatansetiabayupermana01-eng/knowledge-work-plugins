@@ -54,8 +54,10 @@
     }
   },
   "data/recsys-pipeline-architect": {
-    "mode": "watch",
-    "managed": {}
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md"
+    }
   },
   "data/sql-queries": {
     "mode": "copy",

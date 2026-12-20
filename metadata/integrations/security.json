@@ -1,0 +1,14 @@
+{
+  "security/agent-security-hardening": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/agent-security-hardening/SKILL.md"
+    }
+  },
+  "security/mcp-dependency-review": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md"
+    }
+  }
+}

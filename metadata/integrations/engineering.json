@@ -1,0 +1,14 @@
+{
+  "engineering/benchmark": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/benchmark/SKILL.md"
+    }
+  },
+  "engineering/python-testing": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/python-testing/SKILL.md"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+diff --git a/engineering/skills/python-testing/SKILL.md b/engineering/skills/python-testing/SKILL.md
+index 8e68a084ad890afb901c43741a733e6d076958b0..afa888fb9a82a6151d3f4a7f1155f1472dbc34fe 100644
+--- a/engineering/skills/python-testing/SKILL.md
++++ b/engineering/skills/python-testing/SKILL.md
+@@ -1,12 +1,12 @@
+ ---
+ name: python-testing
+-description: Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing pytest tests — fixtures, mocks, parametrization, or coverage.
+-metadata:
+-  origin: ECC
++description: Write, run or troubleshoot Python tests with pytest fixtures, parametrization, exception checks and mocks. Use for "parametrize this test" or "why is this fixture leaking state?" Return test cases and results. Use testing-strategy for cross-component plans.
+ ---
+ 
+ # Python Testing Patterns
+ 
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++
+ Comprehensive testing strategies for Python applications using pytest, TDD methodology, and best practices.
+ 
+ ## When to Activate

@@ -15,17 +15,17 @@
     "multimedia",
     "security"
   ],
-  "files": 160,
+  "files": 176,
   "status_counts": {
     "upstream": 27,
-    "extended": 14,
-    "patched": 42,
+    "extended": 29,
+    "patched": 27,
     "custom": 3,
     "composed": 7
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 112763,
+  "guide_tokens": 139129,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -112,8 +112,8 @@
     {
       "skill": "cowork-plugin-management/retro",
       "path": "cowork-plugin-management/skills/retro/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/engineering/retro/SKILL.md",
       "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "origins": [
@@ -125,27 +125,34 @@
       "invocation": "manual",
       "description_chars": 154,
       "primary_diff": {
-        "added": 10,
-        "removed": 34,
+        "added": 2,
+        "removed": 1,
         "old_bytes": 4379,
-        "new_bytes": 1780
+        "new_bytes": 4683
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/engineering/retro/SKILL.md",
-          "added": 10,
-          "removed": 34,
+          "added": 2,
+          "removed": 1,
           "old_bytes": 4379,
-          "new_bytes": 1780
+          "new_bytes": 4683
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 18,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1800
         }
       },
       "dependencies": [
-        "../writing-for-agents/SKILL.md"
+        "knowledge-base/local-rules.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 27,
-      "guide_tokens": 379
+      "guide_tokens": 1073
     },
     {
       "skill": "cowork-plugin-management/skill-stocktake",
@@ -197,12 +204,13 @@
     {
       "skill": "cowork-plugin-management/writing-for-agents",
       "path": "cowork-plugin-management/skills/writing-for-agents/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
       "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "origins": [
-        "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md"
+        "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
+        "mattpocock/skills/skills/productivity/writing-for-agents/SKILL-MECHANICS.md"
       ],
       "licenses": [
         "MIT"
@@ -210,34 +218,35 @@
       "invocation": "auto",
       "description_chars": 251,
       "primary_diff": {
-        "added": 9,
-        "removed": 74,
+        "added": 2,
+        "removed": 1,
         "old_bytes": 10886,
-        "new_bytes": 1550
+        "new_bytes": 11230
       },
       "changes": {
-        "SKILL-MECHANICS.md": {
-          "against": null,
-          "added": 15,
-          "removed": 0,
-          "old_bytes": 0,
-          "new_bytes": 1133
-        },
         "SKILL.md": {
           "against": "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
-          "added": 9,
-          "removed": 74,
+          "added": 2,
+          "removed": 1,
           "old_bytes": 10886,
-          "new_bytes": 1550
+          "new_bytes": 11230
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 31,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2641
         }
       },
       "dependencies": [
-        "SKILL-MECHANICS.md"
+        "SKILL-MECHANICS.md",
+        "knowledge-base/local-rules.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 60,
-      "guide_tokens": 335
+      "guide_tokens": 2555
     },
     {
       "skill": "data/analyze",
@@ -647,8 +656,8 @@
     {
       "skill": "data/recsys-pipeline-architect",
       "path": "data/skills/recsys-pipeline-architect/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -660,25 +669,34 @@
       "invocation": "auto",
       "description_chars": 251,
       "primary_diff": {
-        "added": 18,
-        "removed": 102,
+        "added": 3,
+        "removed": 3,
         "old_bytes": 7788,
-        "new_bytes": 2830
+        "new_bytes": 7778
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md",
-          "added": 18,
-          "removed": 102,
+          "added": 3,
+          "removed": 3,
           "old_bytes": 7788,
-          "new_bytes": 2830
+          "new_bytes": 7778
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 30,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2775
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "watch",
+      "sync": "patch",
       "description_tokens": 46,
-      "guide_tokens": 595
+      "guide_tokens": 1889
     },
     {
       "skill": "data/sql-queries",
@@ -1347,8 +1365,8 @@
     {
       "skill": "engineering/benchmark",
       "path": "engineering/skills/benchmark/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/benchmark/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -1360,25 +1378,34 @@
       "invocation": "auto",
       "description_chars": 260,
       "primary_diff": {
-        "added": 12,
-        "removed": 85,
+        "added": 3,
+        "removed": 4,
         "old_bytes": 2630,
-        "new_bytes": 2030
+        "new_bytes": 2659
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/benchmark/SKILL.md",
-          "added": 12,
-          "removed": 85,
+          "added": 3,
+          "removed": 4,
           "old_bytes": 2630,
-          "new_bytes": 2030
+          "new_bytes": 2659
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 21,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1964
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 52,
-      "guide_tokens": 414
+      "guide_tokens": 732
     },
     {
       "skill": "engineering/code-review",
@@ -1829,8 +1856,8 @@
     {
       "skill": "engineering/python-testing",
       "path": "engineering/skills/python-testing/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/python-testing/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -1842,25 +1869,34 @@
       "invocation": "auto",
       "description_chars": 257,
       "primary_diff": {
-        "added": 25,
-        "removed": 811,
+        "added": 3,
+        "removed": 3,
         "old_bytes": 19552,
-        "new_bytes": 2127
+        "new_bytes": 19782
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/python-testing/SKILL.md",
-          "added": 25,
-          "removed": 811,
+          "added": 3,
+          "removed": 3,
           "old_bytes": 19552,
-          "new_bytes": 2127
+          "new_bytes": 19782
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 38,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2065
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 55,
-      "guide_tokens": 487
+      "guide_tokens": 5404
     },
     {
       "skill": "engineering/standup",
@@ -2917,8 +2953,8 @@
     {
       "skill": "ai-engineering/agent-architecture-audit",
       "path": "ai-engineering/skills/agent-architecture-audit/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -2930,31 +2966,40 @@
       "invocation": "auto",
       "description_chars": 199,
       "primary_diff": {
-        "added": 12,
-        "removed": 248,
+        "added": 3,
+        "removed": 4,
         "old_bytes": 10278,
-        "new_bytes": 1615
+        "new_bytes": 10123
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md",
-          "added": 12,
-          "removed": 248,
+          "added": 3,
+          "removed": 4,
           "old_bytes": 10278,
-          "new_bytes": 1615
+          "new_bytes": 10123
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 20,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1609
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 35,
-      "guide_tokens": 315
+      "guide_tokens": 2505
     },
     {
       "skill": "ai-engineering/agent-eval",
       "path": "ai-engineering/skills/agent-eval/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/agent-eval/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -2966,31 +3011,40 @@
       "invocation": "auto",
       "description_chars": 216,
       "primary_diff": {
-        "added": 13,
-        "removed": 137,
+        "added": 3,
+        "removed": 5,
         "old_bytes": 4696,
-        "new_bytes": 2270
+        "new_bytes": 4742
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/agent-eval/SKILL.md",
-          "added": 13,
-          "removed": 137,
+          "added": 3,
+          "removed": 5,
           "old_bytes": 4696,
-          "new_bytes": 2270
+          "new_bytes": 4742
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 22,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2249
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 44,
-      "guide_tokens": 464
+      "guide_tokens": 1196
     },
     {
       "skill": "ai-engineering/eval-harness",
       "path": "ai-engineering/skills/eval-harness/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/eval-harness/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -3002,25 +3056,34 @@
       "invocation": "auto",
       "description_chars": 211,
       "primary_diff": {
-        "added": 10,
-        "removed": 293,
+        "added": 3,
+        "removed": 4,
         "old_bytes": 8738,
-        "new_bytes": 1966
+        "new_bytes": 8680
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/eval-harness/SKILL.md",
-          "added": 10,
-          "removed": 293,
+          "added": 3,
+          "removed": 4,
           "old_bytes": 8738,
-          "new_bytes": 1966
+          "new_bytes": 8680
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 21,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1950
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 39,
-      "guide_tokens": 387
+      "guide_tokens": 2265
     },
     {
       "skill": "infrastructure/deployment-patterns",
@@ -3061,8 +3124,8 @@
     {
       "skill": "infrastructure/docker-patterns",
       "path": "infrastructure/skills/docker-patterns/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/docker-patterns/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -3074,34 +3137,41 @@
       "invocation": "auto",
       "description_chars": 214,
       "primary_diff": {
-        "added": 17,
-        "removed": 543,
+        "added": 3,
+        "removed": 1,
         "old_bytes": 16807,
-        "new_bytes": 2519
+        "new_bytes": 16883
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/docker-patterns/SKILL.md",
-          "added": 17,
-          "removed": 543,
+          "added": 3,
+          "removed": 1,
           "old_bytes": 16807,
-          "new_bytes": 2519
+          "new_bytes": 16883
         },
-        "references/compose-checks.md": {
+        "knowledge-base/compose-checks.md": {
           "against": null,
           "added": 24,
           "removed": 0,
           "old_bytes": 0,
           "new_bytes": 2104
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 32,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2489
         }
       },
       "dependencies": [
-        "references/compose-checks.md"
+        "knowledge-base/local-rules.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 37,
-      "guide_tokens": 513
+      "guide_tokens": 4404
     },
     {
       "skill": "infrastructure/homelab-network-setup",
@@ -3224,8 +3294,8 @@
     {
       "skill": "infrastructure/network-config-validation",
       "path": "infrastructure/skills/network-config-validation/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/network-config-validation/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -3237,31 +3307,40 @@
       "invocation": "auto",
       "description_chars": 171,
       "primary_diff": {
-        "added": 12,
-        "removed": 200,
+        "added": 3,
+        "removed": 3,
         "old_bytes": 7727,
-        "new_bytes": 2111
+        "new_bytes": 7795
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/network-config-validation/SKILL.md",
-          "added": 12,
-          "removed": 200,
+          "added": 3,
+          "removed": 3,
           "old_bytes": 7727,
-          "new_bytes": 2111
+          "new_bytes": 7795
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 22,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2135
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 27,
-      "guide_tokens": 409
+      "guide_tokens": 2138
     },
     {
       "skill": "infrastructure/network-interface-health",
       "path": "infrastructure/skills/network-interface-health/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/network-interface-health/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -3273,25 +3352,34 @@
       "invocation": "auto",
       "description_chars": 147,
       "primary_diff": {
-        "added": 14,
-        "removed": 142,
+        "added": 3,
+        "removed": 3,
         "old_bytes": 5754,
-        "new_bytes": 1908
+        "new_bytes": 5826
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/network-interface-health/SKILL.md",
-          "added": 14,
-          "removed": 142,
+          "added": 3,
+          "removed": 3,
           "old_bytes": 5754,
-          "new_bytes": 1908
+          "new_bytes": 5826
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 24,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1956
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 27,
-      "guide_tokens": 407
+      "guide_tokens": 1508
     },
     {
       "skill": "infrastructure/terraform-patterns",
@@ -3332,8 +3420,8 @@
     {
       "skill": "multimedia/blender-motion-state-inspection",
       "path": "multimedia/skills/blender-motion-state-inspection/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -3345,35 +3433,45 @@
       "invocation": "auto",
       "description_chars": 206,
       "primary_diff": {
-        "added": 28,
-        "removed": 149,
+        "added": 3,
+        "removed": 4,
         "old_bytes": 8124,
-        "new_bytes": 2946
+        "new_bytes": 8293
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md",
-          "added": 28,
-          "removed": 149,
+          "added": 3,
+          "removed": 4,
           "old_bytes": 8124,
-          "new_bytes": 2946
+          "new_bytes": 8293
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 43,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2935
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 38,
-      "guide_tokens": 666
+      "guide_tokens": 1972
     },
     {
       "skill": "multimedia/manim-video",
       "path": "multimedia/skills/manim-video/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/manim-video/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
-        "affaan-m/ECC/skills/manim-video/SKILL.md"
+        "affaan-m/ECC/skills/manim-video/SKILL.md",
+        "affaan-m/ECC/skills/manim-video/assets/network_graph_scene.py"
       ],
       "licenses": [
         "MIT"
@@ -3381,25 +3479,35 @@
       "invocation": "auto",
       "description_chars": 118,
       "primary_diff": {
-        "added": 21,
-        "removed": 78,
+        "added": 3,
+        "removed": 3,
         "old_bytes": 2906,
-        "new_bytes": 1947
+        "new_bytes": 2943
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/manim-video/SKILL.md",
-          "added": 21,
-          "removed": 78,
+          "added": 3,
+          "removed": 3,
           "old_bytes": 2906,
-          "new_bytes": 1947
+          "new_bytes": 2943
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 32,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2023
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "assets/network_graph_scene.py",
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 24,
-      "guide_tokens": 492
+      "guide_tokens": 724
     },
     {
       "skill": "multimedia/remotion-video-creation",
@@ -3476,8 +3584,8 @@
     {
       "skill": "security/agent-security-hardening",
       "path": "security/skills/agent-security-hardening/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/agent-security-hardening/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -3489,31 +3597,40 @@
       "invocation": "auto",
       "description_chars": 201,
       "primary_diff": {
-        "added": 12,
-        "removed": 166,
+        "added": 3,
+        "removed": 3,
         "old_bytes": 10678,
-        "new_bytes": 2264
+        "new_bytes": 10679
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/agent-security-hardening/SKILL.md",
-          "added": 12,
-          "removed": 166,
+          "added": 3,
+          "removed": 3,
           "old_bytes": 10678,
-          "new_bytes": 2264
+          "new_bytes": 10679
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 22,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2258
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 32,
-      "guide_tokens": 427
+      "guide_tokens": 2315
     },
     {
       "skill": "security/mcp-dependency-review",
       "path": "security/skills/mcp-dependency-review/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -3525,25 +3642,34 @@
       "invocation": "auto",
       "description_chars": 242,
       "primary_diff": {
-        "added": 18,
-        "removed": 162,
+        "added": 3,
+        "removed": 3,
         "old_bytes": 10245,
-        "new_bytes": 2430
+        "new_bytes": 10431
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md",
-          "added": 18,
-          "removed": 162,
+          "added": 3,
+          "removed": 3,
           "old_bytes": 10245,
-          "new_bytes": 2430
+          "new_bytes": 10431
+        },
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 32,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2383
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/local-rules.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 49,
-      "guide_tokens": 513
+      "guide_tokens": 2489
     },
     {
       "skill": "security/security-review",

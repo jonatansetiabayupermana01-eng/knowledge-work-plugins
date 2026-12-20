@@ -3,20 +3,92 @@ name: benchmark
 description: Measure web page performance, HTTP latency or build and test duration before and after a change. Use for "did this change slow down the page?" or "compare cold and warm builds". Return timings and a reproducible comparison. Excludes agent and model evaluation.
 ---
 
-# Measure a performance change
+# Benchmark — Performance Baseline & Regression Detection
 
-Choose a user-visible operation and a primary metric before measuring. Record a baseline revision, candidate revision, input size, environment, cache state and acceptance threshold. Confirm both versions produce equivalent output. Use an authorized test target and a bounded workload.
+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
 
-| Target | Record | Check |
-|---|---|---|
-| Page | Browser, viewport, interaction, network settings, LCP, CLS and transfer size | Measure actual interactions when reporting INP. Keep lab and field measurements separate. |
-| API | Endpoint, request mix, payload size, concurrency, latency distribution and failure counts | Include error and timeout rates. Report the denominator for successful-request percentiles. |
-| Build or tests | Exact command, toolchain, test count and elapsed time | Compare clean runs separately from incremental or cached runs. |
+## When to Use
 
-Run warm-ups consistently and alternate baseline and candidate trials where practical. Keep raw observations. Report a median and spread for repeated runs. Avoid interpreting tail percentiles from a handful of requests. When execution is blocked, give the procedure and specify missing inputs.
+- Before and after a PR to measure performance impact
+- Setting up performance baselines for a project
+- When users report "it feels slow"
+- Before a launch — ensure you meet performance targets
+- Comparing your stack against alternatives
 
-## Example interpretation
+## How It Works
 
-For build times of 12, 13, 11 seconds before and 10, 9, 11 after, the median falls from 12 to 10 seconds. The change is −2 seconds or −16.7% relative to baseline. Three observations per version give limited evidence of repeatability. For a zero baseline, report only the absolute change.
+### Mode 1: Page Performance
 
-Return a table of metric, units, sample counts, before, after, delta, agreed limit and verdict. Explain trade-offs such as lower latency alongside a higher error rate. Include commands and environment details needed to reproduce the result.
+Measures real browser metrics via browser MCP:
+
+```
+1. Navigate to each target URL
+2. Measure Core Web Vitals:
+   - LCP (Largest Contentful Paint) — target < 2.5s
+   - CLS (Cumulative Layout Shift) — target < 0.1
+   - INP (Interaction to Next Paint) — target < 200ms
+   - FCP (First Contentful Paint) — target < 1.8s
+   - TTFB (Time to First Byte) — target < 800ms
+3. Measure resource sizes:
+   - Total page weight (target < 1MB)
+   - JS bundle size (target < 200KB gzipped)
+   - CSS size
+   - Image weight
+   - Third-party script weight
+4. Count network requests
+5. Check for render-blocking resources
+```
+
+### Mode 2: API Performance
+
+Benchmarks API endpoints:
+
+```
+1. Hit each endpoint 100 times
+2. Measure: p50, p95, p99 latency
+3. Track: response size, status codes
+4. Test under load: 10 concurrent requests
+5. Compare against SLA targets
+```
+
+### Mode 3: Build Performance
+
+Measures development feedback loop:
+
+```
+1. Cold build time
+2. Hot reload time (HMR)
+3. Test suite duration
+4. TypeScript check time
+5. Lint time
+6. Docker build time
+```
+
+### Mode 4: Before/After Comparison
+
+Run before and after a change to measure impact:
+
+```
+/benchmark baseline    # saves current metrics
+# ... make changes ...
+/benchmark compare     # compares against baseline
+```
+
+Output:
+```
+| Metric | Before | After | Delta | Verdict |
+|--------|--------|-------|-------|---------|
+| LCP | 1.2s | 1.4s | +200ms | WARNING: WARN |
+| Bundle | 180KB | 175KB | -5KB | ✓ BETTER |
+| Build | 12s | 14s | +2s | WARNING: WARN |
+```
+
+## Output
+
+Stores baselines in `.ecc/benchmarks/` as JSON. Git-tracked so the team shares baselines.
+
+## Integration
+
+- CI: run `/benchmark compare` on every PR
+- Pair with `/canary-watch` for post-deploy monitoring
+- Pair with `/browser-qa` for full pre-ship checklist

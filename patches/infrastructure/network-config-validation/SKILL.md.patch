@@ -1,0 +1,20 @@
+diff --git a/infrastructure/skills/network-config-validation/SKILL.md b/infrastructure/skills/network-config-validation/SKILL.md
+index b3f059fac05165a23354b1a844f4bbe3e9a39889..09ec51e55b9d5fc8cff693fc59c07389fe59a5ed 100644
+--- a/infrastructure/skills/network-config-validation/SKILL.md
++++ b/infrastructure/skills/network-config-validation/SKILL.md
+@@ -1,12 +1,12 @@
+ ---
+ name: network-config-validation
+-description: Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk, and IOS-style security hygiene. Use when reviewing a router or switch configuration before deployment.
+-metadata:
+-  origin: community
++description: Review a proposed router or switch configuration or diff before deployment for conflicting addresses, missing references, unintended reachability or administrator lockout.
+ ---
+ 
+ # Network Config Validation
+ 
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++
+ Use this skill to review network configuration before a change window or before
+ an automation run touches production devices.
+ 

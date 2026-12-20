@@ -3,31 +3,88 @@ name: manim-video
 description: Build or repair a Manim Community scene, including animated proofs, plots and step-by-step explanations of algorithms.
 ---
 
-# Animate a technical explanation
+# Manim Video
 
-Identify the single idea the audience should retain. For each beat, record the starting state, change, annotation and time needed to understand it. Validate formulas, units, scale and source data before animation. Label illustrative values.
+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
 
-Check the installed Manim edition and renderer. Use a project environment with Manim Community for the example below. Verify local fonts and any required TeX packages. Use plain Text for labels when TeX is unnecessary. Keep object positions anchored to common axes and preserve visual identity through transitions.
+Use Manim for technical explainers where motion, structure, and clarity matter more than photorealism.
 
-## Example scene
+## When to Activate
 
-Save in a fresh file named `example.py`. Reveal the vertical residual from a prediction of 2 to an observation of 3 at the same input.
+- the user wants a technical explainer animation
+- the concept is a graph, workflow, architecture, metric progression, or system diagram
+- the user wants a short product or launch explainer for X or a landing page
+- the visual should feel precise instead of generically cinematic
 
-```python
-from manim import Axes, Create, DashedLine, Dot, FadeIn, Scene, Text, LEFT, BLUE, YELLOW
+## Tool Requirements
 
-class Residual(Scene):
-    def construct(self):
-        axes = Axes(x_range=[0, 4, 1], y_range=[0, 4, 1],
-                    x_length=6, y_length=5, tips=False)
-        line = axes.plot(lambda x: x, x_range=[0, 4], color=BLUE)
-        predicted = axes.c2p(2, 2)
-        observed = axes.c2p(2, 3)
-        gap = DashedLine(predicted, observed, color=YELLOW)
-        self.play(Create(axes), Create(line))
-        self.play(FadeIn(Dot(observed)), Create(gap))
-        self.play(FadeIn(Text("3 − 2 = 1", font_size=30).next_to(gap, LEFT)))
-        self.wait(2)
+- `manim` CLI for scene rendering
+- `ffmpeg` for post-processing if needed
+- `video-editing` for final assembly or polish
+- `remotion-video-creation` when the final package needs composited UI, captions, or additional motion layers
+
+## Default Output
+
+- short 16:9 MP4
+- one thumbnail or poster frame
+- storyboard plus scene plan
+
+## Workflow
+
+1. Define the core visual thesis in one sentence.
+2. Break the concept into 3 to 6 scenes.
+3. Decide what each scene proves.
+4. Write the scene outline before writing Manim code.
+5. Render the smallest working version first.
+6. Tighten typography, spacing, color, and pacing after the render works.
+7. Hand off to the wider video stack only if it adds value.
+
+## Scene Planning Rules
+
+- each scene should prove one thing
+- avoid overstuffed diagrams
+- prefer progressive reveal over full-screen clutter
+- use motion to explain state change, not just to keep the screen busy
+- title cards should be short and loaded with meaning
+
+## Network Graph Default
+
+For social-graph and network-optimization explainers:
+
+- show the current graph before showing the optimized graph
+- distinguish low-signal follow clutter from high-signal bridges
+- highlight warm-path nodes and target clusters
+- if useful, add a final scene showing the self-improvement lineage that informed the skill
+
+## Render Conventions
+
+- default to 16:9 landscape unless the user asks for vertical
+- start with a low-quality smoke test render
+- only push to higher quality after composition and timing are stable
+- export one clean thumbnail frame that reads at social size
+
+## Reusable Starter
+
+Use [assets/network_graph_scene.py](assets/network_graph_scene.py) as a starting point for network-graph explainers.
+
+Example smoke test:
+
+```bash
+manim -ql assets/network_graph_scene.py NetworkGraphExplainer
 ```
 
-Render a preview with `manim -ql example.py Residual`. Confirm the line and gap match the data, inspect label bounds, and check the final hold before rendering at the requested quality. Test a reduced-size frame for legibility. Provide editable scene code, any required local assets and the verified output path. If rendering is unavailable, state that the scene is unrendered.
+## Output Format
+
+Return:
+
+- core visual thesis
+- storyboard
+- scene outline
+- render plan
+- any follow-on polish recommendations
+
+## Related Skills
+
+- `video-editing` for final polish
+- `remotion-video-creation` for motion-heavy post-processing or compositing
+- `content-engine` when the animation is part of a broader launch
