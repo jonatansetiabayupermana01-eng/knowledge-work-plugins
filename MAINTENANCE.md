@@ -70,10 +70,10 @@ The registry, lock and audit cover 93 skills in 12 plugins. `design/extract-desi
 ## Upstream status (2026-12-20)
 
 - **Anthropic:** merged up to cda82fc by a normal Git merge, not the Sync fork button. The only conflict was the Data plugin version, kept at the fork's 1.3.0 because the 1.1.1 Definite fix was already here.
-- **ECC:** one file this fork uses changed after the pin: `skills/verification-loop/SKILL.md` (794513a), used by `engineering/testing-strategy`. Its update is maintenance patch 18, which needs patch 08.
+- **ECC:** This local experiment pins verification-loop separately at 794513a for testing-strategy. Other ECC files retain their previous pins. This is independent of the staged patches.
 - **Matt Pocock:** no file this fork uses changed after the pin.
 
-Maintenance patches 03-18, including the monthly sync workflow (16-17), are not applied. They depend on each other and on the per-plugin rollout in 03-15, and they go in only after the Data pilot in the release gate below passes. Until then, sync by hand as above.
+Maintenance patches 03-17, including the monthly sync workflow (16-17), are not applied. Patch 18 is dropped: the verification-loop update it carried is applied by the separate pin above. They depend on each other and on the per-plugin rollout in 03-15, and they go in only after the Data pilot in the release gate below passes. Until then, sync by hand as above.
 
 ## Known red check
 

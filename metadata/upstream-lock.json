@@ -92,7 +92,7 @@
     "affaan-m/ECC/skills/springboot-security/SKILL.md": "566ecf928bf76812d15efd62e2f00841652e1618f0a97d8dda93e1c247a162c5",
     "affaan-m/ECC/skills/tdd-workflow/SKILL.md": "3fce3cbbb8d4568532a7cc9d62178674558b142ca0a6346e99deab334490f4da",
     "affaan-m/ECC/skills/terraform-patterns/SKILL.md": "9e0639e9b04f66b42dee3ff7255e1486727da8b915f1c350420bd425d62d16e2",
-    "affaan-m/ECC/skills/verification-loop/SKILL.md": "8c8baef37f3c46435ff528be1196457d3d6e332d20d5eadaf2ddcbca2b72abb9",
+    "affaan-m/ECC/skills/verification-loop/SKILL.md": "cf417253fe0768476c8a8b6c984ca833932cbe67ed120a0e96890e89bd98d1eb",
     "affaan-m/ECC/skills/video-editing/SKILL.md": "4ab8c9ef5a511e8a0de9ed375b9edbbfa74f23a0881519d2aceea67e7252b197",
     "anthropics/knowledge-work-plugins/LICENSE": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26",
     "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/LICENSE.txt": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
@@ -546,6 +546,7 @@
     ]
   },
   "revisions": {
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "99c6822e26936163e96b509afedf8f915f8890e6"
+    "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "99c6822e26936163e96b509afedf8f915f8890e6",
+    "affaan-m/ECC/skills/verification-loop/SKILL.md": "794513ac4b188d2bca645a9e44e258c89c8ba92e"
   }
 }
