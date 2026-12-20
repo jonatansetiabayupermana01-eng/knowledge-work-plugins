@@ -70,7 +70,7 @@ Write Python code using one of these libraries based on the need:
 - **matplotlib + seaborn**: Best for static, publication-quality charts. Default choice.
 - **plotly**: Best for interactive charts or when the user requests interactivity.
 
-Apply [storytelling](../data-visualization/SKILL.md#telling-the-story) and use the [chart patterns](../data-visualization/SKILL.md#python-visualization-code-patterns) for shared series, time axes, number formatting and interactive views. Start with the [static example](extensions/static-example.md) for a simple bar chart.
+Apply [storytelling](../data-visualization/SKILL.md#telling-the-story) and use the [chart patterns](../data-visualization/SKILL.md#python-visualization-code-patterns) for shared series, time axes, number formatting and interactive views. Start with the [static example](knowledge-base/static-example.md) for a simple bar chart.
 
 Use the user's requested currency and locale. When unspecified, keep the source unit and omit unknown currency prefixes. Require a dated exchange rate for conversion. Match units and precision across axes, labels and hover text. Label simulated data on each view. Preserve uncertainty and supply alt text and a table.
 

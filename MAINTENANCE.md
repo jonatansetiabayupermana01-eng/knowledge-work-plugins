@@ -2,9 +2,13 @@
 
 ## What is installed
 
-Commit the built SKILL.md and its references, extensions and scripts. Installation reads the plugin directories directly. The source cache stays outside Git. Changes to managed guides must include their regenerated patches. Never install a folder from the cache.
+Commit the built SKILL.md and its references, knowledge-base files and scripts. Installation reads the plugin directories directly. The source cache stays outside Git. Changes to managed guides must include their regenerated patches. Never install a folder from the cache.
 
 The inventory covers the 12 plugins in [the registry](metadata/skill-registry.json). Other marketplace entries and the orchestrator stay outside this process. The [audit](metadata/skill-audit.json) compares every registered guide and its files with the [locked sources](metadata/upstream-lock.json). The first source is the comparison baseline. Additional sources record contributions, including guidance used indirectly. The historical registry status describes the fork release, while the audit measures the actual differences. A change in a script counts even if the guide is identical.
+
+## Local knowledge
+
+Local knowledge added on top of an upstream skill lives in `knowledge-base/` inside that skill (until 2026-12-20 the folder was `extensions/`). Upstream syncs never touch it. Every file there needs a pointer line in SKILL.md that says when to read it, kept as a patch, because Claude does not open a folder on its own. A knowledge-base file may add to the upstream guide but not contradict it; a correction goes in the patch to SKILL.md. Of the unapplied maintenance patches, only 17 still names the folder: `scripts/record.py` accepts new files only under `extensions/`. Change that check to `knowledge-base/` when applying patch 17.
 
 ## Data pilot
 
@@ -18,7 +22,7 @@ The inventory covers the 12 plugins in [the registry](metadata/skill-registry.js
 | pytorch-patterns | ECC reference | Local tensor and loss contracts, CPU check and routing |
 | structured-text-extraction | ECC reference | Local privacy, schema checks and order parser |
 
-The full ECC documents are available on demand. Use the local entry point first. Its required constraints apply even if no extension is loaded. In particular, keep final test data out of tuning. The comparison base for machine-learning is the original fork entry point. The source of the engineering workflow is ECC. This distinction keeps ECC changes out of the local routing patch. The three reference copies retain ECC's original text. Treat their example commands as illustrative.
+The full ECC documents are available on demand. Use the local entry point first. Its required constraints apply even if no knowledge-base file is loaded. In particular, keep final test data out of tuning. The comparison base for machine-learning is the original fork entry point. The source of the engineering workflow is ECC. This distinction keeps ECC changes out of the local routing patch. The three reference copies retain ECC's original text. Treat their example commands as illustrative.
 
 ## Reproduce
 

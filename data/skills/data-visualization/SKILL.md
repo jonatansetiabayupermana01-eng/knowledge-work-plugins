@@ -63,8 +63,8 @@ Size means actual PNG pixels or PDF points. Use --allow-empty only for intention
 
 ## Python Visualization Code Patterns
 
-1. Run [setup and number formatting](extensions/setup.md) first. Set the unit, currency and separators consistently across charts, tables and hovers.
-2. Choose [lines and small multiples](extensions/time-series.md), [bars, histograms and heatmaps](extensions/static.md) or [interactive Plotly charts](extensions/interactive.md).
+1. Run [setup and number formatting](knowledge-base/setup.md) first. Set the unit, currency and separators consistently across charts, tables and hovers.
+2. Choose [lines and small multiples](knowledge-base/time-series.md), [bars, histograms and heatmaps](knowledge-base/static.md) or [interactive Plotly charts](knowledge-base/interactive.md).
 3. Keep styles stable across filters. Set cadence from the source. Only fill absent combinations with zero when complete event coverage confirms it. Explicit nulls remain gaps.
 
 Inspired by [Storytelling with Data](https://www.storytellingwithdata.com/).
