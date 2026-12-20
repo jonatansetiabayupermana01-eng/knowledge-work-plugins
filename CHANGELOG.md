@@ -17,6 +17,14 @@ Existing plugin directories and skill IDs remain intact. The marketplace ID is `
 | [multimedia](multimedia/README.md) | 4 | 4 | 0 |
 | [security](security/README.md) | 3 | 3 | 0 |
 
+
+## 1.3 · 2026-12-20
+
+- The marketplace is renamed `work-plugins`, because Claude Code reserves `knowledge-work-plugins` for Anthropic. Anthropic's financial advisors plugin is listed as `financial-advisors`. See [maintenance](MAINTENANCE.md) for moving an existing install.
+- Design adds `extract-design-md` (from Google Stitch, Apache-2.0) and Productivity adds `prompt-enhancer`. The registry now holds 93 skills.
+- Impeccable and Taste Skill are listed as external entries pinned to a commit.
+- Synced with Anthropic up to cda82fc. Seven Data guides now keep optional detail in `extensions/` (maintenance pilot).
+
 ## 1.2 · Skills update against cec41a2
 
 - Data adds structured text extraction, including a local orders example. Validation can reconcile two reports and check the residual with decimal arithmetic.

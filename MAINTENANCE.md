@@ -40,3 +40,37 @@ The frozen baseline uses NFKC and the pinned legacy tokenizer on each descriptio
 ## Release gate
 
 Run [paired prompt checks](evaluations/pilot/README.md) manually for changed skills, recording evidence before promotion. The seven pilot skills have three scenarios each. Use the previous release and the candidate, optionally an equivalent upstream version. Do not promote when evidence is missing or any required check regresses. No model is called from CI. Compare exact Git artifacts and keep usage records private.
+
+## Marketplace name
+
+The marketplace is named `work-plugins`. Claude Code 2.1.353 refuses to add a marketplace called `knowledge-work-plugins` unless it comes from github.com/anthropics, and it rejects third-party plugin names that start with `claude-`, `anthropic-`, `anthropics-` or `cc-plugin-`. Anthropic's `claude-for-financial-advisors` is therefore listed as `financial-advisors`, with the same source and pin. Plugin and skill names are unchanged.
+
+To move an existing install to the new name:
+
+```sh
+claude plugin marketplace remove knowledge-work-plugins
+claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
+claude plugin install data@work-plugins
+```
+
+Reinstall each plugin you use under `@work-plugins`. Plugin READMEs copied unchanged from upstream still show `@knowledge-work-plugins`; they stay identical to upstream so syncs don't conflict.
+
+## Scope and budget
+
+The registry, lock and audit cover 93 skills in 12 plugins. `design/extract-design-md` is modified from Google Stitch (Apache-2.0, comparison base in the lock). `productivity/prompt-enhancer` is the owner's own text, compared against its first merged version. The description budget was raised once, from 4,384 to 4,495 tokens, to admit those two skills after their descriptions were shortened. Any further skill needs the same decision: raise the budget with a written reason, or trim existing descriptions.
+
+## External marketplace entries
+
+`impeccable` (pbakaus/impeccable, Apache-2.0), `taste-skill` (Leonxlnx/taste-skill, MIT) and `financial-advisors` (anthropics/claude-for-financial-advisors, Apache-2.0) install from their own repositories at a pinned commit. Nothing is copied, so they stay outside the registry, the audit and the token budget. `bump-plugin-shas.yml` moves their pins like the other external entries. See [the source map](SKILL-SOURCES.md) and [notices](THIRD-PARTY-NOTICES.md).
+
+## Upstream status (2026-12-20)
+
+- **Anthropic:** merged up to cda82fc by a normal Git merge, not the Sync fork button. The only conflict was the Data plugin version, kept at the fork's 1.3.0 because the 1.1.1 Definite fix was already here.
+- **ECC:** one file this fork uses changed after the pin: `skills/verification-loop/SKILL.md` (794513a), used by `engineering/testing-strategy`. Its update is maintenance patch 18, which needs patch 08.
+- **Matt Pocock:** no file this fork uses changed after the pin.
+
+Maintenance patches 03-18, including the monthly sync workflow (16-17), are not applied. They depend on each other and on the per-plugin rollout in 03-15, and they go in only after the Data pilot in the release gate below passes. Until then, sync by hand as above.
+
+## Known red check
+
+The `scan` check is not required. It fails on entries the policy scanner cannot assess: `mintlify` and `financial-advisors` (the scanner's token request returns HTTP 401), `security-guidance` (too large), `impeccable` (one oversized JSON file) and `taste-skill` (an mp4 file). These failures come from the scanner or the upstream plugins, not from files in this repository.
