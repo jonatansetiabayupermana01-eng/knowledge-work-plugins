@@ -9,6 +9,22 @@ claude plugin marketplace add .
 claude plugin install design@work-plugins
 ```
 
+## Companion plugins
+
+Two third-party design plugins are listed in the same marketplace under the design category. Installing `design@work-plugins` installs both automatically as dependencies (Claude Code 2.1.319 or later for updates). They come from their own repositories at a pinned commit and are not part of this plugin.
+
+| Plugin | What it adds | License |
+|---|---|---|
+| [impeccable](https://github.com/pbakaus/impeccable) | Frontend design commands such as polish, audit and critique, with anti-pattern detection | Apache-2.0 |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) | One design direction drawn from the brief for websites, landing pages and dashboards, checked in a local browser | MIT |
+
+To install either one on its own:
+
+```bash
+claude plugin install impeccable@work-plugins
+claude plugin install taste-skill@work-plugins
+```
+
 ## Commands
 
 Explicit workflows you invoke with a slash command:
