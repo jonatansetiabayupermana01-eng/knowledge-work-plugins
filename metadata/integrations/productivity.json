@@ -11,11 +11,29 @@
     },
     "mode": "patch"
   },
+  "productivity/memory-management": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/productivity/skills/memory-management/SKILL.md"
+    }
+  },
   "productivity/planning": {
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/agentic-engineering/SKILL.md"
     },
     "mode": "patch"
+  },
+  "productivity/start": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/productivity/skills/start/SKILL.md"
+    }
+  },
+  "productivity/task-management": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/productivity/skills/task-management/SKILL.md"
+    }
   },
   "productivity/teach": {
     "managed": {
@@ -31,5 +49,11 @@
       "SKILL.md": "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md"
     },
     "mode": "patch"
+  },
+  "productivity/update": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/productivity/skills/update/SKILL.md"
+    }
   }
 }

@@ -1,0 +1,58 @@
+{
+  "design/accessibility-review": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/design/skills/accessibility-review/SKILL.md"
+    }
+  },
+  "design/design-critique": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/design/skills/design-critique/SKILL.md"
+    }
+  },
+  "design/design-handoff": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/design/skills/design-handoff/SKILL.md"
+    }
+  },
+  "design/design-system": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/design/skills/design-system/SKILL.md"
+    }
+  },
+  "design/extract-design-md": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
+      "examples/DESIGN.md": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/examples/DESIGN.md",
+      "references/angular.md": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/angular.md",
+      "references/plain-css.md": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/plain-css.md",
+      "references/react-tailwind.md": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/react-tailwind.md",
+      "references/svelte.md": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/svelte.md",
+      "references/vue.md": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/references/vue.md",
+      "scripts/extract-live-url.mjs": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/scripts/extract-live-url.mjs",
+      "tests/extract-live-url.test.mjs": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/tests/extract-live-url.test.mjs"
+    }
+  },
+  "design/research-synthesis": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/design/skills/research-synthesis/SKILL.md"
+    }
+  },
+  "design/user-research": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/design/skills/user-research/SKILL.md"
+    }
+  },
+  "design/ux-copy": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/design/skills/ux-copy/SKILL.md"
+    }
+  }
+}

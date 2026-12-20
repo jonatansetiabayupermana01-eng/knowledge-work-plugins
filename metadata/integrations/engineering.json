@@ -5,10 +5,22 @@
     },
     "mode": "patch"
   },
+  "engineering/architecture": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/architecture/SKILL.md"
+    }
+  },
   "engineering/benchmark": {
     "mode": "patch",
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/benchmark/SKILL.md"
+    }
+  },
+  "engineering/code-review": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/code-review/SKILL.md"
     }
   },
   "engineering/contract-first": {
@@ -24,6 +36,30 @@
       "examples/postgres-add-column.sql": "affaan-m/ECC/skills/database-migrations/examples/postgres-add-column.sql"
     },
     "mode": "patch"
+  },
+  "engineering/debug": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/debug/SKILL.md"
+    }
+  },
+  "engineering/deploy-checklist": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/deploy-checklist/SKILL.md"
+    }
+  },
+  "engineering/documentation": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md"
+    }
+  },
+  "engineering/incident-response": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/incident-response/SKILL.md"
+    }
   },
   "engineering/mcp-server-patterns": {
     "managed": {
@@ -46,6 +82,30 @@
     "mode": "patch",
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/python-testing/SKILL.md"
+    }
+  },
+  "engineering/standup": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/standup/SKILL.md"
+    }
+  },
+  "engineering/system-design": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/system-design/SKILL.md"
+    }
+  },
+  "engineering/tech-debt": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/tech-debt/SKILL.md"
+    }
+  },
+  "engineering/testing-strategy": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/testing-strategy/SKILL.md"
     }
   }
 }

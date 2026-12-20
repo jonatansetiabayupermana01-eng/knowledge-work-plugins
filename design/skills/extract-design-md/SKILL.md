@@ -7,9 +7,11 @@ description: >-
 allowed-tools: Bash, Read, Write, WebFetch
 ---
 
-<!-- Modified from google-labs-code/stitch-skills (plugins/stitch-design/skills/extract-design-md at 10b1e077b1f59054af29a3bce87988741f4784e3), Apache-2.0. Changes: Stitch-specific tool names, output paths and hand-off steps made tool-neutral. See LICENSE in this folder. -->
+<!-- Modified from google-labs-code/stitch-skills (plugins/stitch-design/skills/extract-design-md at 10b1e077b1f59054af29a3bce87988741f4784e3), Apache-2.0. Changes: local header and the pointer to knowledge-base/local-rules.md. See LICENSE in this folder. -->
 
 # Extract Design System from Frontend Code
+
+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
 
 Analyze frontend source code to extract a comprehensive design system document
 (DESIGN.md) that captures the project's visual language — colors, typography,
@@ -18,7 +20,7 @@ files, without needing to build or render the application.
 
 ## Why This Exists
 
-Design tools that read rendered HTML need a running app. But often you have a codebase
+The `design-md` skill works from rendered HTML. But often you have a codebase
 and want to understand its design system before you can even run the app —
 maybe dependencies are missing, the build is broken, or you just want a quick
 audit. This skill reads the source files themselves: stylesheets, component
@@ -27,7 +29,7 @@ files, theme configs, and Tailwind setups. It's faster and works anywhere.
 ## When to Use
 
 - User has a frontend codebase and wants to extract or document its design system
-- User wants to carry a project's visual identity into a design or UI generation tool
+- User wants to migrate a project's visual identity into Stitch
 - User asks to "audit the styling" or "understand the design language" of a repo
 - User wants to create a DESIGN.md from existing source code
 - The app can't be built/rendered but the source is available
@@ -43,6 +45,7 @@ files, theme configs, and Tailwind setups. It's faster and works anywhere.
 - Live-URL mode only: Node.js with `puppeteer` available (check:
   `node -e "import('puppeteer')"`; if the check fails, use the temporary
   install flow in Step 4 of Phase 1, never install into the user's project)
+  — the same headless Chrome tooling the `extract-static-html` skill uses.
   No API key and no third-party extraction service: the page is rendered
   locally and the URL is never sent anywhere except the site itself
 
@@ -121,7 +124,8 @@ extraction as the Phase 1 input instead of the source tree. The source-code
 path above stays the default; this mode changes where the raw values come
 from, not what Phases 2 and 3 produce.
 
-Render the page locally with headless Chrome via Puppeteer. The
+Render the page locally with headless Chrome via Puppeteer, the same
+approach the `extract-static-html` skill uses for its snapshot script. The
 browser runs on the user's machine and fetches the URL directly, so nothing
 is sent to a third-party extraction service and no API key is needed.
 
@@ -138,21 +142,21 @@ accepts the URL and screenshot path as CLI arguments and prints the
 rendered page's computed styles as JSON:
 
 ```bash
-mkdir -p .design
+mkdir -p .stitch
 TARGET_URL='<URL>'
-node '<SKILL_DIR>/scripts/extract-live-url.mjs' --url "$TARGET_URL" --screenshot '.design/live-url-screenshot.png'
+node '<SKILL_DIR>/scripts/extract-live-url.mjs' --url "$TARGET_URL" --screenshot '.stitch/live-url-screenshot.png'
 ```
 
 If that fails with `Cannot find package 'puppeteer'`, do not install
 anything into the user's project. Install `puppeteer` in a temporary
 directory instead, copy the script there, and point `--screenshot` at the
-project's `.design/` directory:
+project's `.stitch/` directory:
 
 ```bash
 WORK_DIR=$(mktemp -d)
 cp '<SKILL_DIR>/scripts/extract-live-url.mjs' "$WORK_DIR/"
 (cd "$WORK_DIR" && npm install puppeteer)
-node "$WORK_DIR/extract-live-url.mjs" --url "$TARGET_URL" --screenshot "$PWD/.design/live-url-screenshot.png"
+node "$WORK_DIR/extract-live-url.mjs" --url "$TARGET_URL" --screenshot "$PWD/.stitch/live-url-screenshot.png"
 rm -rf "$WORK_DIR"
 ```
 
@@ -160,7 +164,7 @@ The script only accepts `http:` and `https:` URLs, launches Chrome with
 its sandbox enabled (falling back to `--no-sandbox` only if the sandboxed
 launch fails, e.g. in a container), always closes the browser, and
 normalizes every color to `#rrggbb` hex, including modern `oklch()` and
-`color()` values. The screenshot at `.design/live-url-screenshot.png` is a
+`color()` values. The screenshot at `.stitch/live-url-screenshot.png` is a
 working artifact for Phase 2: delete it once the DESIGN.md is written if
 the user does not want to keep it.
 
@@ -186,7 +190,7 @@ and sections the source path produces:
 | `button.background-color` / `color` / `border-radius` / `padding` | §4 Buttons; cross-check against `colors.primary` / `colors.on-primary` |
 | `customProps` (`--color-*`, `--spacing-*`, and similar tokens) | Cross-check for the color, spacing, and typography values above |
 | `logo`, `ogImage` | Brand assets note in §1 |
-| `.design/live-url-screenshot.png` (local file) | Read it in Phase 2 §1 to write the atmosphere paragraph |
+| `.stitch/live-url-screenshot.png` (local file) | Read it in Phase 2 §1 to write the atmosphere paragraph |
 
 Then continue with Phase 2 using these values as the extracted raw data, and
 write the DESIGN.md in Phase 3 as usual.
@@ -206,7 +210,7 @@ data from the source files, then synthesize it into descriptive language.
 
 The goal isn't to dump every CSS property — it's to understand the *intent*
 behind the styling choices and describe them in human, editorial language that
-another designer (or a UI generation tool) can use to recreate the same visual feel.
+another designer (or Stitch) can use to recreate the same visual feel.
 
 #### 1. Visual Theme & Atmosphere
 
@@ -344,14 +348,14 @@ Extract the structural system:
 - How do grids collapse? Padding scale?
 - Touch target sizing
 
-#### 6. Generation Notes
+#### 6. Stitch Generation Notes
 
-Synthesize the extraction into actionable prompts for a UI generation tool:
+Synthesize the extraction into actionable prompts for Stitch:
 
 - **Atmosphere language**: Translate the mood into natural descriptors
 - **Color references**: List colors by descriptive name + hex
 - **Component prompts**: Write 2-3 example prompts that would recreate
-  key components
+  key components in Stitch
 - **Iteration guidance**: Tips for refining screens in this design system
 
 ---
@@ -359,8 +363,8 @@ Synthesize the extraction into actionable prompts for a UI generation tool:
 ### Phase 3: Write the DESIGN.md
 
 Assemble everything into the standard DESIGN.md format. Place it at
-`DESIGN.md` in the project root, where other tools look for it. Keep working
-files such as the live-URL screenshot in `.design/`.
+`.stitch/DESIGN.md` in the project directory (create the `.stitch/` directory
+if it doesn't exist).
 
 > [!IMPORTANT]
 > You **MUST** include the YAML frontmatter at the top of the file with `name` and `colors` mapping, exactly as shown in the example at [examples/DESIGN.md](examples/DESIGN.md). This structured data is required for other skills to parse the design system.
@@ -399,7 +403,7 @@ Use the format from the example at [examples/DESIGN.md](examples/DESIGN.md) as y
 ### Alignment & Visual Balance
 ### Responsive Behavior & Touch
 
-## 6. Design System Notes for Generation
+## 6. Design System Notes for Stitch Generation
 ### Language to Use
 ### Color References
 ### Component Prompts
@@ -410,10 +414,11 @@ Use the format from the example at [examples/DESIGN.md](examples/DESIGN.md) as y
 
 ### Phase 4: Integration (Optional)
 
-If the user wants to load the design system into a design tool (for example
-Google Stitch, Figma or a component library), hand the DESIGN.md to that
-tool's own import skill or connector. The DESIGN.md you wrote is the input;
-do not call a tool the user has not connected.
+If the user wants to push the design system into Stitch:
+
+1. Hand off to the `manage-design-system` skill for the MCP create/update calls
+2. The DESIGN.md you wrote is the input — the manage-design-system skill handles
+   the Stitch API integration
 
 If the user just wants the document, you're done after Phase 3.
 
@@ -427,7 +432,7 @@ Before delivering the DESIGN.md, verify:
 - [ ] Typography includes font family, character description, and full hierarchy
 - [ ] Component styles describe shape, color, states, and transitions
 - [ ] Layout includes max-width, grid, breakpoints, and spacing strategy
-- [ ] Generation notes use natural language, not CSS syntax
+- [ ] Stitch generation notes use natural language, not CSS syntax
 - [ ] The atmosphere section reads like editorial copy, not technical docs
 - [ ] Near-duplicate colors are consolidated
 - [ ] The document captures the *intent* behind styling, not just raw values

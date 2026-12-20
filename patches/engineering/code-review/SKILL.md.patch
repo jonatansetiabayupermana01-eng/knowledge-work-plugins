@@ -1,0 +1,19 @@
+diff --git a/engineering/skills/code-review/SKILL.md b/engineering/skills/code-review/SKILL.md
+index 8b98fe4c0616775ee3624602f592f45e87daf5b4..11fcef92a920aa667a58168719acc0c0b6dcc2ad 100644
+--- a/engineering/skills/code-review/SKILL.md
++++ b/engineering/skills/code-review/SKILL.md
+@@ -41,6 +41,14 @@ If no specific file or URL is provided, ask what to review.
+ └─────────────────────────────────────────────────────────────────┘
+ ```
+ 
++## Trace the change
++
++For a branch review, establish the base, head and diff from their common ancestor. State the scope when only a snippet is available. Check the requested behavior separately from repository standards. Mark missing specifications as unverified.
++
++For a shared interface, follow a real caller and check affected tests, data migrations, deployment order and compatibility. Compare the proposed scope with the actual diff. For each finding give the location, triggering input, likely consequence and a way to verify. Separate pre-existing problems and personal preferences from regressions introduced here.
++
++Use the [PostgreSQL checks](references/postgres-patterns.md) for affected SQL and the [Python checks](references/python-patterns.md) for Python changes.
++
+ ## Review Dimensions
+ 
+ ### Security

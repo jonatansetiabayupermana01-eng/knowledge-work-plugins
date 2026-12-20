@@ -15,17 +15,17 @@
     "multimedia",
     "security"
   ],
-  "files": 212,
+  "files": 213,
   "status_counts": {
     "upstream": 27,
-    "extended": 48,
-    "patched": 8,
+    "extended": 49,
+    "patched": 7,
     "custom": 3,
     "composed": 7
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 176139,
+  "guide_tokens": 176209,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -65,7 +65,7 @@
       "changes": {},
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 51,
       "guide_tokens": 2318
     },
@@ -105,7 +105,7 @@
       },
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 71,
       "guide_tokens": 3289
     },
@@ -1031,7 +1031,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 69,
       "guide_tokens": 1676
     },
@@ -1061,7 +1061,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 56,
       "guide_tokens": 999
     },
@@ -1091,7 +1091,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 45,
       "guide_tokens": 1053
     },
@@ -1121,7 +1121,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 48,
       "guide_tokens": 1509
     },
@@ -1242,7 +1242,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 53,
       "guide_tokens": 775
     },
@@ -1270,7 +1270,7 @@
       "changes": {},
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 51,
       "guide_tokens": 436
     },
@@ -1300,7 +1300,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 63,
       "guide_tokens": 922
     },
@@ -1386,7 +1386,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 37,
       "guide_tokens": 851
     },
@@ -1490,7 +1490,7 @@
         "references/python-patterns.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 55,
       "guide_tokens": 1101
     },
@@ -1662,7 +1662,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 52,
       "guide_tokens": 967
     },
@@ -1702,7 +1702,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 45,
       "guide_tokens": 725
     },
@@ -1740,7 +1740,7 @@
       },
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 44,
       "guide_tokens": 467
     },
@@ -1810,7 +1810,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 56,
       "guide_tokens": 1299
     },
@@ -1995,7 +1995,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 52,
       "guide_tokens": 680
     },
@@ -2052,7 +2052,7 @@
         "references/search-first.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 63,
       "guide_tokens": 427
     },
@@ -2080,7 +2080,7 @@
       "changes": {},
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 53,
       "guide_tokens": 377
     },
@@ -2120,7 +2120,7 @@
       },
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 38,
       "guide_tokens": 640
     },
@@ -2150,7 +2150,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 47,
       "guide_tokens": 1403
     },
@@ -2178,7 +2178,7 @@
       "changes": {},
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 36,
       "guide_tokens": 2049
     },
@@ -2218,7 +2218,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 61,
       "guide_tokens": 1804
     },
@@ -2258,7 +2258,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 41,
       "guide_tokens": 1977
     },
@@ -2288,7 +2288,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 33,
       "guide_tokens": 1467
     },
@@ -2318,7 +2318,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 47,
       "guide_tokens": 3314
     },
@@ -2348,7 +2348,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 51,
       "guide_tokens": 4183
     },
@@ -2376,7 +2376,7 @@
       "changes": {},
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 59,
       "guide_tokens": 3730
     },
@@ -2406,7 +2406,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 56,
       "guide_tokens": 2905
     },
@@ -2446,7 +2446,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 61,
       "guide_tokens": 1183
     },
@@ -2476,7 +2476,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 55,
       "guide_tokens": 3557
     },
@@ -2506,7 +2506,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 60,
       "guide_tokens": 3468
     },
@@ -2593,7 +2593,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 57,
       "guide_tokens": 3003
     },
@@ -2711,7 +2711,7 @@
       "changes": {},
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 56,
       "guide_tokens": 2504
     },
@@ -2786,7 +2786,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 55,
       "guide_tokens": 1344
     },
@@ -2814,7 +2814,7 @@
       "changes": {},
       "dependencies": [],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 35,
       "guide_tokens": 723
     },
@@ -2940,7 +2940,7 @@
         "../../CONNECTORS.md"
       ],
       "scripts": [],
-      "sync": "review",
+      "sync": "copy",
       "description_tokens": 56,
       "guide_tokens": 1359
     },
@@ -3932,8 +3932,8 @@
     {
       "skill": "design/extract-design-md",
       "path": "design/skills/extract-design-md/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
       "commit": "10b1e077b1f59054af29a3bce87988741f4784e3",
       "origins": [
@@ -3953,10 +3953,10 @@
       "invocation": "auto",
       "description_chars": 232,
       "primary_diff": {
-        "added": 28,
-        "removed": 43,
+        "added": 9,
+        "removed": 19,
         "old_bytes": 19780,
-        "new_bytes": 19231
+        "new_bytes": 19490
       },
       "changes": {
         "LICENSE": {
@@ -3968,28 +3968,22 @@
         },
         "SKILL.md": {
           "against": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
-          "added": 28,
-          "removed": 43,
+          "added": 9,
+          "removed": 19,
           "old_bytes": 19780,
-          "new_bytes": 19231
+          "new_bytes": 19490
         },
-        "scripts/extract-live-url.mjs": {
-          "against": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/scripts/extract-live-url.mjs",
-          "added": 2,
-          "removed": 1,
-          "old_bytes": 12963,
-          "new_bytes": 13123
-        },
-        "tests/extract-live-url.test.mjs": {
-          "against": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/tests/extract-live-url.test.mjs",
-          "added": 2,
-          "removed": 1,
-          "old_bytes": 8306,
-          "new_bytes": 8466
+        "knowledge-base/local-rules.md": {
+          "against": null,
+          "added": 12,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1229
         }
       },
       "dependencies": [
         "examples/DESIGN.md",
+        "knowledge-base/local-rules.md",
         "references/angular.md",
         "references/plain-css.md",
         "references/react-tailwind.md",
@@ -3999,9 +3993,9 @@
       "scripts": [
         "scripts/extract-live-url.mjs"
       ],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 53,
-      "guide_tokens": 5089
+      "guide_tokens": 5159
     },
     {
       "skill": "productivity/prompt-enhancer",

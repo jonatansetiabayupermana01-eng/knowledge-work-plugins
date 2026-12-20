@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-// Modified from google-labs-code/stitch-skills at 10b1e077b1f59054af29a3bce87988741f4784e3 (Apache-2.0): default screenshot path .stitch/ changed to .design/.
 /**
  * extract-live-url.mjs — Render a live page locally with headless Chrome and
  * print its computed styles as JSON, plus a screenshot saved to a local file.
@@ -15,7 +14,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 export function parseArgs(argv) {
-  const opts = { url: null, screenshot: '.design/live-url-screenshot.png' };
+  const opts = { url: null, screenshot: '.stitch/live-url-screenshot.png' };
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--url') opts.url = argv[++i] ?? null;
     else if (argv[i] === '--screenshot') opts.screenshot = argv[++i] ?? null;

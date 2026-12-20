@@ -1,8 +1,56 @@
 {
+  "product-management/competitive-brief": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/product-management/skills/competitive-brief/SKILL.md"
+    }
+  },
+  "product-management/metrics-review": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/product-management/skills/metrics-review/SKILL.md"
+    }
+  },
+  "product-management/product-brainstorming": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/product-management/skills/product-brainstorming/SKILL.md"
+    }
+  },
+  "product-management/roadmap-update": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/product-management/skills/roadmap-update/SKILL.md"
+    }
+  },
+  "product-management/sprint-planning": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/product-management/skills/sprint-planning/SKILL.md"
+    }
+  },
+  "product-management/stakeholder-update": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/product-management/skills/stakeholder-update/SKILL.md"
+    }
+  },
+  "product-management/synthesize-research": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/product-management/skills/synthesize-research/SKILL.md"
+    }
+  },
   "product-management/wayfinder": {
     "managed": {
       "SKILL.md": "mattpocock/skills/skills/engineering/wayfinder/SKILL.md"
     },
     "mode": "patch"
+  },
+  "product-management/write-spec": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/product-management/skills/write-spec/SKILL.md"
+    }
   }
 }

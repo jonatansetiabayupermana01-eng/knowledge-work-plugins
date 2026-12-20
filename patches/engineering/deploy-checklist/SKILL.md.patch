@@ -1,0 +1,35 @@
+diff --git a/engineering/skills/deploy-checklist/SKILL.md b/engineering/skills/deploy-checklist/SKILL.md
+index 91171a09d0a88742d49601794791abbe2c917b25..dd72709a34a3de19dde51d5415021c588c3e819e 100644
+--- a/engineering/skills/deploy-checklist/SKILL.md
++++ b/engineering/skills/deploy-checklist/SKILL.md
+@@ -35,7 +35,7 @@ Generate a pre-deployment checklist to verify readiness before shipping.
+ - [ ] Deploy to staging and verify
+ - [ ] Run smoke tests
+ - [ ] Deploy to production (canary if available)
+-- [ ] Monitor error rates and latency for 15 min
++- [ ] Compare errors and latency with the healthy baseline over the agreed observation window. Record sample counts and flag low traffic.
+ - [ ] Verify key user flows
+ 
+ ### Post-Deploy
+@@ -50,6 +50,12 @@ Generate a pre-deployment checklist to verify readiness before shipping.
+ - [Critical user flow] fails
+ ```
+ 
++## Canary evidence
++
++For a web release verify that critical UI renders and required assets load with the expected content type. An HTTP 200 returning fallback HTML for a JavaScript file can still leave a blank page. For streaming endpoints, verify that the first event or heartbeat arrives within the agreed interval.
++
++Record the release, observation window, baseline, result and applicable rollback criterion. Leave unverified items unchecked. Generating a checklist alone does not authorize deployment, active monitoring, notification or rollback.
++
+ ## Customization
+ 
+ Tell me about your deploy and I'll customize the checklist:
+@@ -69,7 +75,7 @@ If **~~CI/CD** is connected:
+ 
+ If **~~monitoring** is connected:
+ - Pre-fill rollback trigger thresholds from current baselines
+-- Set up post-deploy metric watch
++- Describe a post-deploy metric watch and start it only when requested
+ 
+ ## Tips
+ 

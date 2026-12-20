@@ -1,4 +1,3 @@
-// Modified from google-labs-code/stitch-skills at 10b1e077b1f59054af29a3bce87988741f4784e3 (Apache-2.0): default screenshot path .stitch/ changed to .design/.
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
@@ -17,7 +16,7 @@ import {
 test('parseArgs reads --url and --screenshot and defaults the screenshot path', () => {
   assert.deepEqual(parseArgs(['--url', 'https://example.com']), {
     url: 'https://example.com',
-    screenshot: '.design/live-url-screenshot.png',
+    screenshot: '.stitch/live-url-screenshot.png',
   });
   assert.deepEqual(
     parseArgs(['--url', 'https://example.com', '--screenshot', 'shots/home.png']),

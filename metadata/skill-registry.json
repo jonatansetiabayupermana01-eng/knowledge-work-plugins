@@ -1282,23 +1282,24 @@
     {
       "skill": "design/extract-design-md",
       "path": "design/skills/extract-design-md/SKILL.md",
-      "status": "adapted",
+      "status": "extended",
       "source_urls": [
         "https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md"
       ],
       "base_sha256": null,
-      "sha256": "bef02ab57d4df6bb654aea0be8d2810c49fbe867fd624a851b9bdb763a89ea0b",
+      "sha256": "b6f84ccf3a7c32a336c24ecd7f0656e7da3931d706e742127bc22e43ba63dbb5",
       "files": {
         "LICENSE": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42",
-        "SKILL.md": "bef02ab57d4df6bb654aea0be8d2810c49fbe867fd624a851b9bdb763a89ea0b",
+        "SKILL.md": "b6f84ccf3a7c32a336c24ecd7f0656e7da3931d706e742127bc22e43ba63dbb5",
         "examples/DESIGN.md": "9a14478effd073d9fefc1f0e1084aab299078603d248406f1381462cd5a01c26",
+        "knowledge-base/local-rules.md": "a889bcc363edbcc624d275adbaa635394d2e548c67c4625377cc3df977c55b0c",
         "references/angular.md": "d43ea54ae1fb25d72f4d2ae28df73bf3c16b92d9da35a6638f5aa572ceeff8b3",
         "references/plain-css.md": "a4e7a8efa8d8d7b33a214a4b146263bb029ba4ead478305436e7bb7ebeace80a",
         "references/react-tailwind.md": "9b48abffd0240e7721edaa1526674699fbaaab5838efb5fac0276b7e5efc8e15",
         "references/svelte.md": "f17530d1f2274ef5a8764355c979c992fe5c64a88a03270b69f43099fc117b9b",
         "references/vue.md": "df8f4d1e166e4cca4d01a60f28a1ecf35ce45787669a79008ea0cad1ec709f9f",
-        "scripts/extract-live-url.mjs": "a1c115f90810069ae091581db846d3a2c7311873e91371d5e2993b96d01d5257",
-        "tests/extract-live-url.test.mjs": "11902fae23986e10e18910f82fc3ac73f4a0af993081a29341a8c24070d8898e"
+        "scripts/extract-live-url.mjs": "6b84892bf7799d22609d0a02e4aae4b5faac45556dd1ad2822c0536c47565576",
+        "tests/extract-live-url.test.mjs": "5965befd8b917255bd13baf6486c6a86239b9b739a6c2976d4f90f720f33a292"
       }
     },
     {

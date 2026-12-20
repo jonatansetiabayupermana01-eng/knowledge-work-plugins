@@ -1,0 +1,67 @@
+name: Monthly upstream sync
+
+# Monthly. Refreshes the auto-sync skills (mode "copy" or "patch" in
+# metadata/integrations) to the newest ECC, Matt Pocock, Anthropic and Stitch
+# commits, re-applies the stored patches, runs every repository check and
+# opens a draft pull request. It never pushes to main and never merges.
+# Skills whose patch conflicts or whose checks fail stay unchanged and are
+# listed in the pull request. See MAINTENANCE.md.
+
+on:
+  schedule:
+    - cron: '41 3 1 * *'  # 1st of each month, 03:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install check dependencies
+        run: |
+          python3 -m pip install --quiet pyyaml numpy pandas scikit-learn matplotlib seaborn \
+            pymupdf pillow plotly 'jsonschema>=4.18' joblib
+          npm install --silent --prefix "$RUNNER_TEMP/node" @babel/parser
+          echo "NODE_PATH=$RUNNER_TEMP/node/node_modules" >> "$GITHUB_ENV"
+
+      - name: Sync auto-sync skills
+        run: |
+          python3 -I -B scripts/sync.py --report "$RUNNER_TEMP/sync.md" --check 'bash scripts/check.sh'
+          cat "$RUNNER_TEMP/sync.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open draft pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.repository.default_branch }}
+        run: |
+          if [[ -z "$(git status --porcelain)" ]]; then
+            echo "No skill changed upstream. No pull request." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          branch="upstream-sync/$(date -u +%Y-%m-%d)-${GITHUB_RUN_ID}"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git add -A
+          git commit -q -m "Sync auto-sync skills with upstream ($(date -u +%Y-%m-%d))"
+          git push -q origin "$branch"
+          gh pr create --draft --base "$BASE" --head "$branch" \
+            --title "Monthly upstream sync $(date -u +%Y-%m-%d)" --body-file "$RUNNER_TEMP/sync.md"

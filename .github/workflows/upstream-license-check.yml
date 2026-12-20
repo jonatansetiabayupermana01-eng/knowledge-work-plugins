@@ -1,7 +1,7 @@
 name: Upstream and license check
 
 # Monthly. The skills here are adapted from pinned revisions of ECC and
-# mattpocock/skills (see SKILL-SOURCES.md). This job reports when those
+# mattpocock/skills (see metadata/upstream-lock.json). This job reports when those
 # upstreams moved past the pin, when an upstream LICENSE text changed
 # against THIRD-PARTY-NOTICES.md, when local license files drift, and when
 # anthropics/knowledge-work-plugins has commits this repo lacks.
@@ -35,7 +35,7 @@ jobs:
 
           check_upstream() {  # <owner/repo> <notice heading>
             local repo="$1" pin head
-            pin=$(grep -oE "${repo}/blob/[0-9a-f]{40}" SKILL-SOURCES.md | head -1 | sed 's|.*/||')
+            pin=$(python3 -c 'import json,sys; print(json.load(open("metadata/upstream-lock.json"))["repositories"][sys.argv[1]]["commit"])' "$repo")
             head=$(git ls-remote "https://github.com/${repo}" HEAD | cut -c1-40)
             [[ -n "$pin" && -n "$head" ]] || { add "${repo}: could not read pin or upstream HEAD"; return; }
             [[ "$pin" == "$head" ]] || add "${repo}: pinned ${pin:0:9}, upstream HEAD ${head:0:9}"
@@ -80,6 +80,6 @@ jobs:
           if [[ -z "$report" ]]; then echo "No drift."; exit 0; fi
           printf '%s' "$report"
           title="Monthly upstream and license check"
-          body=$(printf 'Found by upstream-license-check.yml. Review, re-pin SKILL-SOURCES.md and update notices as needed.\n\n%s' "$report")
+          body=$(printf 'Found by upstream-license-check.yml. Review, let upstream-sync.yml move the pins or re-pin by hand, and update notices as needed.\n\n%s' "$report")
           num=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
           if [[ -n "$num" ]]; then gh issue comment "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
