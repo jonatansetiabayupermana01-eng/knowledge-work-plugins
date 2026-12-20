@@ -1,4 +1,22 @@
 {
+  "cowork-plugin-management/cowork-plugin-customizer": {
+    "mode": "copy",
+    "managed": {
+      "LICENSE.txt": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/LICENSE.txt",
+      "SKILL.md": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/SKILL.md",
+      "examples/customized-mcp.json": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/examples/customized-mcp.json",
+      "references/mcp-servers.md": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/references/mcp-servers.md",
+      "references/search-strategies.md": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/cowork-plugin-customizer/references/search-strategies.md"
+    }
+  },
+  "cowork-plugin-management/create-cowork-plugin": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/SKILL.md",
+      "references/component-schemas.md": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/references/component-schemas.md",
+      "references/example-plugins.md": "anthropics/knowledge-work-plugins/cowork-plugin-management/skills/create-cowork-plugin/references/example-plugins.md"
+    }
+  },
   "cowork-plugin-management/retro": {
     "mode": "patch",
     "managed": {

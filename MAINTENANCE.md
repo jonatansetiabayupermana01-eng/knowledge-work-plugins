@@ -12,13 +12,32 @@ Local knowledge added on top of an upstream skill lives in `knowledge-base/` ins
 
 ## Upstream skills with local rules
 
-34 of the 36 single-source ECC and Matt guides use pinned upstream text with the local header and a priority instruction for `knowledge-base/local-rules.md`. They are marked extended in the registry. The [lock](metadata/upstream-lock.json) records exact revisions and companion file hashes. The [source map](SKILL-SOURCES.md) lists every guide. The local body and its examples remain inside each skill. Relative links are rebased where needed. Keep the built files and unified diffs in Git. Never replace an entire plugin or copy upstream files into knowledge-base. Check the merged result with the audit, verifier and behavioral tests after a revision change.
+34 of the 36 single-source ECC and Matt guides use pinned upstream text with the local header and a priority instruction for `knowledge-base/local-rules.md`. `design/extract-design-md` follows the same pattern with the Stitch text since 2026-12-20; its script and tests are unmodified Stitch files. They are marked extended in the registry. The [lock](metadata/upstream-lock.json) records exact revisions and companion file hashes. The [source map](SKILL-SOURCES.md) lists every guide. The local body and its examples remain inside each skill. Relative links are rebased where needed. Keep the built files and unified diffs in Git. Never replace an entire plugin or copy upstream files into knowledge-base. Check the merged result with the audit, verifier and behavioral tests after a revision change.
 
 frontend-design-direction and remotion-video-creation stay as fork rewrites for now. In the A/B test for drafts 15 to 17 the upstream version lost to the fork on these two (one critical failure on frontend-design-direction). Switch them only after a new test shows the upstream version at least matches the fork.
 
 The shared MCP routing guide lives at `engineering/docs/capability-surface-selection.md`. The build checks its locked digest and can restore it. Both local Data references remain pinned copies of the full upstream documents so existing links keep working.
 
 Review each pinned example exception in `metadata/example-exceptions.json`. An entry must match a managed source file, language, location and exact block digest. Recheck the reason when any block changes. Local examples are always checked.
+
+## Auto-sync
+
+[upstream-sync](.github/workflows/upstream-sync.yml) runs on the 1st of each month and on demand (Actions, Monthly upstream sync, Run workflow). [scripts/sync.py](scripts/sync.py) fetches the newest commit of each upstream, replaces every managed file of the skills whose rule in `metadata/integrations/` has mode `copy` or `patch`, re-applies the stored patch with a three-way merge, regenerates the patch, and moves the pins in the lock, registry and source links. [scripts/check.sh](scripts/check.sh) then runs every check below. A skill is kept only if its patch applies and the checks pass; the others stay on their pinned revision and are listed in the pull request. The workflow opens a draft pull request only when at least one skill changed. It never pushes to main and never merges. Review the pull request, then mark it ready and merge. For a Data pilot skill, run the release gate first. Upstream files added beside a skill are listed in the pull request but not copied.
+
+The workflow needs "Allow GitHub Actions to create and approve pull requests" under Settings, Actions, General. Without it the sync still runs and pushes its branch, but opening the pull request fails.
+
+Copied as is (27): `cowork-plugin-management/cowork-plugin-customizer`, `data/build-dashboard`, `data/explore-data`, `data/sql-queries`, `data/write-query`, `design/design-critique`, `design/design-handoff`, `design/design-system`, `design/research-synthesis`, `design/user-research`, `design/ux-copy`, `engineering/incident-response`, `engineering/standup`, `engineering/tech-debt`, `enterprise-search/digest`, `enterprise-search/knowledge-synthesis`, `enterprise-search/source-management`, `product-management/competitive-brief`, `product-management/metrics-review`, `product-management/product-brainstorming`, `product-management/roadmap-update`, `product-management/stakeholder-update`, `product-management/synthesize-research`, `productivity/memory-management`, `productivity/start`, `productivity/task-management`, `productivity/update`.
+
+Local patch re-applied (54):
+
+- Anthropic (19): `cowork-plugin-management/create-cowork-plugin`, `data/analyze`, `data/create-viz`, `data/data-context-extractor`, `data/data-visualization`, `data/statistical-analysis`, `data/validate-data`, `design/accessibility-review`, `engineering/architecture`, `engineering/code-review`, `engineering/debug`, `engineering/deploy-checklist`, `engineering/documentation`, `engineering/system-design`, `engineering/testing-strategy`, `enterprise-search/search`, `enterprise-search/search-strategy`, `product-management/sprint-planning`, `product-management/write-spec`.
+- ECC (26): `academic-research/scholar-evaluation`, `ai-engineering/agent-architecture-audit`, `ai-engineering/agent-eval`, `ai-engineering/eval-harness`, `cowork-plugin-management/skill-stocktake`, `data/pytorch-patterns`, `data/recsys-pipeline-architect`, `data/structured-text-extraction`, `engineering/api-design`, `engineering/benchmark`, `engineering/contract-first`, `engineering/database-migrations`, `engineering/mcp-server-patterns`, `engineering/python-testing`, `infrastructure/deployment-patterns`, `infrastructure/docker-patterns`, `infrastructure/kubernetes-patterns`, `infrastructure/network-config-validation`, `infrastructure/network-interface-health`, `infrastructure/terraform-patterns`, `multimedia/blender-motion-state-inspection`, `multimedia/manim-video`, `multimedia/video-editing`, `productivity/planning`, `security/agent-security-hardening`, `security/mcp-dependency-review`.
+- Matt Pocock (8): `cowork-plugin-management/retro`, `cowork-plugin-management/writing-for-agents`, `engineering/prototype`, `product-management/wayfinder`, `productivity/decision-interview`, `productivity/handoff`, `productivity/teach`, `productivity/to-questionnaire`.
+- Google Stitch (1): `design/extract-design-md`.
+
+Not auto-synced (12): `academic-research/literature-review`, `academic-research/research`, `data/machine-learning`, `data/validate-model`, `design/frontend-design-direction`, `design/motion-design`, `engineering/commit-and-pr`, `engineering/implement`, `infrastructure/homelab-network-setup`, `multimedia/remotion-video-creation`, `productivity/prompt-enhancer`, `security/security-review`. These combine several sources, stay on the fork version until a new test, or are written here. Update them by hand.
+
+To make a skill auto-sync, add a `copy` or `patch` rule for it and store its local changes as patches under `patches/`. The 13 Anthropic skills edited in place and `extract-design-md` were converted this way on 2026-12-20.
 
 ## Data pilot
 
@@ -83,7 +102,7 @@ The registry, lock and audit cover 93 skills in 12 plugins. `design/extract-desi
 - **ECC:** This local experiment pins verification-loop separately at 794513a for testing-strategy. Other ECC files retain their previous pins. This is independent of the staged patches.
 - **Matt Pocock:** no file this fork uses changed after the pin.
 
-Maintenance patches 03-17, including the monthly sync workflow (16-17), are not applied. Patch 18 is dropped: the verification-loop update it carried is applied by the separate pin above. They depend on each other and on the per-plugin rollout in 03-15, and they go in only after the Data pilot in the release gate below passes. Until then, sync by hand as above.
+Maintenance patches 03-17 are not applied. Patch 18 is dropped: the verification-loop update it carried is applied by the separate pin above. The monthly sync in patches 16-17 depends on the per-plugin rollout in 03-15 and on the Data pilot, so [Auto-sync](#auto-sync) uses a smaller workflow of its own instead. The rest of the Anthropic repository is still merged by hand as above.
 
 ## Known red check
 

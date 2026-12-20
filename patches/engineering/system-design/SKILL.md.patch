@@ -1,0 +1,30 @@
+diff --git a/engineering/skills/system-design/SKILL.md b/engineering/skills/system-design/SKILL.md
+index de5d5b8ced9d63c4d48ea776ae124c312b48b7ab..c25b66c726cc0e83ced9e605257e45ce0bad7761 100644
+--- a/engineering/skills/system-design/SKILL.md
++++ b/engineering/skills/system-design/SKILL.md
+@@ -1,6 +1,6 @@
+ ---
+ name: system-design
+-description: Design systems, services, and architectures. Trigger with "design a system for", "how should we architect", "system design for", "what's the right architecture for", or when the user needs help with API design, data modeling, or service boundaries.
++description: Design systems, services, and architectures. Trigger with "design a system for", "how should we architect", "system design for", "what's the right architecture for", or when the user needs help with cross-service contracts, data modeling, or service boundaries. Use api-design for individual REST endpoints.
+ ---
+ 
+ # System Design
+@@ -14,6 +14,8 @@ Help design systems and evaluate architectural decisions.
+ - Non-functional requirements (scale, latency, availability, cost)
+ - Constraints (team size, timeline, existing tech stack)
+ 
++Before adding a dependency or building a new component, [check existing solutions](references/search-first.md) against one acceptance example.
++
+ ### 2. High-Level Design
+ - Component diagram
+ - Data flow
+@@ -27,6 +29,8 @@ Help design systems and evaluate architectural decisions.
+ - Queue/event design
+ - Error handling and retry logic
+ 
++For an uncertain boundary, compare two interfaces for the same caller task. Identify ordering rules, retries and failure states each caller must understand. Walk through a likely change, name affected callers and propose one observable contract test for both designs. For expensive repeated transformations, consider [content-based caching](references/content-hash-cache.md).
++
+ ### 4. Scale and Reliability
+ - Load estimation
+ - Horizontal vs. vertical scaling

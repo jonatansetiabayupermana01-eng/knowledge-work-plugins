@@ -73,7 +73,7 @@ Update against [cec41a2](https://github.com/jonatansetiabayupermana01-eng/knowle
 | [engineering/documentation](engineering/skills/documentation/SKILL.md) | extended | [ECC · codebase-onboarding](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/codebase-onboarding/SKILL.md) |
 | [cowork-plugin-management/retro](cowork-plugin-management/skills/retro/SKILL.md) | extended | [Matt · retro](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/retro/SKILL.md) |
 | [cowork-plugin-management/skill-stocktake](cowork-plugin-management/skills/skill-stocktake/SKILL.md) | extended | [ECC · skill-stocktake](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/skill-stocktake/SKILL.md) |
-| [design/extract-design-md](design/skills/extract-design-md/SKILL.md) | adapted | [Stitch · extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md) (Apache-2.0) |
+| [design/extract-design-md](design/skills/extract-design-md/SKILL.md) | extended | [Stitch · extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md) (Apache-2.0) |
 | [productivity/prompt-enhancer](productivity/skills/prompt-enhancer/SKILL.md) | original | Owner’s own text. The approach follows Stitch enhance-prompt; no text was copied |
 
 ## External marketplace entries

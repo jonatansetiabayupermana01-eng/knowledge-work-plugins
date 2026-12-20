@@ -1,0 +1,32 @@
+{
+  "enterprise-search/digest": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/enterprise-search/skills/digest/SKILL.md"
+    }
+  },
+  "enterprise-search/knowledge-synthesis": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/enterprise-search/skills/knowledge-synthesis/SKILL.md"
+    }
+  },
+  "enterprise-search/search": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/enterprise-search/skills/search/SKILL.md"
+    }
+  },
+  "enterprise-search/search-strategy": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/enterprise-search/skills/search-strategy/SKILL.md"
+    }
+  },
+  "enterprise-search/source-management": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "anthropics/knowledge-work-plugins/enterprise-search/skills/source-management/SKILL.md"
+    }
+  }
+}
