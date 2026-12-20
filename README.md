@@ -46,11 +46,11 @@ Start with the installed skill. The [maintenance guide](MAINTENANCE.md) lists up
 
 **Updates.** This fork is planned to be updated about once a month, syncing with [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) and adding the maintainer's own changes. Between updates, recent upstream changes may not be here yet. A monthly workflow ([upstream-license-check](.github/workflows/upstream-license-check.yml)) checks the pinned ECC and Matt revisions and their license texts, and opens an issue when either moved.
 
-**Installing this fork.** The marketplace ID stays `knowledge-work-plugins`, so plugin names such as `data@knowledge-work-plugins` are the same as upstream. The Cowork directory at claude.com/plugins installs the upstream versions. To get this fork's versions, use the Claude Code commands under [Getting Started](#getting-started), or register a local checkout from the directory that holds this README:
+**Installing this fork.** The marketplace ID is `work-plugins`, because Claude Code reserves `knowledge-work-plugins` for Anthropic's own repository. Install plugins as `data@work-plugins` and so on; plugin and skill names are unchanged. Plugin READMEs copied unchanged from upstream still show `@knowledge-work-plugins`; use `@work-plugins` with this fork. Anthropic's `claude-for-financial-advisors` is listed as `financial-advisors`, because names starting with `claude-` are only allowed in Anthropic's own marketplace; it installs the same Anthropic plugin. The Cowork directory at claude.com/plugins installs the upstream versions. To get this fork's versions, use the Claude Code commands under [Getting Started](#getting-started), or register a local checkout from the directory that holds this README:
 
 ```bash
 claude plugin marketplace add .
-claude plugin install data@knowledge-work-plugins
+claude plugin install data@work-plugins
 ```
 
 No orchestrator, automatic dispatch, recurring job or background hook is added.
@@ -94,7 +94,7 @@ Install plugins from [claude.com/plugins](https://claude.com/plugins/).
 claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
 
 # Then install a specific plugin
-claude plugin install sales@knowledge-work-plugins
+claude plugin install sales@work-plugins
 ```
 
 Once installed, plugins activate automatically. Skills fire when relevant, and slash commands are available in your session (e.g., `/sales:call-prep`, `/data:write-query`).

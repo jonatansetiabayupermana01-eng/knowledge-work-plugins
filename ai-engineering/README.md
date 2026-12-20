@@ -10,7 +10,7 @@ Run from the marketplace root.
 
 ```bash
 claude plugin marketplace add .
-claude plugin install ai-engineering@knowledge-work-plugins
+claude plugin install ai-engineering@work-plugins
 ```
 
 ## Skill guide

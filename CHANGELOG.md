@@ -1,6 +1,6 @@
 # Knowledge Work Plugins · 2026-12-19
 
-Existing plugin directories and skill IDs remain intact. The fork keeps the marketplace ID `knowledge-work-plugins`. Five local plugins were added. No external marketplace entries were imported from Matt or ECC. The Data plugin restores the owner’s v4.4.1 text routing and visualization fixes, including PDF placeholder handling. See [the source map](SKILL-SOURCES.md).
+Existing plugin directories and skill IDs remain intact. The marketplace ID is `work-plugins` (renamed 2026-12-20: Claude Code reserves `knowledge-work-plugins` for Anthropic). Five local plugins were added. No external marketplace entries were imported from Matt or ECC. The Data plugin restores the owner’s v4.4.1 text routing and visualization fixes, including PDF placeholder handling. See [the source map](SKILL-SOURCES.md).
 
 | Plugin | Skills | New | Updated |
 |---|---:|---:|---:|
