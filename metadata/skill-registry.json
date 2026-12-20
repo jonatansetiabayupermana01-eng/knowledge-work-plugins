@@ -1235,10 +1235,10 @@
         "https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md"
       ],
       "base_sha256": null,
-      "sha256": "1e71a27e09ce762ac9b5d7380a2269e59c19f766fe904a4568bf8f3a26f27d82",
+      "sha256": "bef02ab57d4df6bb654aea0be8d2810c49fbe867fd624a851b9bdb763a89ea0b",
       "files": {
         "LICENSE": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42",
-        "SKILL.md": "1e71a27e09ce762ac9b5d7380a2269e59c19f766fe904a4568bf8f3a26f27d82",
+        "SKILL.md": "bef02ab57d4df6bb654aea0be8d2810c49fbe867fd624a851b9bdb763a89ea0b",
         "examples/DESIGN.md": "9a14478effd073d9fefc1f0e1084aab299078603d248406f1381462cd5a01c26",
         "references/angular.md": "d43ea54ae1fb25d72f4d2ae28df73bf3c16b92d9da35a6638f5aa572ceeff8b3",
         "references/plain-css.md": "a4e7a8efa8d8d7b33a214a4b146263bb029ba4ead478305436e7bb7ebeace80a",
@@ -1255,9 +1255,9 @@
       "status": "original",
       "source_urls": [],
       "base_sha256": null,
-      "sha256": "bdd05f8a4bb7d251bb7ad4ed384d600c8feaf63a75f1e890db3fc4c1b2960c6f",
+      "sha256": "531c80fec6fc10ef3c79a8ac4ceedd48e03e731e18c19b3bb673790e5cc85816",
       "files": {
-        "SKILL.md": "bdd05f8a4bb7d251bb7ad4ed384d600c8feaf63a75f1e890db3fc4c1b2960c6f"
+        "SKILL.md": "531c80fec6fc10ef3c79a8ac4ceedd48e03e731e18c19b3bb673790e5cc85816"
       }
     }
   ],

@@ -1,6 +1,6 @@
 ---
 name: prompt-enhancer
-description: Turns a rough or vague request into a clear, structured prompt before work starts. Fills in the missing goal, audience, context, constraints, output format and success criteria, pulls in project context files when they exist, and can look up at most three references. Use when the user says "improve this prompt", "make this prompt better", "rapikan prompt ini", or hands over a one-line idea that needs to be made specific before another skill or model acts on it. Works for any domain (writing, data analysis, code, UI, research), not tied to one tool.
+description: Turn a rough or vague request into a clear, structured prompt by filling in the missing goal, context, constraints, output format and success criteria. Use when the user asks to improve a prompt ("rapikan prompt ini") or hands over a one-line idea to sharpen before work starts.
 ---
 
 # Prompt Enhancer
