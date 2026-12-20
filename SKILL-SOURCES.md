@@ -72,6 +72,16 @@ Update against [cec41a2](https://github.com/jonatansetiabayupermana01-eng/knowle
 | [design/extract-design-md](design/skills/extract-design-md/SKILL.md) | adapted | [Stitch · extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md) (Apache-2.0) |
 | [productivity/prompt-enhancer](productivity/skills/prompt-enhancer/SKILL.md) | original | Owner’s own text. The approach follows Stitch enhance-prompt; no text was copied |
 
+## External marketplace entries
+
+Listed in the marketplace, installed from the source repository at the pinned commit, not copied here.
+
+| Entry | Source | License |
+|---|---|---|
+| financial-advisors | [anthropics/claude-for-financial-advisors @ 0ceaf1f](https://github.com/anthropics/claude-for-financial-advisors/tree/0ceaf1ff51be94415f5e0a8ccae81b5eb20e55b7) | Apache-2.0 |
+| impeccable | [pbakaus/impeccable @ 46fe6de](https://github.com/pbakaus/impeccable/tree/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/plugin) | Apache-2.0 |
+| taste-skill | [Leonxlnx/taste-skill @ bada7b7](https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb) | MIT |
+
 ## Deferred upstream candidates
 
 These candidates require automation, host-specific tooling, external publication or further review. No orchestration runtime is bundled.

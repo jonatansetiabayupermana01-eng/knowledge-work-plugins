@@ -87,3 +87,11 @@ SOFTWARE.
 ## google-labs-code/stitch-skills
 
 The design extract-design-md skill is modified from [Stitch extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md), licensed under the Apache License 2.0. The full license text ships with the skill in `design/skills/extract-design-md/LICENSE`. The upstream repository has no NOTICE file. Stitch-specific tool names, output paths and hand-off steps were made tool-neutral; the SKILL.md header records this change.
+
+## External marketplace entries
+
+These plugins are listed in the marketplace and installed from their own repositories at the pinned commit. No files are copied into this fork, so their licenses, notices and asset credits ship with them.
+
+- `financial-advisors`: [anthropics/claude-for-financial-advisors](https://github.com/anthropics/claude-for-financial-advisors/tree/0ceaf1ff51be94415f5e0a8ccae81b5eb20e55b7), Apache-2.0. Listed under this name because `claude-` names are reserved outside Anthropic's own marketplace.
+- `impeccable`: [pbakaus/impeccable](https://github.com/pbakaus/impeccable/tree/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/plugin), Apache-2.0. Its NOTICE.md credits ehmo's platform-design-skills (MIT) and fonts and consent rules used by its browser extension.
+- `taste-skill`: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb), MIT, copyright 2026 Leonxlnx. Example photos carry their own licenses, listed in the repository's credits files.
