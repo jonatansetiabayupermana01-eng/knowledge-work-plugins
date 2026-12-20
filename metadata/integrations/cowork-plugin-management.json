@@ -1,0 +1,15 @@
+{
+  "cowork-plugin-management/retro": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/engineering/retro/SKILL.md"
+    }
+  },
+  "cowork-plugin-management/writing-for-agents": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
+      "SKILL-MECHANICS.md": "mattpocock/skills/skills/productivity/writing-for-agents/SKILL-MECHANICS.md"
+    }
+  }
+}

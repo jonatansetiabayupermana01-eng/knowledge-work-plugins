@@ -1,0 +1,21 @@
+diff --git a/engineering/skills/benchmark/SKILL.md b/engineering/skills/benchmark/SKILL.md
+index 3020088b5932d0db9275e19c7c0047c92abf84d3..a169574454a8466fba40793fffba3fa2b5039f80 100644
+--- a/engineering/skills/benchmark/SKILL.md
++++ b/engineering/skills/benchmark/SKILL.md
+@@ -1,13 +1,12 @@
+ ---
+ name: benchmark
+-description: Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency percentiles, and build/test feedback times, with before/after comparison stored in git-tracked .ecc/benchmarks JSON. Use when checking page speed, responding to 'it feels slow' reports, verifying launch performance targets, or comparing stack alternatives.
+-license: MIT
+-metadata:
+-  origin: ECC
++description: Measure web page performance, HTTP latency or build and test duration before and after a change. Use for "did this change slow down the page?" or "compare cold and warm builds". Return timings and a reproducible comparison. Excludes agent and model evaluation.
+ ---
+ 
+ # Benchmark — Performance Baseline & Regression Detection
+ 
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++
+ ## When to Use
+ 
+ - Before and after a PR to measure performance impact

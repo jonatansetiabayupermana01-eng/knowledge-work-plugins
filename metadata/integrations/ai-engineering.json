@@ -1,0 +1,20 @@
+{
+  "ai-engineering/agent-architecture-audit": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md"
+    }
+  },
+  "ai-engineering/agent-eval": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/agent-eval/SKILL.md"
+    }
+  },
+  "ai-engineering/eval-harness": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/eval-harness/SKILL.md"
+    }
+  }
+}

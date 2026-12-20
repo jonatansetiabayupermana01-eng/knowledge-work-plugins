@@ -1,0 +1,21 @@
+diff --git a/ai-engineering/skills/eval-harness/SKILL.md b/ai-engineering/skills/eval-harness/SKILL.md
+index 133193446a3116e96648081aabcf4f2ea863b0e0..0196fe1194de7dac135b700a1296b0c54b83def1 100644
+--- a/ai-engineering/skills/eval-harness/SKILL.md
++++ b/ai-engineering/skills/eval-harness/SKILL.md
+@@ -1,13 +1,12 @@
+ ---
+ name: eval-harness
+-description: Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, grade with code-based, model-based, rule, or human graders, and track pass@k and pass^k reliability. Use when defining pass/fail criteria for agent tasks, measuring agent reliability, building regression suites for prompt or agent changes, or benchmarking across model versions.
+-metadata:
+-  origin: ECC
+-tools: Read, Write, Edit, Bash, Grep, Glob
++description: Design evaluation cases, graders and acceptance criteria for LLM features, prompts or skills. Use for new capabilities, regression suites and reliability questions. For results already collected, use agent-eval.
+ ---
+ 
+ # Eval Harness Skill
+ 
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++
+ A formal evaluation framework for Claude Code sessions, implementing eval-driven development (EDD) principles.
+ 
+ ## When to Activate

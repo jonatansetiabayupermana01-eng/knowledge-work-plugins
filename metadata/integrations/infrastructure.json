@@ -1,0 +1,20 @@
+{
+  "infrastructure/docker-patterns": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/docker-patterns/SKILL.md"
+    }
+  },
+  "infrastructure/network-config-validation": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/network-config-validation/SKILL.md"
+    }
+  },
+  "infrastructure/network-interface-health": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/network-interface-health/SKILL.md"
+    }
+  }
+}

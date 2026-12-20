@@ -1,0 +1,15 @@
+{
+  "multimedia/blender-motion-state-inspection": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md"
+    }
+  },
+  "multimedia/manim-video": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/manim-video/SKILL.md",
+      "assets/network_graph_scene.py": "affaan-m/ECC/skills/manim-video/assets/network_graph_scene.py"
+    }
+  }
+}

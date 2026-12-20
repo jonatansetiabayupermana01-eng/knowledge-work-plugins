@@ -1,0 +1,20 @@
+diff --git a/infrastructure/skills/network-interface-health/SKILL.md b/infrastructure/skills/network-interface-health/SKILL.md
+index a4f41113a93f4b83bcbdb939c2aa78528a95366f..f0ae960f16b949406adf3a66d84cef9a2b297a4c 100644
+--- a/infrastructure/skills/network-interface-health/SKILL.md
++++ b/infrastructure/skills/network-interface-health/SKILL.md
+@@ -1,12 +1,12 @@
+ ---
+ name: network-interface-health
+-description: Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and Linux hosts. Use when an interface shows errors, drops, CRCs, flapping, or a duplex or speed mismatch.
+-metadata:
+-  origin: community
++description: Interpret Ethernet port and host interface counters for drops, CRC errors, speed or duplex mismatches, link flaps and unexpected throughput limits.
+ ---
+ 
+ # Network Interface Health
+ 
++Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++
+ Use this skill when a network symptom might be caused by a physical link, switch
+ port, cable, transceiver, duplex setting, or congested interface.
+ 

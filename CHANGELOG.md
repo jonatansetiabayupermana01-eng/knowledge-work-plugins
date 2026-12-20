@@ -23,6 +23,7 @@ Existing plugin directories and skill IDs remain intact. The marketplace ID is `
 - The marketplace is renamed `work-plugins`, because Claude Code reserves `knowledge-work-plugins` for Anthropic. Anthropic's financial advisors plugin is listed as `financial-advisors`. See [maintenance](MAINTENANCE.md) for moving an existing install.
 - Design adds `extract-design-md` (from Google Stitch, Apache-2.0) and Productivity adds `prompt-enhancer`. The registry now holds 93 skills.
 - Impeccable and Taste Skill are listed as external entries pinned to a commit.
+- Fifteen ECC and Matt skills switch to the upstream SKILL.md text, keeping the fork's name and description. The fork's earlier guide for each is kept in `knowledge-base/local-rules.md` and takes precedence where the two differ. Descriptions stay at 4,495 tokens; the SKILL.md total rises from 112,763 to 139,129. See [maintenance](MAINTENANCE.md).
 - Engineering `testing-strategy` pins ECC `verification-loop` at 794513a and separates cached test results from fresh runs. Staged maintenance patch 18, which carried the same update, is dropped.
 - Synced with Anthropic up to cda82fc. Seven Data guides now keep optional detail in `knowledge-base/` (maintenance pilot; the folder was first named `extensions/`).
 
