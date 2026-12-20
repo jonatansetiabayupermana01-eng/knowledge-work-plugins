@@ -40,6 +40,8 @@ For a verification request, identify the base revision and inspect the proposed 
 
 Record the command, revision or working state, result and any skipped cases. When a check fails, isolate the first relevant failure. After a fix, repeat the failed check and any dependent checks. A missing tool, an empty test selection or an unavailable service leaves verification incomplete. Report required checks that failed or remain blocked. Track any target-environment test separately with its own evidence.
 
+Separate cached results from tests executed now. Report both counts when available. A cached failure stays unresolved until a fresh run of the affected suite passes. A cache hit cannot confirm current external service behavior. If the intended suite did not run, report the gap and use the project’s standard check within the approved scope.
+
 ## Output
 
 For planning, give the behaviors, test types, coverage targets, examples and gaps. For verification, return the check results, unresolved risks and next action.

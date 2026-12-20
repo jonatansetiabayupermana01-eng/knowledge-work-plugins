@@ -661,12 +661,12 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/tdd/SKILL.md",
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/tdd-workflow/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/verification-loop/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/794513ac4b188d2bca645a9e44e258c89c8ba92e/skills/verification-loop/SKILL.md"
       ],
-      "sha256": "39c8561053a1ef1344a7535f249dddc4a5eea2cd44a592d458b0f132e79f06ea",
+      "sha256": "f481bb6d55cbf9c40f06fdd175b9049431c716540ef850a17b40c2a37ea892c8",
       "base_sha256": "5c5e95830754bbdd838213fa05fc8f07523f591fd558fd3c86031ffd479f7a9e",
       "files": {
-        "SKILL.md": "39c8561053a1ef1344a7535f249dddc4a5eea2cd44a592d458b0f132e79f06ea"
+        "SKILL.md": "f481bb6d55cbf9c40f06fdd175b9049431c716540ef850a17b40c2a37ea892c8"
       }
     },
     {

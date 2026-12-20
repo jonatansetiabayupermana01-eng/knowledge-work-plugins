@@ -25,7 +25,7 @@
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 112697,
+  "guide_tokens": 112763,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -1997,25 +1997,25 @@
       "invocation": "auto",
       "description_chars": 187,
       "primary_diff": {
-        "added": 14,
+        "added": 16,
         "removed": 2,
         "old_bytes": 1279,
-        "new_bytes": 2764
+        "new_bytes": 3109
       },
       "changes": {
         "SKILL.md": {
           "against": "anthropics/knowledge-work-plugins/engineering/skills/testing-strategy/SKILL.md",
-          "added": 14,
+          "added": 16,
           "removed": 2,
           "old_bytes": 1279,
-          "new_bytes": 2764
+          "new_bytes": 3109
         }
       },
       "dependencies": [],
       "scripts": [],
       "sync": "review",
       "description_tokens": 38,
-      "guide_tokens": 574
+      "guide_tokens": 640
     },
     {
       "skill": "enterprise-search/digest",
