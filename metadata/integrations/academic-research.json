@@ -1,0 +1,8 @@
+{
+  "academic-research/scholar-evaluation": {
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md"
+    },
+    "mode": "patch"
+  }
+}

@@ -50,9 +50,14 @@ class Build(unittest.TestCase):
             'data-visualization': ['unknown currency prefix empty', 'dated exchange rate'],
             'create-viz': ['Block stale downloads', 'omit unknown currency prefixes'],
             'analyze': ['Avoid causal claims', 'growth from zero is undefined'],
-            'pytorch-patterns': ['finite gradients', 'logits directly'],
+            'pytorch-patterns': ['finite gradients', 'logits directly', 'loss denominator'],
             'structured-text-extraction': ['redacted excerpts', 'Review ambiguous records'],
         }.items():
             body = (ROOT/'data'/'skills'/name/'SKILL.md').read_text().split('---', 2)[2]
+            if name in ('pytorch-patterns','structured-text-extraction'):
+                path = ROOT/'data'/'skills'/name/'knowledge-base/local-rules.md'
+                self.assertIn('](knowledge-base/local-rules.md)', body)
+                self.assertTrue(path.is_file())
+                body += '\n' + path.read_text().split('---', 2)[-1]
             for term in terms:
                 self.assertIn(term, body, name)

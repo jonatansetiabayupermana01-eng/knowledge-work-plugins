@@ -1,0 +1,18 @@
+diff --git a/engineering/skills/database-migrations/SKILL.md b/engineering/skills/database-migrations/SKILL.md
+index 1558783dcc660799aef54199aebf34f781de612d..3e138c791458e86c220dfe8539b4c2eee64eafc1 100644
+--- a/engineering/skills/database-migrations/SKILL.md
++++ b/engineering/skills/database-migrations/SKILL.md
+@@ -1,10 +1,10 @@
+ ---
+ name: database-migrations
+-description: "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and per-tool workflows for PostgreSQL, Prisma, Drizzle, Kysely, Django, and golang-migrate. Use when writing a schema or data migration, adding a column or index to a large table, planning a rollback, or preparing a zero-downtime deploy."
+-metadata:
+-  origin: ECC
++description: Plan or implement database schema changes, data backfills and index rollouts. Use for "rename this column without downtime" or "resume an interrupted backfill". Include mixed-version compatibility, lock risks, recovery and verification.
+ ---
+ 
++Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++
+ # Database Migration Patterns
+ 
+ Safe, reversible database schema changes for production systems.

@@ -1,0 +1,18 @@
+diff --git a/data/skills/pytorch-patterns/SKILL.md b/data/skills/pytorch-patterns/SKILL.md
+index 068225c16284e92130f46b1f411319a04f7188a0..09576518f043c244dbb56e924a08bbe69f2eb272 100644
+--- a/data/skills/pytorch-patterns/SKILL.md
++++ b/data/skills/pytorch-patterns/SKILL.md
+@@ -1,10 +1,10 @@
+ ---
+ name: pytorch-patterns
+-description: PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, and data loading. Use when writing or reviewing PyTorch training loops, model architectures, or data loading, or when a run will not reproduce.
+-metadata:
+-  origin: ECC
++description: Implement or debug PyTorch modules, tensor shapes, datasets, training loops, evaluation mode and checkpoints. Use for explicit PyTorch work or existing torch code. Leave general tabular baselines to machine-learning and independent performance audits to validate-model.
+ ---
+ 
++Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions. For validation, weight each mean loss by its actual denominator, including partial batches.
++
+ # PyTorch Development Patterns
+ 
+ Idiomatic PyTorch patterns and best practices for building robust, efficient, and reproducible deep learning applications.

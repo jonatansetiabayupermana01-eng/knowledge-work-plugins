@@ -1,0 +1,170 @@
+{
+  "engineering/skills/api-design/SKILL.md": {
+    "90e2f722c06db89314e04a61cab5f617446dfb34f62788ad962c050a977ae83e": {
+      "language": "json",
+      "source": "affaan-m/ECC/skills/api-design/SKILL.md",
+      "parser": "pagination-template",
+      "reason": "The example marks an omitted array with an ellipsis. Substitute an empty array for JSON parsing."
+    }
+  },
+  "engineering/skills/database-migrations/SKILL.md": {
+    "81cf7e131dbaa4fa2678c1c7d13b277b33dee64316cea9a73aa3e21ec4b4d667": {
+      "language": "sql",
+      "source": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "parser": "postgres",
+      "reason": "This PostgreSQL example requires its own schema or dialect. Parse syntax without running the SQL."
+    },
+    "3f6129f3c91142cc912d81ea3f1e266351f39034f12c3e9088e2d86ff7945858": {
+      "language": "sql",
+      "source": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "parser": "postgres",
+      "reason": "This PostgreSQL example requires its own schema or dialect. Parse syntax without running the SQL."
+    },
+    "e005af8381f0c53badea48eae5fa115941bd538493fbd0b85a1c30873dc9bac7": {
+      "language": "sql",
+      "source": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "parser": "postgres",
+      "reason": "This PostgreSQL example requires its own schema or dialect. Parse syntax without running the SQL."
+    },
+    "8d6c3f26f1ba031c4e308835bcee649ff9b04bbe842b6a3fd20a7d25defd7621": {
+      "language": "sql",
+      "source": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "parser": "postgres",
+      "reason": "This PostgreSQL example requires its own schema or dialect. Parse syntax without running the SQL."
+    },
+    "63523e2d453dce00e2a88eb32f31c477c8a0af1fb48d59e0a4922a93d8fa9a49": {
+      "language": "sql",
+      "source": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "parser": "postgres",
+      "reason": "This PostgreSQL example requires its own schema or dialect. Parse syntax without running the SQL."
+    },
+    "875322a12a0ce91a5ddad1b61b5c33cbdcde1308500e89a1bb295dea4bb28af2": {
+      "language": "sql",
+      "source": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "parser": "postgres",
+      "reason": "This PostgreSQL example requires its own schema or dialect. Parse syntax without running the SQL."
+    },
+    "53812b968776caa3ff8ca2a2c6480ed7409c789866dae0354995cd33fa2d158e": {
+      "language": "sql",
+      "source": "affaan-m/ECC/skills/database-migrations/SKILL.md",
+      "parser": "postgres",
+      "reason": "This PostgreSQL example requires its own schema or dialect. Parse syntax without running the SQL."
+    }
+  },
+  "engineering/skills/prototype/UI.md": {
+    "7f4bbb3b90aa1e1cd388feb20e0a52f86749f168c7addd0fa597711134a8c015": {
+      "language": "tsx",
+      "source": "mattpocock/skills/skills/engineering/prototype/UI.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    }
+  },
+  "infrastructure/skills/deployment-patterns/SKILL.md": {
+    "2ae0875842e50e5d30e1fc3e39791babaf96a4f9226d2ea1e43376117f2ab414": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/deployment-patterns/SKILL.md",
+      "parser": "command-template",
+      "reason": "Angle-bracket command parameters require substitution before bash -n. No commands run."
+    }
+  },
+  "infrastructure/skills/kubernetes-patterns/references/kubectl-debugging.md": {
+    "58d2394c1b4e30eb2ca70b54646444705393d3723717fd85add3ae850a5da205": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/kubernetes-patterns/references/kubectl-debugging.md",
+      "parser": "command-template",
+      "reason": "Angle-bracket command parameters require substitution before bash -n. No commands run."
+    },
+    "d193d28ca50c58e884b0fbe20f0592cad9861f36a06139eff194c573becaaf8c": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/kubernetes-patterns/references/kubectl-debugging.md",
+      "parser": "command-template",
+      "reason": "Angle-bracket command parameters require substitution before bash -n. No commands run."
+    }
+  },
+  "infrastructure/skills/terraform-patterns/SKILL.md": {
+    "0dfd9543337d0b00d246e433ed64b4613e4d0f1e614e73eee58d62f9daa2c7ef": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "d1bc65c3f1b15ecba6ba539419f3b004116df9270e01e02a5d1b2312159007e5": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "f2709b7c3ba9e0ed581ea89ed9218b37890b32424660e6c6ce2f6332cf52c60a": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "63111162d5440e59bf33df2f35e113845624937ba5bbd0a30f9a9e9ad59dac05": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "6a474871a20a3c15446df9902713309225b25821f14563130b9db6ae58eee6f4": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "97096586c18cb182c10964c36f0799eeb035a171deeb36f92467112713e2a124": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "ccb590fdbfa0142e8251767d97ba0b8099be79a914233a4cc195d872d625b8d6": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "8bcfae209d29a1db22c0817106bf68ac7264e289005b7a337f1260e58b5c4ca5": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "be97c60d0e48fbd6c39789b6d580fed9c00c79e604c7a245e7e52e8bcda90297": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "410ae8a520fff0b0ee5a60a4baf2d5d3e908d2750e675674684aa8dc5d72d492": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "4e08ed92f048a4450fa48431ab0f81a6146ab3a5066760578fb77cbb041425cc": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "eadd921b2b4caa8e92d038375fea6ae772716c7c93dbf3372c09646fa0628613": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "6a5cb3d50d1311a484baa7621bb5859bf8f9939710b385667d2388ce250c01b5": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    },
+    "ada080de76e09aef311cdc17b3e9920795d089af6b9d585548a45a68e42fc477": {
+      "language": "hcl",
+      "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
+      "parser": "terraform",
+      "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    }
+  }
+}

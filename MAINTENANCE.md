@@ -12,9 +12,13 @@ Local knowledge added on top of an upstream skill lives in `knowledge-base/` ins
 
 ## Upstream skills with local rules
 
-Since 2026-12-20, 15 ECC and Matt skills use the upstream SKILL.md: agent-architecture-audit, agent-eval, eval-harness, retro, writing-for-agents, recsys-pipeline-architect, benchmark, python-testing, docker-patterns, network-config-validation, network-interface-health, blender-motion-state-inspection, manim-video, agent-security-hardening and mcp-dependency-review. Each SKILL.md is managed in `metadata/integrations/<plugin>.json`: the patch in `patches/` only swaps in the fork's name and description and adds one pointer line to `knowledge-base/local-rules.md`. That file keeps the fork's earlier guide and takes precedence where it differs from the upstream text, so the pointer line is the correction this section allows. Companion files linked by the upstream text (`writing-for-agents/SKILL-MECHANICS.md`, `manim-video/assets/network_graph_scene.py`) are managed copies. To update one of these skills, move the pin in the lock, run `build.py --fetch --restore` and check that the patch still applies.
+34 of the 36 single-source ECC and Matt guides use pinned upstream text with the local header and a priority instruction for `knowledge-base/local-rules.md`. They are marked extended in the registry. The [lock](metadata/upstream-lock.json) records exact revisions and companion file hashes. The [source map](SKILL-SOURCES.md) lists every guide. The local body and its examples remain inside each skill. Relative links are rebased where needed. Keep the built files and unified diffs in Git. Never replace an entire plugin or copy upstream files into knowledge-base. Check the merged result with the audit, verifier and behavioral tests after a revision change.
 
-The other 21 ECC and Matt skills with one source stay as fork rewrites until their tests and links are fixed: pytorch-patterns, contract-first and mcp-server-patterns fail unit tests with the upstream text; skill-stocktake, structured-text-extraction, frontend-design-direction, api-design, database-migrations, prototype, wayfinder, decision-interview, handoff, planning, teach, to-questionnaire, scholar-evaluation, deployment-patterns, kubernetes-patterns, terraform-patterns, remotion-video-creation and video-editing need linked files, verifier exceptions or local headers first.
+frontend-design-direction and remotion-video-creation stay as fork rewrites for now. In the A/B test for drafts 15 to 17 the upstream version lost to the fork on these two (one critical failure on frontend-design-direction). Switch them only after a new test shows the upstream version at least matches the fork.
+
+The shared MCP routing guide lives at `engineering/docs/capability-surface-selection.md`. The build checks its locked digest and can restore it. Both local Data references remain pinned copies of the full upstream documents so existing links keep working.
+
+Review each pinned example exception in `metadata/example-exceptions.json`. An entry must match a managed source file, language, location and exact block digest. Recheck the reason when any block changes. Local examples are always checked.
 
 ## Data pilot
 
@@ -25,10 +29,10 @@ The other 21 ECC and Matt skills with one source stay as fork rewrites until the
 | data-visualization | Anthropic | Chart exceptions, accessible labels, storytelling, plotting recipes and PDF verification |
 | machine-learning | ECC mle-workflow as the complete engineering reference | Local entry point based on the fork, training boundaries, model choices, splits and comparison script |
 | validate-model | Fork guide plus selected ECC audit concepts | Independent evidence review, test reuse, serving parity and replay |
-| pytorch-patterns | ECC reference | Local tensor and loss contracts, CPU check and routing |
-| structured-text-extraction | ECC reference | Local privacy, schema checks and order parser |
+| pytorch-patterns | ECC body and reference | Local tensor and loss contracts, CPU check and routing |
+| structured-text-extraction | ECC body and reference | Local privacy, schema checks and order parser |
 
-The full ECC documents are available on demand. Use the local entry point first. Its required constraints apply even if no knowledge-base file is loaded. In particular, keep final test data out of tuning. The comparison base for machine-learning is the original fork entry point. The source of the engineering workflow is ECC. This distinction keeps ECC changes out of the local routing patch. The three reference copies retain ECC's original text. Treat their example commands as illustrative.
+Machine-learning keeps its local entry point and loads the engineering reference on demand. The other two ECC Data guides incorporate the pinned body directly. Use the local rules first. Its required constraints apply even if no knowledge-base file is loaded. In particular, keep final test data out of tuning. The comparison base for machine-learning is the original fork entry point. The source of the engineering workflow is ECC. This distinction keeps ECC changes out of the local routing patch. The three reference copies retain ECC's original text. Treat their example commands as illustrative.
 
 ## Reproduce
 

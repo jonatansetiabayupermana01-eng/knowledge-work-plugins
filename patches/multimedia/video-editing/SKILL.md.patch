@@ -1,0 +1,18 @@
+diff --git a/multimedia/skills/video-editing/SKILL.md b/multimedia/skills/video-editing/SKILL.md
+index 524f075989aff50a74ca3b3159b6a9200eee82fa..51e1bc41b90462c4d9deca4696fecbbfd3b89213 100644
+--- a/multimedia/skills/video-editing/SKILL.md
++++ b/multimedia/skills/video-editing/SKILL.md
+@@ -1,10 +1,10 @@
+ ---
+ name: video-editing
+-description: AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build video content.
+-metadata:
+-  origin: ECC
++description: Edit existing footage, trim takes, combine clips, synchronize sound, add captions or reframe an interview or demo. Use when the main deliverable is an edit of source footage or a timecoded cut list.
+ ---
+ 
++Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++
+ # Video Editing
+ 
+ AI-assisted editing for real footage. Not generation from prompts. Editing existing video fast.
