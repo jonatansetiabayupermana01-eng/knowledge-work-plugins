@@ -58,9 +58,12 @@ for line in open(jsonl, encoding="utf-8"):
         continue
     if e.get("type") == "system" and e.get("subtype") == "init":
         model = e.get("model", "?")
-        loaded = "yes" if skill in e.get("skills", []) else "no"
+        # A skill with `user-invocable: false` is missing from "skills", so a loaded plugin counts too.
+        plugin = skill.split(":")[0]
+        loaded = "yes" if skill in e.get("skills", []) or any(
+            p.get("name") == plugin for p in e.get("plugins", [])) else "no"
         errors = [x.get("message", "") for x in e.get("plugin_errors", [])
-                  if x.get("plugin", "").split("@")[0] == skill.split(":")[0]]
+                  if x.get("plugin", "") == plugin + "@inline"]
     elif e.get("type") == "assistant":
         for c in e["message"]["content"]:
             if c.get("type") == "tool_use" and c.get("name") == "Skill" \
