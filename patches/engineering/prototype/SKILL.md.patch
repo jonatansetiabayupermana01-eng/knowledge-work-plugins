@@ -1,15 +1,19 @@
 diff --git a/engineering/skills/prototype/SKILL.md b/engineering/skills/prototype/SKILL.md
-index ef68f24204c3062ddf76c6450f7fa0713854f77d..f89eab7e793fd8e89b3e35ea2fbbd2d1ce734350 100644
+index ef68f24204c3062ddf76c6450f7fa0713854f77d..565bb3580470de2b07fddc70d77ce6d500357d2e 100644
 --- a/engineering/skills/prototype/SKILL.md
 +++ b/engineering/skills/prototype/SKILL.md
-@@ -1,8 +1,10 @@
+@@ -1,8 +1,14 @@
  ---
  name: prototype
 -description: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.
 +description: Build a disposable interactive experiment to answer a specific question about business logic, state transitions or a UI layout. Use for "let me try this flow" or "compare these layouts" before committing to production code. Deliver a runnable demo and a scenario to try.
  ---
  
-+Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions. No external writes or commits without an explicit request.
++Read [knowledge-base/limits.md](knowledge-base/limits.md) when choosing a prototype's data or keeping a finished prototype, before any commit, branch or outside write.
++
++Read [knowledge-base/order-walkthrough.md](knowledge-base/order-walkthrough.md) when prototyping order, payment or cancellation states.
++
++Read [knowledge-base/ui-checks.md](knowledge-base/ui-checks.md) when building or comparing UI variants.
 +
  # Prototype
  

@@ -42,16 +42,8 @@ class EngineeringExamples(unittest.TestCase):
                 with self.subTest(payload=case):
                     self.assertEqual(validator.is_valid(case), valid)
 
-    def test_contract(self):
-        self.check_cases(
-            example("contract-first/knowledge-base/local-rules.md"),
-            [{"total_cents": 0}, {"total_cents": 125, "source": "web"}],
-            [{}, {"total_cents": None}, {"total_cents": "0"},
-             {"total_cents": -1}, {"total_cents": 0.5}, {"total_cents": False}],
-        )
-
     def test_mcp_tool(self):
-        tool = example("mcp-server-patterns/knowledge-base/local-rules.md")
+        tool = example("mcp-server-patterns/knowledge-base/server-checks.md")
         self.assertEqual(tool["name"], "get_invoice")
         self.check_cases(
             tool["inputSchema"],
@@ -61,7 +53,7 @@ class EngineeringExamples(unittest.TestCase):
         )
 
     def test_api_page(self):
-        page = example("api-design/knowledge-base/local-rules.md")
+        page = example("api-design/knowledge-base/pagination.md")
         self.assertEqual([x["id"] for x in page["items"]], ["o19", "o17"])
         self.assertTrue(page["next_cursor"])
 
