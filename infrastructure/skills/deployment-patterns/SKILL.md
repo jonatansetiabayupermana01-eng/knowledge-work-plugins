@@ -3,8 +3,6 @@ name: deployment-patterns
 description: Design a deployment strategy, CI/CD promotion flow or recovery plan for a service release. Use for choosing how to deliver a change. Leave a routine pre-release checklist to the existing deploy-checklist skill when available.
 ---
 
-Read [knowledge-base/release-plan.md](knowledge-base/release-plan.md) when planning release stages, promotion limits or rollback for a change that touches shared state.
-
 # Deployment Patterns
 
 Production deployment workflows and CI/CD best practices.

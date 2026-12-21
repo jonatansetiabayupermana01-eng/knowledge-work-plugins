@@ -5,8 +5,6 @@ description: Review permission boundaries for AI applications that consume untru
 
 # Agent Security Hardening
 
-Read [knowledge-base/injection-fixture.md](knowledge-base/injection-fixture.md) when proving a tool or tenant boundary, or when reviewing without a live system.
-
 Harden the boundaries where an agent turns untrusted data into filesystem, network, memory, or tool actions. Produce concrete controls and tests for the framework being reviewed; a checklist without enforcement evidence is incomplete.
 
 ## Important

@@ -1,8 +1,8 @@
 diff --git a/multimedia/skills/blender-motion-state-inspection/SKILL.md b/multimedia/skills/blender-motion-state-inspection/SKILL.md
-index 433396dc9460e432ad24702ff5eb68cdfc8ceff8..0248113bfa1f35319887fdc46714c1147b85380d 100644
+index 433396dc9460e432ad24702ff5eb68cdfc8ceff8..e557ea132921ddd47dd512900c677f6b5e97ce9b 100644
 --- a/multimedia/skills/blender-motion-state-inspection/SKILL.md
 +++ b/multimedia/skills/blender-motion-state-inspection/SKILL.md
-@@ -1,13 +1,14 @@
+@@ -1,9 +1,6 @@
  ---
  name: blender-motion-state-inspection
 -description: Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.
@@ -13,11 +13,3 @@ index 433396dc9460e432ad24702ff5eb68cdfc8ceff8..0248113bfa1f35319887fdc46714c114
  ---
  
  # Blender Motion State Inspection
- 
-+Read [knowledge-base/file-safety.md](knowledge-base/file-safety.md) when opening a .blend file, or when only images are available.
-+
-+Read [knowledge-base/contact-measurement.md](knowledge-base/contact-measurement.md) when checking foot contact, sliding or ground penetration.
-+
- ## When to Use
- 
- - A Blender character looks twisted, mirrored, flattened, offset, or foot-sliding in an animation.

@@ -1,8 +1,8 @@
 diff --git a/productivity/skills/decision-interview/SKILL.md b/productivity/skills/decision-interview/SKILL.md
-index bfbc297f16d840487f8682b91d40cd8004b1f8ce..4327b2ad0f39fc68190f3d704ed627b4f932a316 100644
+index bfbc297f16d840487f8682b91d40cd8004b1f8ce..8be318595fff7d055fb130fb3162b29e6081a809 100644
 --- a/productivity/skills/decision-interview/SKILL.md
 +++ b/productivity/skills/decision-interview/SKILL.md
-@@ -1,8 +1,12 @@
+@@ -1,8 +1,10 @@
  ---
 -name: grilling
 -description: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.
@@ -11,8 +11,6 @@ index bfbc297f16d840487f8682b91d40cd8004b1f8ce..4327b2ad0f39fc68190f3d704ed627b4
  ---
  
 +Ask one question at a time.
-+
-+Read [knowledge-base/closing-check.md](knowledge-base/closing-check.md) when the decision is nearly settled and the closing summary is next.
 +
  Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
  

@@ -1,0 +1,29 @@
+{
+  "description": "Add each skill's knowledge-base rules and my-reference index when that skill runs (skill-knowledge-base hook).",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/inject_rules.py\" --skills-root \"${CLAUDE_PLUGIN_ROOT}/skills\" --plugin-name cowork-plugin-management",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptExpansion": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/inject_rules.py\" --skills-root \"${CLAUDE_PLUGIN_ROOT}/skills\" --plugin-name cowork-plugin-management",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

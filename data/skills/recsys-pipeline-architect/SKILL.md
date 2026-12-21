@@ -5,10 +5,6 @@ description: Design or implement a top-K recommendation pipeline, feed or rerank
 
 # recsys-pipeline-architect
 
-Read [knowledge-base/selection-rules.md](knowledge-base/selection-rules.md) when designing eligibility, scoring or the final top-K selection.
-
-Read [knowledge-base/replay-and-eval.md](knowledge-base/replay-and-eval.md) when logging served items, replaying requests or measuring pipeline quality.
-
 A spec-and-scaffold skill for building composable recommendation, ranking, and feed pipelines. It encodes the **six-stage pattern** — Source → Hydrator → Filter → Scorer → Selector → SideEffect — popularized by xAI's open-sourced [For You algorithm](https://github.com/xai-org/x-algorithm) (Apache 2.0). This skill is an independent reimplementation of the pattern (MIT) — no code copied from the original.
 
 Upstream: <https://github.com/mturac/recsys-pipeline-architect>

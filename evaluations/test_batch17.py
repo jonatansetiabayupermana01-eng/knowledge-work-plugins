@@ -16,7 +16,7 @@ class Fragments(unittest.TestCase):
             entry=next(r for r in reg['skills'] if r['skill']=='engineering/api-design')
             for name,mutate,marker in [
                 ('SKILL.md',lambda t:t.replace('"data": [...],','"data": [what],'),'JSONDecodeError'),
-                ('knowledge-base/pagination.md',lambda t:t+'\n```python\nif :\n```\n','SyntaxError'),
+                ('knowledge-base/my-reference/pagination.md',lambda t:t+'\n```python\nif :\n```\n','SyntaxError'),
                 ('SKILL.md',lambda t:t+'\n[link](missing-test.md)\n','missing-test.md'),
                 ('SKILL.md',lambda t:t.replace('"data": [...],','"data": [],'),'Stale fragment exception'),
             ]:
@@ -39,7 +39,7 @@ class Fragments(unittest.TestCase):
                         target.write_text(orig)
     def test_prototype_boundaries(self):
         folder=Path(__file__).resolve().parents[1]/'engineering/skills/prototype'
-        rules=(folder/'SKILL.md').read_text()+(folder/'knowledge-base/order-walkthrough.md').read_text()
+        rules=(folder/'SKILL.md').read_text()+(folder/'knowledge-base/my-reference/order-walkthrough.md').read_text()
         for phrase in ['external writes','Pay → Cancel','Pay → Dispatch → Cancel','Cancel → Cancel']:
             self.assertIn(phrase,rules)
         for name in ['UI.md','LOGIC.md']:

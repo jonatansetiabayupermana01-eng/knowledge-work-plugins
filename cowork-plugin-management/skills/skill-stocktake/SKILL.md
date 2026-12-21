@@ -6,8 +6,6 @@ disable-model-invocation: true
 
 Inspect only the supplied file list, avoiding global settings and personal logs.
 
-Read [knowledge-base/plugin-scan.md](knowledge-base/plugin-scan.md) when choosing which skills to review, running the quick scan, or judging a skill.
-
 # skill-stocktake
 
 Slash command (`/skill-stocktake`) that audits all Claude skills and commands using a quality checklist + AI holistic judgment. Supports two modes: Quick Scan for recently changed skills, and Full Stocktake for a complete review.

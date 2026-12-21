@@ -3,8 +3,6 @@ name: scholar-evaluation
 description: Appraise the validity of claims in supplied papers, research proposals or thesis chapters using a common rubric. Check methods, reproducibility, inference and citation support. Evaluate the work itself.
 ---
 
-Read [knowledge-base/claim-checks.md](knowledge-base/claim-checks.md) when judging whether the evidence supports a claim, or when the train and test split may share entities.
-
 # Scholar Evaluation
 
 Use this skill to evaluate academic or scientific work with a repeatable rubric.

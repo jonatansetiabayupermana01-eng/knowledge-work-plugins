@@ -1,8 +1,8 @@
 diff --git a/multimedia/skills/manim-video/SKILL.md b/multimedia/skills/manim-video/SKILL.md
-index 2e2121a14b513634fa2fde71aba48f614408ad82..653e918c2bfe182b3c7cab9f0f073edeaa8a1a59 100644
+index 2e2121a14b513634fa2fde71aba48f614408ad82..447b230b00e737d15c52b6751d10cc4e82d7f168 100644
 --- a/multimedia/skills/manim-video/SKILL.md
 +++ b/multimedia/skills/manim-video/SKILL.md
-@@ -1,12 +1,12 @@
+@@ -1,8 +1,6 @@
  ---
  name: manim-video
 -description: Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed. Use when the user wants a clean animated explainer rather than a generic talking-head script.
@@ -12,9 +12,3 @@ index 2e2121a14b513634fa2fde71aba48f614408ad82..653e918c2bfe182b3c7cab9f0f073ede
  ---
  
  # Manim Video
- 
-+Read [knowledge-base/accuracy-checks.md](knowledge-base/accuracy-checks.md) when a scene shows formulas, data or measured values.
-+
- Use Manim for technical explainers where motion, structure, and clarity matter more than photorealism.
- 
- ## When to Activate

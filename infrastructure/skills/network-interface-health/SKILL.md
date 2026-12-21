@@ -5,8 +5,6 @@ description: Interpret Ethernet port and host interface counters for drops, CRC 
 
 # Network Interface Health
 
-Read [knowledge-base/counter-rates.md](knowledge-base/counter-rates.md) when comparing counter samples or claiming an error trend.
-
 Use this skill when a network symptom might be caused by a physical link, switch
 port, cable, transceiver, duplex setting, or congested interface.
 

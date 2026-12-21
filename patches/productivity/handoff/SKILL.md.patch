@@ -1,8 +1,8 @@
 diff --git a/productivity/skills/handoff/SKILL.md b/productivity/skills/handoff/SKILL.md
-index d71825f2bcfb10e2f60ef00866952c9d28213584..58495d6cf2198deb6ee27512e349f0d87111a4a6 100644
+index d71825f2bcfb10e2f60ef00866952c9d28213584..6d739218f64132e772e8379be7f2965aced7f1b2 100644
 --- a/productivity/skills/handoff/SKILL.md
 +++ b/productivity/skills/handoff/SKILL.md
-@@ -1,10 +1,12 @@
+@@ -1,10 +1,10 @@
  ---
  name: handoff
 -description: Compact the current conversation into a handoff document for another agent to pick up.
@@ -12,8 +12,6 @@ index d71825f2bcfb10e2f60ef00866952c9d28213584..58495d6cf2198deb6ee27512e349f0d8
  ---
  
 +Reply inline unless a file is requested.
-+
-+Read [knowledge-base/brief-contents.md](knowledge-base/brief-contents.md) when writing what was decided, done and still open.
 +
  Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace.
  

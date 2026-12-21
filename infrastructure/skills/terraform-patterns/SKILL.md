@@ -3,8 +3,6 @@ name: terraform-patterns
 description: Review Terraform or OpenTofu modules, backend boundaries, state drift, provider changes and planned resource replacements. Use when interpreting infrastructure-as-code changes before apply.
 ---
 
-Read [knowledge-base/plan-review.md](knowledge-base/plan-review.md) when reviewing a plan with replacements, moves or a state lock.
-
 # Terraform Patterns
 
 Production-grade Terraform (and OpenTofu) patterns for writing infrastructure code that is reviewable, repeatable, and safe to apply.

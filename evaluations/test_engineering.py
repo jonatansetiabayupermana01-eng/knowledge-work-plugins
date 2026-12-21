@@ -43,7 +43,7 @@ class EngineeringExamples(unittest.TestCase):
                     self.assertEqual(validator.is_valid(case), valid)
 
     def test_mcp_tool(self):
-        tool = example("mcp-server-patterns/knowledge-base/server-checks.md")
+        tool = example("mcp-server-patterns/knowledge-base/my-reference/server-checks.md")
         self.assertEqual(tool["name"], "get_invoice")
         self.check_cases(
             tool["inputSchema"],
@@ -53,7 +53,7 @@ class EngineeringExamples(unittest.TestCase):
         )
 
     def test_api_page(self):
-        page = example("api-design/knowledge-base/pagination.md")
+        page = example("api-design/knowledge-base/my-reference/pagination.md")
         self.assertEqual([x["id"] for x in page["items"]], ["o19", "o17"])
         self.assertTrue(page["next_cursor"])
 

@@ -11,13 +11,13 @@ spec.loader.exec_module(tests)
 
 
 def kb_text(slug):
-    return '\n'.join(p.read_text() for p in sorted((ROOT/'data/skills'/slug/'knowledge-base').glob('*.md')))
+    return '\n'.join(p.read_text() for p in sorted((ROOT/'data/skills'/slug/'knowledge-base').rglob('*.md')))
 
 
 class LocalRules(unittest.TestCase):
     def test_loss_and_review(self):
         text=kb_text('pytorch-patterns')
-        for term in ['loss denominator','1.4','2.0','CORRECTION','finite gradients','logits directly']:
+        for term in ['loss denominator','1.4','2.0','overrides: "return total_loss / len(dataloader), correct / total"','finite gradients','logits directly']:
             self.assertIn(term,text)
         batches=[[1,1,1,1],[3]]
         self.assertEqual(sum(map(sum,batches))/sum(map(len,batches)),1.4)
@@ -38,7 +38,7 @@ class LocalRules(unittest.TestCase):
                 folder=work/'skills'/slug
                 for term in terms:
                     with self.subTest(term=term):
-                        saved={p:p.read_text() for p in [folder/'SKILL.md',*sorted((folder/'knowledge-base').glob('*.md'))]}
+                        saved={p:p.read_text() for p in [folder/'SKILL.md',*sorted((folder/'knowledge-base').rglob('*.md'))]}
                         for p,text in saved.items():
                             p.write_text(text.replace(term,'removed'))
                         with self.assertRaises(AssertionError):

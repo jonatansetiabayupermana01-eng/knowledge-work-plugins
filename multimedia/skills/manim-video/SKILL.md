@@ -5,8 +5,6 @@ description: Build or repair a Manim Community scene, including animated proofs,
 
 # Manim Video
 
-Read [knowledge-base/accuracy-checks.md](knowledge-base/accuracy-checks.md) when a scene shows formulas, data or measured values.
-
 Use Manim for technical explainers where motion, structure, and clarity matter more than photorealism.
 
 ## When to Activate

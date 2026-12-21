@@ -1,8 +1,8 @@
 diff --git a/engineering/skills/python-testing/SKILL.md b/engineering/skills/python-testing/SKILL.md
-index 8e68a084ad890afb901c43741a733e6d076958b0..94bcbd4fdb9968d5a0ba5e70d01f1cb78dfd58f7 100644
+index 8e68a084ad890afb901c43741a733e6d076958b0..9b8308ecfd9efc061d3432386c98369462ee9ba4 100644
 --- a/engineering/skills/python-testing/SKILL.md
 +++ b/engineering/skills/python-testing/SKILL.md
-@@ -1,12 +1,12 @@
+@@ -1,8 +1,6 @@
  ---
  name: python-testing
 -description: Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing pytest tests — fixtures, mocks, parametrization, or coverage.
@@ -12,9 +12,3 @@ index 8e68a084ad890afb901c43741a733e6d076958b0..94bcbd4fdb9968d5a0ba5e70d01f1cb7
  ---
  
  # Python Testing Patterns
- 
-+Read [knowledge-base/test-checks.md](knowledge-base/test-checks.md) when patching a dependency, writing a regression test, reporting a test run, or setting a coverage target.
-+
- Comprehensive testing strategies for Python applications using pytest, TDD methodology, and best practices.
- 
- ## When to Activate

@@ -1,5 +1,5 @@
 diff --git a/data/skills/create-viz/SKILL.md b/data/skills/create-viz/SKILL.md
-index 54840e6742d5bf4adf27f8fef02c6dc4dd7d76c0..89b2eccf575228e1a6fab23598582c6001852c0e 100644
+index 54840e6742d5bf4adf27f8fef02c6dc4dd7d76c0..af1a886c24b8a44a8f2110050ea7e6a77a66219c 100644
 --- a/data/skills/create-viz/SKILL.md
 +++ b/data/skills/create-viz/SKILL.md
 @@ -1,6 +1,6 @@
@@ -64,7 +64,7 @@ index 54840e6742d5bf4adf27f8fef02c6dc4dd7d76c0..89b2eccf575228e1a6fab23598582c60
 -fig, ax = plt.subplots(figsize=(10, 6))
 -
 -# [chart-specific code]
-+Apply [storytelling](../data-visualization/SKILL.md#telling-the-story) and use the [chart patterns](../data-visualization/SKILL.md#python-visualization-code-patterns) for shared series, time axes, number formatting and interactive views. Start with the [static example](knowledge-base/static-example.md) for a simple bar chart.
++Apply [storytelling](../data-visualization/SKILL.md#telling-the-story) and use the [chart patterns](../data-visualization/SKILL.md#python-visualization-code-patterns) for shared series, time axes, number formatting and interactive views. Start with the [static example](knowledge-base/my-reference/static-example.md) for a simple bar chart.
  
 -# Always include:
 -ax.set_title('Clear, Descriptive Title', fontsize=14, fontweight='bold')

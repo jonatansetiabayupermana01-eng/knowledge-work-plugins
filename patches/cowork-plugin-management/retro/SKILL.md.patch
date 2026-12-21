@@ -1,15 +1,12 @@
 diff --git a/cowork-plugin-management/skills/retro/SKILL.md b/cowork-plugin-management/skills/retro/SKILL.md
-index 9b22ff709f52cb435371bf75dfafca6fd4d1220d..f1fe3a9c6b98f7bcbf1ccdb2c92ab9bda5250729 100644
+index 9b22ff709f52cb435371bf75dfafca6fd4d1220d..ad76254903874588a4b463576df21b23a4ffcb0e 100644
 --- a/cowork-plugin-management/skills/retro/SKILL.md
 +++ b/cowork-plugin-management/skills/retro/SKILL.md
-@@ -1,8 +1,9 @@
+@@ -1,6 +1,6 @@
  ---
  name: retro
 -description: "Conduct a retrospective on a coding session."
 +description: Review a completed coding session and propose small improvements to project guidance, checks or tool use. Run only when the user requests a retrospective.
  disable-model-invocation: true
  ---
-+Read [knowledge-base/session-evidence.md](knowledge-base/session-evidence.md) when choosing which session to review or writing up a proposal.
- 
- The user has asked for a **retrospective**. You are suggesting improvements to the coding agent's **environment** to improve future runs.
  

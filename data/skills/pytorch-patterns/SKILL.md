@@ -5,14 +5,6 @@ description: Implement or debug PyTorch modules, tensor shapes, datasets, traini
 
 For validation, weight each mean loss by its actual denominator, including partial batches.
 
-Read [knowledge-base/validation-loss.md](knowledge-base/validation-loss.md) when computing validation loss or metrics over batches.
-
-Read [knowledge-base/batch-contract.md](knowledge-base/batch-contract.md) when setting up data, shapes, loss inputs or seeds for training.
-
-Read [knowledge-base/cpu-step.md](knowledge-base/cpu-step.md) when checking a new model or training loop before a full run.
-
-Read [knowledge-base/checkpoints-and-speed.md](knowledge-base/checkpoints-and-speed.md) when saving or reloading a model, or trying to make training faster.
-
 # PyTorch Development Patterns
 
 Idiomatic PyTorch patterns and best practices for building robust, efficient, and reproducible deep learning applications.

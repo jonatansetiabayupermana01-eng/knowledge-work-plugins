@@ -1,8 +1,8 @@
 diff --git a/data/skills/structured-text-extraction/SKILL.md b/data/skills/structured-text-extraction/SKILL.md
-index 18d84e4a5265fee0a4fceaf441617e9b0823f206..9be8e6d15211e74d1e9b22b22440737c61f9bb78 100644
+index 18d84e4a5265fee0a4fceaf441617e9b0823f206..e266c14325182097479c9877ee0df564c5916749 100644
 --- a/data/skills/structured-text-extraction/SKILL.md
 +++ b/data/skills/structured-text-extraction/SKILL.md
-@@ -1,10 +1,16 @@
+@@ -1,10 +1,10 @@
  ---
 -name: regex-vs-llm-structured-text
 -description: Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline — regex extraction handles 95%+ cheaply, a confidence scorer flags low-confidence items, and an LLM validator fixes only the edge cases. Use when choosing between regex and LLM for text extraction, building a cheap document parser, or optimizing extraction cost and accuracy.
@@ -13,12 +13,6 @@ index 18d84e4a5265fee0a4fceaf441617e9b0823f206..9be8e6d15211e74d1e9b22b22440737c
  ---
  
 +Require human review of ambiguous records and redact excerpts before sharing.
-+
-+Read [knowledge-base/record-checks.md](knowledge-base/record-checks.md) when defining fields or checking extracted records.
-+
-+Read [knowledge-base/review-and-sharing.md](knowledge-base/review-and-sharing.md) when a record is ambiguous or a model might help correct it.
-+
-+Read [knowledge-base/order-parser.md](knowledge-base/order-parser.md) when extracting order or invoice lines with rupiah amounts.
 +
  # Regex vs LLM for Structured Text Parsing
  

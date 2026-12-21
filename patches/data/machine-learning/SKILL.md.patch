@@ -1,5 +1,5 @@
 diff --git a/data/skills/machine-learning/SKILL.md b/data/skills/machine-learning/SKILL.md
-index 38047182e2ecacf185247a3eab063ba0431f605c..34bea3183019a07b4630c84886fa70dc41258a9e 100644
+index 38047182e2ecacf185247a3eab063ba0431f605c..475085503a3fe7b1b824905d94eb7adc02b98098 100644
 --- a/data/skills/machine-learning/SKILL.md
 +++ b/data/skills/machine-learning/SKILL.md
 @@ -1,20 +1,25 @@
@@ -26,7 +26,7 @@ index 38047182e2ecacf185247a3eab063ba0431f605c..34bea3183019a07b4630c84886fa70dc
  
 +- [ECC’s MLE workflow](references/ecc-mle-workflow.md) for pipeline design, error costs and deployment. Adapt the examples to project thresholds and hash the full configuration. No ECC tools are required.
 +- [ML adoption](references/adoption.md) for deciding whether to add prediction or use a fallback.
-+- [Development errors](knowledge-base/experiment-rules.md) when deciding which change to test next.
++- [Development errors](knowledge-base/my-reference/experiment-rules.md) when deciding which change to test next.
  - [Model choices](references/models.md) for objectives, candidate families, tuning, interpretation or clustering.
  - [Splits](references/splits.md) for repeated entities, delayed outcomes, time or nested evaluation.
 -- [Local comparison](references/runner.md) for the optional supervised CSV runner. Run `python scripts/compare.py --help` from this directory. Use custom code if its assumptions do not fit.

@@ -1,8 +1,8 @@
 diff --git a/multimedia/skills/remotion-video-creation/SKILL.md b/multimedia/skills/remotion-video-creation/SKILL.md
-index b86102f825e6a6dbee8fcfc93255e180681555df..de7a3390da35990a778cdcb0c852c43c1c851425 100644
+index b86102f825e6a6dbee8fcfc93255e180681555df..cf5411211c1a820c410c33e2e6fed3077c51e310 100644
 --- a/multimedia/skills/remotion-video-creation/SKILL.md
 +++ b/multimedia/skills/remotion-video-creation/SKILL.md
-@@ -1,10 +1,11 @@
+@@ -1,10 +1,9 @@
  ---
  name: remotion-video-creation
 -description: Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use when building video in React with Remotion — animations, audio, captions, charts, or transitions.
@@ -11,8 +11,6 @@ index b86102f825e6a6dbee8fcfc93255e180681555df..de7a3390da35990a778cdcb0c852c43c
 +description: Build or troubleshoot a React video using Remotion compositions, frame-based motion, timed captions, data-driven scenes and audio. Use for programmatic video work in a Remotion project.
  ---
  
-+Read [knowledge-base/frame-checks.md](knowledge-base/frame-checks.md) when delivering timing, animation or caption code.
-+
 +
  ## When to use
  

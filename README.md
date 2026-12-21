@@ -42,13 +42,14 @@ Start with the installed skill. The [maintenance guide](MAINTENANCE.md) lists up
 - **analyze and create-viz:** built on the upstream workflows. `analyze` handles text answers and reports and routes chart work to `create-viz`, which applies the storytelling rules from `data-visualization`.
 - **statistical-analysis:** routes model training to `machine-learning` and model checks to `validate-model`.
 
-**Local knowledge (`knowledge-base/`).** Some skills keep the upstream SKILL.md as their base and add this fork's own knowledge in a `knowledge-base/` folder beside it. The name avoids clashing with folders upstream already uses, such as `references/` and `scripts/`, so syncs never overwrite it. Each file is loaded only when relevant, and SKILL.md carries one pointer line per file saying when to read it; Claude does not open the folder by itself. A knowledge-base file may add to the upstream guide but must not contradict it; corrections go into SKILL.md as a stored patch. Rules that must always apply stay in SKILL.md.
+**Local knowledge (`knowledge-base/`).** Some skills keep the upstream SKILL.md as their base and add this fork's own knowledge in a `knowledge-base/` folder beside it. The name avoids clashing with folders upstream already uses, such as `references/` and `scripts/`, so syncs never overwrite it. It has two folders. `rules/` holds corrections to upstream lines and applies every time the skill runs; each rule names the exact upstream line it replaces. `my-reference/` holds additions that are read only when relevant; each file starts with a "Read when" line. A hook in each plugin (`hooks/hooks.json`) adds the rules and the list of "Read when" lines when Claude Code runs the skill, so SKILL.md needs no pointer lines. For a bot without hooks, `scripts/kb/kb_export.py` prints the same rules for its system prompt.
 
 ```text
-data/skills/data-visualization/
-├── SKILL.md          upstream guide + pointer lines (patch)
-├── knowledge-base/   local additions, e.g. time-series.md, static.md
-└── scripts/          checks that run, e.g. check_export.py
+data/skills/pytorch-patterns/
+├── SKILL.md                         upstream guide
+└── knowledge-base/
+    ├── rules/                       always applied, e.g. weight-each-batch-by-its-loss-denominator.md
+    └── my-reference/                read when relevant, e.g. cpu-step.md
 ```
 
 **Sources and credits.** Added and extended skills adapt material from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [ECC](https://github.com/affaan-m/ECC), both under the MIT License, and `extract-design-md` is modified from [Google Stitch](https://github.com/google-labs-code/stitch-skills) under Apache-2.0. The marketplace also lists Impeccable (Apache-2.0), Taste Skill (MIT) and Anthropic's financial advisors plugin as external entries pinned to a commit. [SKILL-SOURCES.md](SKILL-SOURCES.md) maps every changed skill to the pinned upstream file it draws on, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) holds the licenses and credits. The original authors do not endorse this fork. See also the [changelog](CHANGELOG.md) and the [checks](evaluations/README.md).

@@ -15,7 +15,7 @@
     "multimedia",
     "security"
   ],
-  "files": 259,
+  "files": 265,
   "status_counts": {
     "upstream": 27,
     "extended": 50,
@@ -25,7 +25,7 @@
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 177952,
+  "guide_tokens": 175991,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -125,34 +125,39 @@
       "invocation": "manual",
       "description_chars": 154,
       "primary_diff": {
-        "added": 2,
+        "added": 1,
         "removed": 1,
         "old_bytes": 4379,
-        "new_bytes": 4629
+        "new_bytes": 4487
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/engineering/retro/SKILL.md",
-          "added": 2,
+          "added": 1,
           "removed": 1,
           "old_bytes": 4379,
-          "new_bytes": 4629
+          "new_bytes": 4487
         },
-        "knowledge-base/session-evidence.md": {
+        "knowledge-base/my-reference/session-evidence.md": {
           "against": null,
-          "added": 30,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1416
+          "new_bytes": 955
+        },
+        "knowledge-base/rules/use-only-the-session-material-you-were-given.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 619
         }
       },
-      "dependencies": [
-        "knowledge-base/session-evidence.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 27,
-      "guide_tokens": 1060
+      "guide_tokens": 1025
     },
     {
       "skill": "cowork-plugin-management/skill-stocktake",
@@ -170,25 +175,39 @@
       "invocation": "manual",
       "description_chars": 144,
       "primary_diff": {
-        "added": 6,
+        "added": 4,
         "removed": 3,
         "old_bytes": 12389,
-        "new_bytes": 12604
+        "new_bytes": 12453
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/skill-stocktake/SKILL.md",
-          "added": 6,
+          "added": 4,
           "removed": 3,
           "old_bytes": 12389,
-          "new_bytes": 12604
+          "new_bytes": 12453
         },
-        "knowledge-base/plugin-scan.md": {
+        "knowledge-base/my-reference/plugin-scan.md": {
           "against": null,
-          "added": 47,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1987
+          "new_bytes": 725
+        },
+        "knowledge-base/rules/scope-is-the-supplied-change-list.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 671
+        },
+        "knowledge-base/rules/use-the-local-quick-scan-script.md": {
+          "against": null,
+          "added": 20,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 924
         },
         "scripts/quick_scan.py": {
           "against": null,
@@ -198,15 +217,13 @@
           "new_bytes": 2538
         }
       },
-      "dependencies": [
-        "knowledge-base/plugin-scan.md"
-      ],
+      "dependencies": [],
       "scripts": [
         "scripts/quick_scan.py"
       ],
       "sync": "patch",
       "description_tokens": 26,
-      "guide_tokens": 3256
+      "guide_tokens": 3215
     },
     {
       "skill": "cowork-plugin-management/writing-for-agents",
@@ -225,35 +242,34 @@
       "invocation": "auto",
       "description_chars": 251,
       "primary_diff": {
-        "added": 2,
+        "added": 1,
         "removed": 1,
         "old_bytes": 10886,
-        "new_bytes": 11189
+        "new_bytes": 11034
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/productivity/writing-for-agents/SKILL.md",
-          "added": 2,
+          "added": 1,
           "removed": 1,
           "old_bytes": 10886,
-          "new_bytes": 11189
+          "new_bytes": 11034
         },
-        "knowledge-base/draft-checks.md": {
+        "knowledge-base/my-reference/draft-checks.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1406
+          "new_bytes": 1497
         }
       },
       "dependencies": [
-        "SKILL-MECHANICS.md",
-        "knowledge-base/draft-checks.md"
+        "SKILL-MECHANICS.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 60,
-      "guide_tokens": 2548
+      "guide_tokens": 2507
     },
     {
       "skill": "data/analyze",
@@ -274,7 +290,7 @@
         "added": 15,
         "removed": 10,
         "old_bytes": 4432,
-        "new_bytes": 5977
+        "new_bytes": 5990
       },
       "changes": {
         "SKILL.md": {
@@ -282,25 +298,25 @@
           "added": 15,
           "removed": 10,
           "old_bytes": 4432,
-          "new_bytes": 5977
+          "new_bytes": 5990
         },
-        "knowledge-base/comparisons.md": {
+        "knowledge-base/my-reference/comparisons.md": {
           "against": null,
-          "added": 11,
+          "added": 13,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1318
+          "new_bytes": 1401
         }
       },
       "dependencies": [
         "../../CONNECTORS.md",
         "../create-viz/SKILL.md",
-        "knowledge-base/comparisons.md"
+        "knowledge-base/my-reference/comparisons.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 39,
-      "guide_tokens": 1331
+      "guide_tokens": 1335
     },
     {
       "skill": "data/build-dashboard",
@@ -351,7 +367,7 @@
         "added": 16,
         "removed": 41,
         "old_bytes": 5151,
-        "new_bytes": 5605
+        "new_bytes": 5618
       },
       "changes": {
         "SKILL.md": {
@@ -359,14 +375,14 @@
           "added": 16,
           "removed": 41,
           "old_bytes": 5151,
-          "new_bytes": 5605
+          "new_bytes": 5618
         },
-        "knowledge-base/static-example.md": {
+        "knowledge-base/my-reference/static-example.md": {
           "against": null,
-          "added": 13,
+          "added": 15,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 462
+          "new_bytes": 509
         }
       },
       "dependencies": [
@@ -375,12 +391,12 @@
         "../data-visualization/SKILL.md#before-delivery",
         "../data-visualization/SKILL.md#python-visualization-code-patterns",
         "../data-visualization/SKILL.md#telling-the-story",
-        "knowledge-base/static-example.md"
+        "knowledge-base/my-reference/static-example.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 41,
-      "guide_tokens": 1318
+      "guide_tokens": 1322
     },
     {
       "skill": "data/data-context-extractor",
@@ -444,7 +460,7 @@
         "added": 34,
         "removed": 269,
         "old_bytes": 11051,
-        "new_bytes": 5734
+        "new_bytes": 5812
       },
       "changes": {
         "SKILL.md": {
@@ -452,49 +468,49 @@
           "added": 34,
           "removed": 269,
           "old_bytes": 11051,
-          "new_bytes": 5734
+          "new_bytes": 5812
         },
-        "knowledge-base/interactive.md": {
+        "knowledge-base/my-reference/interactive.md": {
           "against": null,
-          "added": 49,
+          "added": 51,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 2816
+          "new_bytes": 2863
         },
-        "knowledge-base/line-charts.md": {
+        "knowledge-base/my-reference/line-charts.md": {
           "against": null,
-          "added": 45,
+          "added": 47,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1940
+          "new_bytes": 2003
         },
-        "knowledge-base/number-format.md": {
+        "knowledge-base/my-reference/number-format.md": {
           "against": null,
-          "added": 59,
+          "added": 61,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 2478
+          "new_bytes": 2482
         },
-        "knowledge-base/setup.md": {
+        "knowledge-base/my-reference/setup.md": {
           "against": null,
-          "added": 49,
+          "added": 51,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 2226
+          "new_bytes": 2332
         },
-        "knowledge-base/static.md": {
+        "knowledge-base/my-reference/static.md": {
           "against": null,
-          "added": 59,
+          "added": 61,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 2131
+          "new_bytes": 2180
         },
-        "knowledge-base/time-series.md": {
+        "knowledge-base/my-reference/time-series.md": {
           "against": null,
-          "added": 62,
+          "added": 63,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 3185
+          "new_bytes": 3156
         },
         "scripts/check_export.py": {
           "against": null,
@@ -506,19 +522,19 @@
       },
       "dependencies": [
         "../create-viz/SKILL.md",
-        "knowledge-base/interactive.md",
-        "knowledge-base/line-charts.md",
-        "knowledge-base/number-format.md",
-        "knowledge-base/setup.md",
-        "knowledge-base/static.md",
-        "knowledge-base/time-series.md"
+        "knowledge-base/my-reference/interactive.md",
+        "knowledge-base/my-reference/line-charts.md",
+        "knowledge-base/my-reference/number-format.md",
+        "knowledge-base/my-reference/setup.md",
+        "knowledge-base/my-reference/static.md",
+        "knowledge-base/my-reference/time-series.md"
       ],
       "scripts": [
         "scripts/check_export.py"
       ],
       "sync": "patch",
       "description_tokens": 35,
-      "guide_tokens": 1335
+      "guide_tokens": 1359
     },
     {
       "skill": "data/explore-data",
@@ -576,7 +592,7 @@
         "added": 11,
         "removed": 6,
         "old_bytes": 2189,
-        "new_bytes": 2626
+        "new_bytes": 2639
       },
       "changes": {
         "SKILL.md": {
@@ -584,14 +600,14 @@
           "added": 11,
           "removed": 6,
           "old_bytes": 2189,
-          "new_bytes": 2626
+          "new_bytes": 2639
         },
-        "knowledge-base/experiment-rules.md": {
+        "knowledge-base/my-reference/experiment-rules.md": {
           "against": null,
-          "added": 5,
+          "added": 7,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 874
+          "new_bytes": 946
         },
         "references/adoption.md": {
           "against": null,
@@ -605,7 +621,7 @@
           "added": 4,
           "removed": 0,
           "old_bytes": 2532,
-          "new_bytes": 2637
+          "new_bytes": 2650
         },
         "scripts/compare.py": {
           "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py",
@@ -616,7 +632,7 @@
         }
       },
       "dependencies": [
-        "knowledge-base/experiment-rules.md",
+        "knowledge-base/my-reference/experiment-rules.md",
         "references/adoption.md",
         "references/ecc-mle-workflow.md",
         "references/models.md",
@@ -628,7 +644,7 @@
       ],
       "sync": "reference",
       "description_tokens": 51,
-      "guide_tokens": 555
+      "guide_tokens": 559
     },
     {
       "skill": "data/pytorch-patterns",
@@ -646,58 +662,53 @@
       "invocation": "auto",
       "description_chars": 269,
       "primary_diff": {
-        "added": 11,
+        "added": 3,
         "removed": 3,
         "old_bytes": 11797,
-        "new_bytes": 12408
+        "new_bytes": 11852
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/pytorch-patterns/SKILL.md",
-          "added": 11,
+          "added": 3,
           "removed": 3,
           "old_bytes": 11797,
-          "new_bytes": 12408
+          "new_bytes": 11852
         },
-        "knowledge-base/batch-contract.md": {
+        "knowledge-base/my-reference/batch-contract.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1293
+          "new_bytes": 1364
         },
-        "knowledge-base/checkpoints-and-speed.md": {
+        "knowledge-base/my-reference/checkpoints-and-speed.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1240
+          "new_bytes": 1315
         },
-        "knowledge-base/cpu-step.md": {
+        "knowledge-base/my-reference/cpu-step.md": {
           "against": null,
-          "added": 41,
+          "added": 43,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1197
+          "new_bytes": 1265
         },
-        "knowledge-base/validation-loss.md": {
+        "knowledge-base/rules/weight-each-batch-by-its-loss-denominator.md": {
           "against": null,
-          "added": 16,
+          "added": 15,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1003
+          "new_bytes": 949
         }
       },
-      "dependencies": [
-        "knowledge-base/batch-contract.md",
-        "knowledge-base/checkpoints-and-speed.md",
-        "knowledge-base/cpu-step.md",
-        "knowledge-base/validation-loss.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 49,
-      "guide_tokens": 3461
+      "guide_tokens": 3310
     },
     {
       "skill": "data/recsys-pipeline-architect",
@@ -715,42 +726,39 @@
       "invocation": "auto",
       "description_chars": 251,
       "primary_diff": {
-        "added": 5,
+        "added": 1,
         "removed": 3,
         "old_bytes": 7788,
-        "new_bytes": 7878
+        "new_bytes": 7581
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/recsys-pipeline-architect/SKILL.md",
-          "added": 5,
+          "added": 1,
           "removed": 3,
           "old_bytes": 7788,
-          "new_bytes": 7878
+          "new_bytes": 7581
         },
-        "knowledge-base/replay-and-eval.md": {
+        "knowledge-base/my-reference/replay-and-eval.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1321
+          "new_bytes": 1404
         },
-        "knowledge-base/selection-rules.md": {
+        "knowledge-base/my-reference/selection-rules.md": {
           "against": null,
-          "added": 17,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1115
+          "new_bytes": 1187
         }
       },
-      "dependencies": [
-        "knowledge-base/replay-and-eval.md",
-        "knowledge-base/selection-rules.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 46,
-      "guide_tokens": 1918
+      "guide_tokens": 1840
     },
     {
       "skill": "data/sql-queries",
@@ -835,39 +843,39 @@
       "invocation": "auto",
       "description_chars": 217,
       "primary_diff": {
-        "added": 10,
+        "added": 4,
         "removed": 4,
         "old_bytes": 6749,
-        "new_bytes": 7015
+        "new_bytes": 6615
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/regex-vs-llm-structured-text/SKILL.md",
-          "added": 10,
+          "added": 4,
           "removed": 4,
           "old_bytes": 6749,
-          "new_bytes": 7015
+          "new_bytes": 6615
         },
-        "knowledge-base/order-parser.md": {
+        "knowledge-base/my-reference/order-parser.md": {
           "against": null,
-          "added": 21,
+          "added": 23,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 962
+          "new_bytes": 1031
         },
-        "knowledge-base/record-checks.md": {
+        "knowledge-base/my-reference/record-checks.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1355
+          "new_bytes": 1413
         },
-        "knowledge-base/review-and-sharing.md": {
+        "knowledge-base/rules/review-ambiguous-records-before-any-model-call.md": {
           "against": null,
-          "added": 16,
+          "added": 14,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 998
+          "new_bytes": 919
         },
         "scripts/extract_orders.py": {
           "against": null,
@@ -877,17 +885,13 @@
           "new_bytes": 1200
         }
       },
-      "dependencies": [
-        "knowledge-base/order-parser.md",
-        "knowledge-base/record-checks.md",
-        "knowledge-base/review-and-sharing.md"
-      ],
+      "dependencies": [],
       "scripts": [
         "scripts/extract_orders.py"
       ],
       "sync": "patch",
       "description_tokens": 40,
-      "guide_tokens": 1846
+      "guide_tokens": 1737
     },
     {
       "skill": "data/validate-data",
@@ -971,7 +975,7 @@
         "added": 4,
         "removed": 4,
         "old_bytes": 1810,
-        "new_bytes": 1789
+        "new_bytes": 1802
       },
       "changes": {
         "SKILL.md": {
@@ -979,21 +983,21 @@
           "added": 4,
           "removed": 4,
           "old_bytes": 1810,
-          "new_bytes": 1789
+          "new_bytes": 1802
         },
-        "knowledge-base/serving-parity.md": {
+        "knowledge-base/my-reference/serving-parity.md": {
           "against": null,
-          "added": 5,
+          "added": 7,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 784
+          "new_bytes": 838
         },
         "references/audit.md": {
           "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md",
           "added": 4,
           "removed": 0,
           "old_bytes": 2571,
-          "new_bytes": 2650
+          "new_bytes": 2663
         },
         "scripts/replay.py": {
           "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py",
@@ -1004,7 +1008,7 @@
         }
       },
       "dependencies": [
-        "knowledge-base/serving-parity.md",
+        "knowledge-base/my-reference/serving-parity.md",
         "references/audit.md",
         "references/replay.md"
       ],
@@ -1013,7 +1017,7 @@
       ],
       "sync": "local",
       "description_tokens": 44,
-      "guide_tokens": 366
+      "guide_tokens": 370
     },
     {
       "skill": "data/write-query",
@@ -1373,42 +1377,39 @@
       "invocation": "auto",
       "description_chars": 228,
       "primary_diff": {
-        "added": 5,
+        "added": 1,
         "removed": 3,
         "old_bytes": 13224,
-        "new_bytes": 13461
+        "new_bytes": 13167
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/api-design/SKILL.md",
-          "added": 5,
+          "added": 1,
           "removed": 3,
           "old_bytes": 13224,
-          "new_bytes": 13461
+          "new_bytes": 13167
         },
-        "knowledge-base/pagination.md": {
+        "knowledge-base/my-reference/pagination.md": {
           "against": null,
-          "added": 26,
+          "added": 28,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1268
+          "new_bytes": 1354
         },
-        "knowledge-base/requests.md": {
+        "knowledge-base/my-reference/requests.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1317
+          "new_bytes": 1407
         }
       },
-      "dependencies": [
-        "knowledge-base/pagination.md",
-        "knowledge-base/requests.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 44,
-      "guide_tokens": 3850
+      "guide_tokens": 3775
     },
     {
       "skill": "engineering/architecture",
@@ -1467,34 +1468,32 @@
       "invocation": "auto",
       "description_chars": 260,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 4,
         "old_bytes": 2630,
-        "new_bytes": 2605
+        "new_bytes": 2462
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/benchmark/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 4,
           "old_bytes": 2630,
-          "new_bytes": 2605
+          "new_bytes": 2462
         },
-        "knowledge-base/measurement.md": {
+        "knowledge-base/my-reference/measurement.md": {
           "against": null,
-          "added": 29,
+          "added": 31,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1664
+          "new_bytes": 1744
         }
       },
-      "dependencies": [
-        "knowledge-base/measurement.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 52,
-      "guide_tokens": 716
+      "guide_tokens": 683
     },
     {
       "skill": "engineering/code-review",
@@ -1647,36 +1646,35 @@
       "invocation": "auto",
       "description_chars": 236,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 16232,
-        "new_bytes": 16213
+        "new_bytes": 16048
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/database-migrations/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 16232,
-          "new_bytes": 16213
+          "new_bytes": 16048
         },
-        "knowledge-base/rollout-checks.md": {
+        "knowledge-base/my-reference/rollout-checks.md": {
           "against": null,
-          "added": 39,
+          "added": 41,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1688
+          "new_bytes": 1784
         }
       },
       "dependencies": [
         "examples/postgres-add-column.sql",
-        "examples/postgres-column-rename.sql",
-        "knowledge-base/rollout-checks.md"
+        "examples/postgres-column-rename.sql"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 47,
-      "guide_tokens": 4120
+      "guide_tokens": 4076
     },
     {
       "skill": "engineering/debug",
@@ -1883,35 +1881,34 @@
       "invocation": "auto",
       "description_chars": 236,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 4192,
-        "new_bytes": 4304
+        "new_bytes": 4130
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/mcp-server-patterns/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 4192,
-          "new_bytes": 4304
+          "new_bytes": 4130
         },
-        "knowledge-base/server-checks.md": {
+        "knowledge-base/my-reference/server-checks.md": {
           "against": null,
-          "added": 54,
+          "added": 56,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1846
+          "new_bytes": 1953
         }
       },
       "dependencies": [
-        "../../docs/capability-surface-selection.md",
-        "knowledge-base/server-checks.md"
+        "../../docs/capability-surface-selection.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 43,
-      "guide_tokens": 1056
+      "guide_tokens": 1009
     },
     {
       "skill": "engineering/prototype",
@@ -1931,52 +1928,49 @@
       "invocation": "auto",
       "description_chars": 270,
       "primary_diff": {
-        "added": 9,
+        "added": 3,
         "removed": 1,
         "old_bytes": 2603,
-        "new_bytes": 3111
+        "new_bytes": 2754
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/engineering/prototype/SKILL.md",
-          "added": 9,
+          "added": 3,
           "removed": 1,
           "old_bytes": 2603,
-          "new_bytes": 3111
+          "new_bytes": 2754
         },
-        "knowledge-base/limits.md": {
+        "knowledge-base/my-reference/limits.md": {
           "against": null,
-          "added": 15,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 551
+          "new_bytes": 613
         },
-        "knowledge-base/order-walkthrough.md": {
+        "knowledge-base/my-reference/order-walkthrough.md": {
           "against": null,
-          "added": 15,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 807
+          "new_bytes": 869
         },
-        "knowledge-base/ui-checks.md": {
+        "knowledge-base/my-reference/ui-checks.md": {
           "against": null,
-          "added": 15,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 813
+          "new_bytes": 859
         }
       },
       "dependencies": [
         "LOGIC.md",
-        "UI.md",
-        "knowledge-base/limits.md",
-        "knowledge-base/order-walkthrough.md",
-        "knowledge-base/ui-checks.md"
+        "UI.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 56,
-      "guide_tokens": 737
+      "guide_tokens": 639
     },
     {
       "skill": "engineering/python-testing",
@@ -1994,34 +1988,39 @@
       "invocation": "auto",
       "description_chars": 257,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 19552,
-        "new_bytes": 19761
+        "new_bytes": 19585
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/python-testing/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 19552,
-          "new_bytes": 19761
+          "new_bytes": 19585
         },
-        "knowledge-base/test-checks.md": {
+        "knowledge-base/my-reference/test-checks.md": {
           "against": null,
-          "added": 40,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1657
+          "new_bytes": 1397
+        },
+        "knowledge-base/rules/follow-the-project-s-coverage-policy.md": {
+          "against": null,
+          "added": 14,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 486
         }
       },
-      "dependencies": [
-        "knowledge-base/test-checks.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 55,
-      "guide_tokens": 5400
+      "guide_tokens": 5355
     },
     {
       "skill": "engineering/standup",
@@ -2580,35 +2579,34 @@
       "invocation": "auto",
       "description_chars": 272,
       "primary_diff": {
-        "added": 5,
+        "added": 3,
         "removed": 2,
         "old_bytes": 12452,
-        "new_bytes": 12715
+        "new_bytes": 12565
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/engineering/wayfinder/SKILL.md",
-          "added": 5,
+          "added": 3,
           "removed": 2,
           "old_bytes": 12452,
-          "new_bytes": 12715
+          "new_bytes": 12565
         },
-        "knowledge-base/reply-map.md": {
+        "knowledge-base/my-reference/reply-map.md": {
           "against": null,
-          "added": 32,
+          "added": 34,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1478
+          "new_bytes": 1569
         }
       },
       "dependencies": [
-        "knowledge-base/reply-map.md",
         "link"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 49,
-      "guide_tokens": 3056
+      "guide_tokens": 3012
     },
     {
       "skill": "product-management/write-spec",
@@ -2667,34 +2665,32 @@
       "invocation": "auto",
       "description_chars": 256,
       "primary_diff": {
-        "added": 6,
+        "added": 4,
         "removed": 2,
         "old_bytes": 1921,
-        "new_bytes": 2206
+        "new_bytes": 2064
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/productivity/grilling/SKILL.md",
-          "added": 6,
+          "added": 4,
           "removed": 2,
           "old_bytes": 1921,
-          "new_bytes": 2206
+          "new_bytes": 2064
         },
-        "knowledge-base/closing-check.md": {
+        "knowledge-base/my-reference/closing-check.md": {
           "against": null,
-          "added": 15,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 664
+          "new_bytes": 739
         }
       },
-      "dependencies": [
-        "knowledge-base/closing-check.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 55,
-      "guide_tokens": 506
+      "guide_tokens": 469
     },
     {
       "skill": "productivity/handoff",
@@ -2712,34 +2708,32 @@
       "invocation": "auto",
       "description_chars": 263,
       "primary_diff": {
-        "added": 5,
+        "added": 3,
         "removed": 3,
         "old_bytes": 1136,
-        "new_bytes": 1394
+        "new_bytes": 1267
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/productivity/handoff/SKILL.md",
-          "added": 5,
+          "added": 3,
           "removed": 3,
           "old_bytes": 1136,
-          "new_bytes": 1394
+          "new_bytes": 1267
         },
-        "knowledge-base/brief-contents.md": {
+        "knowledge-base/my-reference/brief-contents.md": {
           "against": null,
-          "added": 15,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 886
+          "new_bytes": 944
         }
       },
-      "dependencies": [
-        "knowledge-base/brief-contents.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 50,
-      "guide_tokens": 316
+      "guide_tokens": 281
     },
     {
       "skill": "productivity/memory-management",
@@ -2882,45 +2876,43 @@
       "invocation": "auto",
       "description_chars": 178,
       "primary_diff": {
-        "added": 5,
+        "added": 1,
         "removed": 3,
         "old_bytes": 9779,
-        "new_bytes": 10089
+        "new_bytes": 9812
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/productivity/teach/SKILL.md",
-          "added": 5,
+          "added": 1,
           "removed": 3,
           "old_bytes": 9779,
-          "new_bytes": 10089
+          "new_bytes": 9812
         },
-        "knowledge-base/feedback-loop.md": {
+        "knowledge-base/my-reference/feedback-loop.md": {
           "against": null,
-          "added": 17,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1025
+          "new_bytes": 1093
         },
-        "knowledge-base/workspace-files.md": {
+        "knowledge-base/rules/save-progress-only-when-asked.md": {
           "against": null,
-          "added": 16,
+          "added": 13,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 722
+          "new_bytes": 609
         }
       },
       "dependencies": [
         "./LEARNING-RECORD-FORMAT.md",
         "./MISSION-FORMAT.md",
-        "./RESOURCES-FORMAT.md",
-        "knowledge-base/feedback-loop.md",
-        "knowledge-base/workspace-files.md"
+        "./RESOURCES-FORMAT.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 37,
-      "guide_tokens": 2264
+      "guide_tokens": 2191
     },
     {
       "skill": "productivity/to-questionnaire",
@@ -2938,34 +2930,32 @@
       "invocation": "auto",
       "description_chars": 208,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 2,
         "old_bytes": 2904,
-        "new_bytes": 3098
+        "new_bytes": 2993
       },
       "changes": {
         "SKILL.md": {
           "against": "mattpocock/skills/skills/productivity/to-questionnaire/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 2,
           "old_bytes": 2904,
-          "new_bytes": 3098
+          "new_bytes": 2993
         },
-        "knowledge-base/question-limits.md": {
+        "knowledge-base/my-reference/question-limits.md": {
           "against": null,
-          "added": 29,
+          "added": 31,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1222
+          "new_bytes": 1256
         }
       },
-      "dependencies": [
-        "knowledge-base/question-limits.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 38,
-      "guide_tokens": 735
+      "guide_tokens": 706
     },
     {
       "skill": "productivity/update",
@@ -3115,34 +3105,32 @@
       "invocation": "auto",
       "description_chars": 202,
       "primary_diff": {
-        "added": 4,
+        "added": 2,
         "removed": 4,
         "old_bytes": 4906,
-        "new_bytes": 4928
+        "new_bytes": 4752
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md",
-          "added": 4,
+          "added": 2,
           "removed": 4,
           "old_bytes": 4906,
-          "new_bytes": 4928
+          "new_bytes": 4752
         },
-        "knowledge-base/claim-checks.md": {
+        "knowledge-base/my-reference/claim-checks.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1305
+          "new_bytes": 1416
         }
       },
-      "dependencies": [
-        "knowledge-base/claim-checks.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 36,
-      "guide_tokens": 1174
+      "guide_tokens": 1130
     },
     {
       "skill": "ai-engineering/agent-architecture-audit",
@@ -3160,34 +3148,32 @@
       "invocation": "auto",
       "description_chars": 199,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 4,
         "old_bytes": 10278,
-        "new_bytes": 10090
+        "new_bytes": 9926
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/agent-architecture-audit/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 4,
           "old_bytes": 10278,
-          "new_bytes": 10090
+          "new_bytes": 9926
         },
-        "knowledge-base/trace-comparison.md": {
+        "knowledge-base/my-reference/trace-comparison.md": {
           "against": null,
-          "added": 29,
+          "added": 31,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1429
+          "new_bytes": 1520
         }
       },
-      "dependencies": [
-        "knowledge-base/trace-comparison.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 35,
-      "guide_tokens": 2497
+      "guide_tokens": 2456
     },
     {
       "skill": "ai-engineering/agent-eval",
@@ -3205,42 +3191,39 @@
       "invocation": "auto",
       "description_chars": 216,
       "primary_diff": {
-        "added": 5,
+        "added": 1,
         "removed": 5,
         "old_bytes": 4696,
-        "new_bytes": 4790
+        "new_bytes": 4545
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/agent-eval/SKILL.md",
-          "added": 5,
+          "added": 1,
           "removed": 5,
           "old_bytes": 4696,
-          "new_bytes": 4790
+          "new_bytes": 4545
         },
-        "knowledge-base/run-matching.md": {
+        "knowledge-base/my-reference/run-matching.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1350
+          "new_bytes": 1413
         },
-        "knowledge-base/scoring.md": {
+        "knowledge-base/my-reference/scoring.md": {
           "against": null,
-          "added": 17,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1196
+          "new_bytes": 1258
         }
       },
-      "dependencies": [
-        "knowledge-base/run-matching.md",
-        "knowledge-base/scoring.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 44,
-      "guide_tokens": 1214
+      "guide_tokens": 1147
     },
     {
       "skill": "ai-engineering/eval-harness",
@@ -3258,42 +3241,39 @@
       "invocation": "auto",
       "description_chars": 211,
       "primary_diff": {
-        "added": 5,
+        "added": 1,
         "removed": 4,
         "old_bytes": 8738,
-        "new_bytes": 8721
+        "new_bytes": 8483
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/eval-harness/SKILL.md",
-          "added": 5,
+          "added": 1,
           "removed": 4,
           "old_bytes": 8738,
-          "new_bytes": 8721
+          "new_bytes": 8483
         },
-        "knowledge-base/case-design.md": {
+        "knowledge-base/my-reference/case-design.md": {
           "against": null,
-          "added": 17,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1039
+          "new_bytes": 1100
         },
-        "knowledge-base/grading.md": {
+        "knowledge-base/my-reference/grading.md": {
           "against": null,
-          "added": 29,
+          "added": 31,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1167
+          "new_bytes": 1226
         }
       },
-      "dependencies": [
-        "knowledge-base/case-design.md",
-        "knowledge-base/grading.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 39,
-      "guide_tokens": 2286
+      "guide_tokens": 2216
     },
     {
       "skill": "infrastructure/deployment-patterns",
@@ -3311,34 +3291,32 @@
       "invocation": "auto",
       "description_chars": 225,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 11113,
-        "new_bytes": 11218
+        "new_bytes": 11048
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/deployment-patterns/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 11113,
-          "new_bytes": 11218
+          "new_bytes": 11048
         },
-        "knowledge-base/release-plan.md": {
+        "knowledge-base/my-reference/release-plan.md": {
           "against": null,
-          "added": 29,
+          "added": 31,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1661
+          "new_bytes": 1766
         }
       },
-      "dependencies": [
-        "knowledge-base/release-plan.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 44,
-      "guide_tokens": 3138
+      "guide_tokens": 3097
     },
     {
       "skill": "infrastructure/docker-patterns",
@@ -3356,50 +3334,46 @@
       "invocation": "auto",
       "description_chars": 214,
       "primary_diff": {
-        "added": 7,
+        "added": 1,
         "removed": 1,
         "old_bytes": 16807,
-        "new_bytes": 17084
+        "new_bytes": 16686
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/docker-patterns/SKILL.md",
-          "added": 7,
+          "added": 1,
           "removed": 1,
           "old_bytes": 16807,
-          "new_bytes": 17084
+          "new_bytes": 16686
         },
-        "knowledge-base/compose-checks.md": {
+        "knowledge-base/my-reference/compose-checks.md": {
           "against": null,
-          "added": 27,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1392
+          "new_bytes": 1477
         },
-        "knowledge-base/connections.md": {
+        "knowledge-base/my-reference/connections.md": {
           "against": null,
-          "added": 23,
+          "added": 25,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1260
+          "new_bytes": 1328
         },
-        "knowledge-base/storage.md": {
+        "knowledge-base/my-reference/storage.md": {
           "against": null,
-          "added": 15,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 991
+          "new_bytes": 1049
         }
       },
-      "dependencies": [
-        "knowledge-base/compose-checks.md",
-        "knowledge-base/connections.md",
-        "knowledge-base/storage.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 37,
-      "guide_tokens": 4457
+      "guide_tokens": 4355
     },
     {
       "skill": "infrastructure/homelab-network-setup",
@@ -3496,45 +3470,42 @@
       "invocation": "auto",
       "description_chars": 174,
       "primary_diff": {
-        "added": 7,
+        "added": 1,
         "removed": 3,
         "old_bytes": 16627,
-        "new_bytes": 16926
+        "new_bytes": 16473
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",
-          "added": 7,
+          "added": 1,
           "removed": 3,
           "old_bytes": 16627,
-          "new_bytes": 16926
+          "new_bytes": 16473
         },
-        "knowledge-base/access-and-traffic.md": {
+        "knowledge-base/my-reference/access-and-traffic.md": {
+          "against": null,
+          "added": 31,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1559
+        },
+        "knowledge-base/my-reference/config-and-namespaces.md": {
           "against": null,
           "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1469
+          "new_bytes": 1368
         },
-        "knowledge-base/config-and-namespaces.md": {
+        "knowledge-base/my-reference/jobs.md": {
           "against": null,
-          "added": 27,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1278
-        },
-        "knowledge-base/jobs.md": {
-          "against": null,
-          "added": 17,
-          "removed": 0,
-          "old_bytes": 0,
-          "new_bytes": 944
+          "new_bytes": 1008
         }
       },
       "dependencies": [
-        "knowledge-base/access-and-traffic.md",
-        "knowledge-base/config-and-namespaces.md",
-        "knowledge-base/jobs.md",
         "references/autoscaling.md",
         "references/configmaps-and-secrets.md",
         "references/deployment-template.md",
@@ -3546,7 +3517,7 @@
       "scripts": [],
       "sync": "patch",
       "description_tokens": 35,
-      "guide_tokens": 4492
+      "guide_tokens": 4367
     },
     {
       "skill": "infrastructure/network-config-validation",
@@ -3564,34 +3535,32 @@
       "invocation": "auto",
       "description_chars": 171,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 7727,
-        "new_bytes": 7781
+        "new_bytes": 7598
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/network-config-validation/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 7727,
-          "new_bytes": 7781
+          "new_bytes": 7598
         },
-        "knowledge-base/change-scope.md": {
+        "knowledge-base/my-reference/change-scope.md": {
           "against": null,
-          "added": 29,
+          "added": 31,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1625
+          "new_bytes": 1743
         }
       },
-      "dependencies": [
-        "knowledge-base/change-scope.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 27,
-      "guide_tokens": 2132
+      "guide_tokens": 2089
     },
     {
       "skill": "infrastructure/network-interface-health",
@@ -3609,34 +3578,32 @@
       "invocation": "auto",
       "description_chars": 147,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 5754,
-        "new_bytes": 5761
+        "new_bytes": 5629
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/network-interface-health/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 5754,
-          "new_bytes": 5761
+          "new_bytes": 5629
         },
-        "knowledge-base/counter-rates.md": {
+        "knowledge-base/my-reference/counter-rates.md": {
           "against": null,
-          "added": 17,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 960
+          "new_bytes": 1025
         }
       },
-      "dependencies": [
-        "knowledge-base/counter-rates.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 27,
-      "guide_tokens": 1493
+      "guide_tokens": 1459
     },
     {
       "skill": "infrastructure/terraform-patterns",
@@ -3654,34 +3621,32 @@
       "invocation": "auto",
       "description_chars": 189,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 17777,
-        "new_bytes": 17752
+        "new_bytes": 17619
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 17777,
-          "new_bytes": 17752
+          "new_bytes": 17619
         },
-        "knowledge-base/plan-review.md": {
+        "knowledge-base/my-reference/plan-review.md": {
           "against": null,
-          "added": 36,
+          "added": 38,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1596
+          "new_bytes": 1666
         }
       },
-      "dependencies": [
-        "knowledge-base/plan-review.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 36,
-      "guide_tokens": 4712
+      "guide_tokens": 4675
     },
     {
       "skill": "multimedia/blender-motion-state-inspection",
@@ -3699,42 +3664,39 @@
       "invocation": "auto",
       "description_chars": 206,
       "primary_diff": {
-        "added": 5,
+        "added": 1,
         "removed": 4,
         "old_bytes": 8124,
-        "new_bytes": 8372
+        "new_bytes": 8096
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/blender-motion-state-inspection/SKILL.md",
-          "added": 5,
+          "added": 1,
           "removed": 4,
           "old_bytes": 8124,
-          "new_bytes": 8372
+          "new_bytes": 8096
         },
-        "knowledge-base/contact-measurement.md": {
+        "knowledge-base/my-reference/contact-measurement.md": {
           "against": null,
-          "added": 33,
+          "added": 35,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1372
+          "new_bytes": 1437
         },
-        "knowledge-base/file-safety.md": {
+        "knowledge-base/my-reference/file-safety.md": {
           "against": null,
-          "added": 15,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 743
+          "new_bytes": 812
         }
       },
-      "dependencies": [
-        "knowledge-base/contact-measurement.md",
-        "knowledge-base/file-safety.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 38,
-      "guide_tokens": 1995
+      "guide_tokens": 1923
     },
     {
       "skill": "multimedia/manim-video",
@@ -3753,35 +3715,34 @@
       "invocation": "auto",
       "description_chars": 118,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 2906,
-        "new_bytes": 2877
+        "new_bytes": 2746
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/manim-video/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 2906,
-          "new_bytes": 2877
+          "new_bytes": 2746
         },
-        "knowledge-base/accuracy-checks.md": {
+        "knowledge-base/my-reference/accuracy-checks.md": {
           "against": null,
-          "added": 34,
+          "added": 36,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1607
+          "new_bytes": 1667
         }
       },
       "dependencies": [
-        "assets/network_graph_scene.py",
-        "knowledge-base/accuracy-checks.md"
+        "assets/network_graph_scene.py"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 24,
-      "guide_tokens": 710
+      "guide_tokens": 675
     },
     {
       "skill": "multimedia/remotion-video-creation",
@@ -3830,29 +3791,28 @@
       "invocation": "auto",
       "description_chars": 185,
       "primary_diff": {
-        "added": 4,
+        "added": 2,
         "removed": 3,
         "old_bytes": 3642,
-        "new_bytes": 3611
+        "new_bytes": 3489
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
-          "added": 4,
+          "added": 2,
           "removed": 3,
           "old_bytes": 3642,
-          "new_bytes": 3611
+          "new_bytes": 3489
         },
-        "knowledge-base/frame-checks.md": {
+        "knowledge-base/my-reference/frame-checks.md": {
           "against": null,
-          "added": 13,
+          "added": 15,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1130
+          "new_bytes": 1187
         }
       },
       "dependencies": [
-        "knowledge-base/frame-checks.md",
         "rules/3d.md",
         "rules/animations.md",
         "rules/assets.md",
@@ -3885,7 +3845,7 @@
       "scripts": [],
       "sync": "patch",
       "description_tokens": 39,
-      "guide_tokens": 1028
+      "guide_tokens": 995
     },
     {
       "skill": "multimedia/video-editing",
@@ -3907,44 +3867,42 @@
       "invocation": "auto",
       "description_chars": 198,
       "primary_diff": {
-        "added": 5,
+        "added": 1,
         "removed": 3,
         "old_bytes": 11754,
-        "new_bytes": 11881
+        "new_bytes": 11620
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/video-editing/SKILL.md",
-          "added": 5,
+          "added": 1,
           "removed": 3,
           "old_bytes": 11754,
-          "new_bytes": 11881
+          "new_bytes": 11620
         },
-        "knowledge-base/precise-cuts.md": {
+        "knowledge-base/my-reference/source-handling.md": {
           "against": null,
-          "added": 24,
+          "added": 29,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1144
+          "new_bytes": 1327
         },
-        "knowledge-base/source-handling.md": {
+        "knowledge-base/rules/re-encode-when-the-cut-point-matters.md": {
           "against": null,
-          "added": 27,
+          "added": 21,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1249
+          "new_bytes": 1062
         }
       },
       "dependencies": [
         "assets/fusion/ito-production-v1/README.md",
-        "assets/fusion/ito-v28/README.md",
-        "knowledge-base/precise-cuts.md",
-        "knowledge-base/source-handling.md"
+        "assets/fusion/ito-v28/README.md"
       ],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 42,
-      "guide_tokens": 3187
+      "guide_tokens": 3113
     },
     {
       "skill": "security/agent-security-hardening",
@@ -3962,34 +3920,32 @@
       "invocation": "auto",
       "description_chars": 201,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 10678,
-        "new_bytes": 10644
+        "new_bytes": 10482
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/agent-security-hardening/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 10678,
-          "new_bytes": 10644
+          "new_bytes": 10482
         },
-        "knowledge-base/injection-fixture.md": {
+        "knowledge-base/my-reference/injection-fixture.md": {
           "against": null,
-          "added": 17,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1045
+          "new_bytes": 1132
         }
       },
-      "dependencies": [
-        "knowledge-base/injection-fixture.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 32,
-      "guide_tokens": 2308
+      "guide_tokens": 2266
     },
     {
       "skill": "security/mcp-dependency-review",
@@ -4007,34 +3963,32 @@
       "invocation": "auto",
       "description_chars": 242,
       "primary_diff": {
-        "added": 3,
+        "added": 1,
         "removed": 3,
         "old_bytes": 10245,
-        "new_bytes": 10384
+        "new_bytes": 10234
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/mcp-dependency-review/SKILL.md",
-          "added": 3,
+          "added": 1,
           "removed": 3,
           "old_bytes": 10245,
-          "new_bytes": 10384
+          "new_bytes": 10234
         },
-        "knowledge-base/edge-cases.md": {
+        "knowledge-base/my-reference/edge-cases.md": {
           "against": null,
-          "added": 15,
+          "added": 17,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 845
+          "new_bytes": 934
         }
       },
-      "dependencies": [
-        "knowledge-base/edge-cases.md"
-      ],
+      "dependencies": [],
       "scripts": [],
       "sync": "patch",
       "description_tokens": 49,
-      "guide_tokens": 2485
+      "guide_tokens": 2440
     },
     {
       "skill": "security/security-review",
@@ -4124,10 +4078,10 @@
       "invocation": "auto",
       "description_chars": 232,
       "primary_diff": {
-        "added": 11,
+        "added": 7,
         "removed": 19,
         "old_bytes": 19780,
-        "new_bytes": 19592
+        "new_bytes": 19282
       },
       "changes": {
         "LICENSE": {
@@ -4139,30 +4093,42 @@
         },
         "SKILL.md": {
           "against": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/SKILL.md",
-          "added": 11,
+          "added": 7,
           "removed": 19,
           "old_bytes": 19780,
-          "new_bytes": 19592
+          "new_bytes": 19282
         },
-        "knowledge-base/other-tools.md": {
+        "knowledge-base/rules/design-md-in-the-project-root.md": {
           "against": null,
-          "added": 29,
+          "added": 13,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1265
+          "new_bytes": 508
         },
-        "knowledge-base/output-paths.md": {
+        "knowledge-base/rules/generation-notes-for-any-tool.md": {
           "against": null,
-          "added": 29,
+          "added": 13,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 1071
+          "new_bytes": 550
+        },
+        "knowledge-base/rules/hand-off-only-to-connected-tools.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 677
+        },
+        "knowledge-base/rules/screenshot-path-in-live-url-mode.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 509
         }
       },
       "dependencies": [
         "examples/DESIGN.md",
-        "knowledge-base/other-tools.md",
-        "knowledge-base/output-paths.md",
         "references/angular.md",
         "references/plain-css.md",
         "references/react-tailwind.md",
@@ -4174,7 +4140,7 @@
       ],
       "sync": "patch",
       "description_tokens": 53,
-      "guide_tokens": 5187
+      "guide_tokens": 5106
     },
     {
       "skill": "productivity/prompt-enhancer",

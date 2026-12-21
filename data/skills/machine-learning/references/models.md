@@ -18,7 +18,7 @@ Choose MAE for absolute error or RMSE for disproportionate large-error costs. Pa
 
 ## From errors to experiments
 
-See [from errors to experiments](../knowledge-base/experiment-rules.md).
+See [from errors to experiments](../knowledge-base/my-reference/experiment-rules.md).
 
 ## Clustering
 

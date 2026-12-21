@@ -9,7 +9,7 @@ import matplotlib
 matplotlib.use('Agg')
 import pandas as pd
 
-examples = Path(__file__).resolve().parents[1] / 'data/skills/data-visualization/knowledge-base'
+examples = Path(__file__).resolve().parents[1] / 'data/skills/data-visualization/knowledge-base/my-reference'
 doc = '\n'.join((examples / name).read_text(encoding='utf-8')
                 for name in ('setup.md', 'number-format.md', 'time-series.md', 'line-charts.md',
                              'static.md', 'interactive.md'))

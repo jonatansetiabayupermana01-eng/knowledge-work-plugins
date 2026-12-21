@@ -5,8 +5,6 @@ description: Prepare a concise continuation brief when a user wants to resume wo
 
 Reply inline unless a file is requested.
 
-Read [knowledge-base/brief-contents.md](knowledge-base/brief-contents.md) when writing what was decided, done and still open.
-
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace.
 
 Start the document with the date and time you wrote it, and tell the next agent that every claim was true then but may have moved on: check any state (branches, PRs, issues) before acting on it.

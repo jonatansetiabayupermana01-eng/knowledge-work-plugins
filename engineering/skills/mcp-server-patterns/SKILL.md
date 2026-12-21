@@ -3,8 +3,6 @@ name: mcp-server-patterns
 description: Design, implement or debug a Model Context Protocol server. Use for "my client cannot see this tool", resource and prompt registration, transport selection or validating tool arguments. Return the server design or fix and client checks.
 ---
 
-Read [knowledge-base/server-checks.md](knowledge-base/server-checks.md) when writing a stdio server, defining a tool's input and access, or checking a server with a client.
-
 # MCP Server Patterns
 
 The Model Context Protocol (MCP) lets AI assistants call tools, read resources, and use prompts from your server. Use this skill when building or maintaining MCP servers. The SDK API evolves; check Context7 (query-docs for "MCP") or the official MCP documentation for current method names and signatures.

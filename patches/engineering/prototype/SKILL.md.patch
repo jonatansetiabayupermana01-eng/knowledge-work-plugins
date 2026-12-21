@@ -1,8 +1,8 @@
 diff --git a/engineering/skills/prototype/SKILL.md b/engineering/skills/prototype/SKILL.md
-index ef68f24204c3062ddf76c6450f7fa0713854f77d..550d21ca2b12d406df93601755caf9aed5a73187 100644
+index ef68f24204c3062ddf76c6450f7fa0713854f77d..0b6a030590f0a3596aff57b63753c2ad450a60c7 100644
 --- a/engineering/skills/prototype/SKILL.md
 +++ b/engineering/skills/prototype/SKILL.md
-@@ -1,8 +1,16 @@
+@@ -1,8 +1,10 @@
  ---
  name: prototype
 -description: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.
@@ -10,12 +10,6 @@ index ef68f24204c3062ddf76c6450f7fa0713854f77d..550d21ca2b12d406df93601755caf9ae
  ---
  
 +No external writes or commits without an explicit request.
-+
-+Read [knowledge-base/limits.md](knowledge-base/limits.md) when choosing the data or credentials a prototype uses.
-+
-+Read [knowledge-base/order-walkthrough.md](knowledge-base/order-walkthrough.md) when prototyping order, payment or cancellation states.
-+
-+Read [knowledge-base/ui-checks.md](knowledge-base/ui-checks.md) when building or comparing UI variants.
 +
  # Prototype
  

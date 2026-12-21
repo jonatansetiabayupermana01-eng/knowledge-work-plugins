@@ -5,10 +5,6 @@ description: Inspect an existing Blender rig or animation for foot sliding, reta
 
 # Blender Motion State Inspection
 
-Read [knowledge-base/file-safety.md](knowledge-base/file-safety.md) when opening a .blend file, or when only images are available.
-
-Read [knowledge-base/contact-measurement.md](knowledge-base/contact-measurement.md) when checking foot contact, sliding or ground penetration.
-
 ## When to Use
 
 - A Blender character looks twisted, mirrored, flattened, offset, or foot-sliding in an animation.

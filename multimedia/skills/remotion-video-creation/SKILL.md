@@ -3,8 +3,6 @@ name: remotion-video-creation
 description: Build or troubleshoot a React video using Remotion compositions, frame-based motion, timed captions, data-driven scenes and audio. Use for programmatic video work in a Remotion project.
 ---
 
-Read [knowledge-base/frame-checks.md](knowledge-base/frame-checks.md) when delivering timing, animation or caption code.
-
 
 ## When to use
 

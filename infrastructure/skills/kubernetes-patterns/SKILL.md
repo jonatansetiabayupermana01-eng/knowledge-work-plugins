@@ -3,12 +3,6 @@ name: kubernetes-patterns
 description: Review Kubernetes manifests or diagnose Pod failures, rollouts, resource limits, Service and Ingress routing, namespace configuration, ConfigMaps, Secrets, Jobs and CronJobs.
 ---
 
-Read [knowledge-base/access-and-traffic.md](knowledge-base/access-and-traffic.md) when choosing which cluster to inspect, or when a Pod runs but receives no traffic.
-
-Read [knowledge-base/config-and-namespaces.md](knowledge-base/config-and-namespaces.md) when a changed setting is not picked up, or when Pod creation fails in a namespace.
-
-Read [knowledge-base/jobs.md](knowledge-base/jobs.md) when a Job or CronJob repeats, skips or loses its output.
-
 # Kubernetes Patterns
 
 Production-grade Kubernetes patterns for deploying, managing, and debugging workloads reliably.

@@ -5,12 +5,6 @@ description: Design or review Dockerfiles and Compose services, or diagnose loca
 
 # Docker Patterns
 
-Read [knowledge-base/compose-checks.md](knowledge-base/compose-checks.md) when the running setup differs from the files, or when reviewing build inputs.
-
-Read [knowledge-base/connections.md](knowledge-base/connections.md) when a service, host or browser cannot reach another service.
-
-Read [knowledge-base/storage.md](knowledge-base/storage.md) when data seems lost or storage is about to change.
-
 Docker and Docker Compose best practices for containerized development.
 
 ## Docker Compose for Local Development
