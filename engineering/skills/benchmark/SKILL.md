@@ -5,7 +5,7 @@ description: Measure web page performance, HTTP latency or build and test durati
 
 # Benchmark — Performance Baseline & Regression Detection
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/measurement.md](knowledge-base/measurement.md) when comparing a baseline with a candidate or reporting repeated timings.
 
 ## When to Use
 

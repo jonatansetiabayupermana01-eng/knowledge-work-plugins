@@ -5,7 +5,9 @@ description: Design evaluation cases, graders and acceptance criteria for LLM fe
 
 # Eval Harness Skill
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/case-design.md](knowledge-base/case-design.md) when writing evaluation cases or setting up a holdout.
+
+Read [knowledge-base/grading.md](knowledge-base/grading.md) when choosing graders, a rubric or a pass@k measure.
 
 A formal evaluation framework for Claude Code sessions, implementing eval-driven development (EDD) principles.
 

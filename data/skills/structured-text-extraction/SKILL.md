@@ -3,7 +3,13 @@ name: structured-text-extraction
 description: Extract records from repeated text layouts such as receipts, forms, quizzes or invoice lines. Use when converting text into validated fields, handling inconsistent rows or choosing which ambiguous records need review.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions. Require human review of ambiguous records and redact excerpts before sharing.
+Require human review of ambiguous records and redact excerpts before sharing.
+
+Read [knowledge-base/record-checks.md](knowledge-base/record-checks.md) when defining fields or checking extracted records.
+
+Read [knowledge-base/review-and-sharing.md](knowledge-base/review-and-sharing.md) when a record is ambiguous or a model might help correct it.
+
+Read [knowledge-base/order-parser.md](knowledge-base/order-parser.md) when extracting order or invoice lines with rupiah amounts.
 
 # Regex vs LLM for Structured Text Parsing
 

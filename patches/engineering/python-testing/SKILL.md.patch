@@ -1,5 +1,5 @@
 diff --git a/engineering/skills/python-testing/SKILL.md b/engineering/skills/python-testing/SKILL.md
-index 8e68a084ad890afb901c43741a733e6d076958b0..afa888fb9a82a6151d3f4a7f1155f1472dbc34fe 100644
+index 8e68a084ad890afb901c43741a733e6d076958b0..94bcbd4fdb9968d5a0ba5e70d01f1cb78dfd58f7 100644
 --- a/engineering/skills/python-testing/SKILL.md
 +++ b/engineering/skills/python-testing/SKILL.md
 @@ -1,12 +1,12 @@
@@ -13,7 +13,7 @@ index 8e68a084ad890afb901c43741a733e6d076958b0..afa888fb9a82a6151d3f4a7f1155f147
  
  # Python Testing Patterns
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/test-checks.md](knowledge-base/test-checks.md) when patching a dependency, writing a regression test, reporting a test run, or setting a coverage target.
 +
  Comprehensive testing strategies for Python applications using pytest, TDD methodology, and best practices.
  

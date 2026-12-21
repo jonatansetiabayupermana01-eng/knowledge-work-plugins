@@ -1,8 +1,8 @@
 diff --git a/infrastructure/skills/kubernetes-patterns/SKILL.md b/infrastructure/skills/kubernetes-patterns/SKILL.md
-index b3e51bcd0330e7228fec55ebe5a60c146093b016..bffbc8435b7fef8f3960c063c844309b70fe784c 100644
+index b3e51bcd0330e7228fec55ebe5a60c146093b016..ed42f5ce16bf0e716b838b559c2247f107cc8114 100644
 --- a/infrastructure/skills/kubernetes-patterns/SKILL.md
 +++ b/infrastructure/skills/kubernetes-patterns/SKILL.md
-@@ -1,10 +1,10 @@
+@@ -1,10 +1,14 @@
  ---
  name: kubernetes-patterns
 -description: Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments. Use when writing or reviewing Kubernetes manifests, or debugging probes, RBAC, autoscaling, resource limits, or pods that keep getting evicted.
@@ -11,7 +11,11 @@ index b3e51bcd0330e7228fec55ebe5a60c146093b016..bffbc8435b7fef8f3960c063c844309b
 +description: Review Kubernetes manifests or diagnose Pod failures, rollouts, resource limits, Service and Ingress routing, namespace configuration, ConfigMaps, Secrets, Jobs and CronJobs.
  ---
  
-+Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++Read [knowledge-base/access-and-traffic.md](knowledge-base/access-and-traffic.md) when choosing which cluster to inspect, or when a Pod runs but receives no traffic.
++
++Read [knowledge-base/config-and-namespaces.md](knowledge-base/config-and-namespaces.md) when a changed setting is not picked up, or when Pod creation fails in a namespace.
++
++Read [knowledge-base/jobs.md](knowledge-base/jobs.md) when a Job or CronJob repeats, skips or loses its output.
 +
  # Kubernetes Patterns
  

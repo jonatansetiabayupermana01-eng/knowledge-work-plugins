@@ -5,7 +5,7 @@ description: Write, run or troubleshoot Python tests with pytest fixtures, param
 
 # Python Testing Patterns
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/test-checks.md](knowledge-base/test-checks.md) when patching a dependency, writing a regression test, reporting a test run, or setting a coverage target.
 
 Comprehensive testing strategies for Python applications using pytest, TDD methodology, and best practices.
 

@@ -1,6 +1,12 @@
 # Check one step on CPU
 
-This synthetic CPU check exercises shape, loss, gradient flow and validation mode. It measures no predictive quality.
+Carried over from the fork's own version of this skill (used until 2026-12-20). No failure has been recorded yet, so this entry is ranked Needs a case.
+
+## One synthetic step before scaling
+
+**Type:** example
+
+**Rule:** Before a full run, check shape, finite loss and finite gradients for trainable paths, take one optimizer step and test single-example inference. This measures no predictive quality.
 
 ```python
 import torch
@@ -27,3 +33,9 @@ model.eval()
 with torch.inference_mode():
     assert model(x[:1]).shape == (1, 3)
 ```
+
+**Reason:** SKILL.md > Standard Training Loop goes straight to full epochs.
+
+**Trigger case:** none yet.
+
+**Evidence:** none yet.

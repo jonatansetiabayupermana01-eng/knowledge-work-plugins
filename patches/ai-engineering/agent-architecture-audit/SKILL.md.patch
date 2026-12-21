@@ -1,5 +1,5 @@
 diff --git a/ai-engineering/skills/agent-architecture-audit/SKILL.md b/ai-engineering/skills/agent-architecture-audit/SKILL.md
-index a3c2caa67b0ca7e5323d4e853d898f599694ff10..fd31135f338e838ffd0eb0b0d1fda4420b2dc799 100644
+index a3c2caa67b0ca7e5323d4e853d898f599694ff10..a303dfb61dd956dd2fa7e6c0dd64104e221f0c5d 100644
 --- a/ai-engineering/skills/agent-architecture-audit/SKILL.md
 +++ b/ai-engineering/skills/agent-architecture-audit/SKILL.md
 @@ -1,13 +1,12 @@
@@ -14,7 +14,7 @@ index a3c2caa67b0ca7e5323d4e853d898f599694ff10..fd31135f338e838ffd0eb0b0d1fda442
  
  # Agent Architecture Audit
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/trace-comparison.md](knowledge-base/trace-comparison.md) when the audit starts from one bad response, or when collecting or replaying traces.
 +
  A diagnostic workflow for agent systems that hide failures behind wrapper layers, stale memory, retry loops, or transport/rendering mutations.
  

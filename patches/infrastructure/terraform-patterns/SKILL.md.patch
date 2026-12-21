@@ -1,5 +1,5 @@
 diff --git a/infrastructure/skills/terraform-patterns/SKILL.md b/infrastructure/skills/terraform-patterns/SKILL.md
-index 53a0c972f814d9d678a87cb12f85b190eab3944d..e8ee0dda56a9ec982c7ad573eea7d1ba5c6587ed 100644
+index 53a0c972f814d9d678a87cb12f85b190eab3944d..50a6a1834c539a5c0e73810341265eb4b73e77e6 100644
 --- a/infrastructure/skills/terraform-patterns/SKILL.md
 +++ b/infrastructure/skills/terraform-patterns/SKILL.md
 @@ -1,10 +1,10 @@
@@ -11,7 +11,7 @@ index 53a0c972f814d9d678a87cb12f85b190eab3944d..e8ee0dda56a9ec982c7ad573eea7d1ba
 +description: Review Terraform or OpenTofu modules, backend boundaries, state drift, provider changes and planned resource replacements. Use when interpreting infrastructure-as-code changes before apply.
  ---
  
-+Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++Read [knowledge-base/plan-review.md](knowledge-base/plan-review.md) when reviewing a plan with replacements, moves or a state lock.
 +
  # Terraform Patterns
  

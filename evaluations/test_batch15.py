@@ -1,5 +1,6 @@
 """Local integration invariants for single-source guides."""
 import hashlib
+import re
 import json
 from pathlib import Path
 import unittest
@@ -9,7 +10,19 @@ META = ROOT / 'metadata'
 
 
 class InstalledGuides(unittest.TestCase):
-    def test_priority_and_source(self):
+    def assert_pointers(self, folder):
+        """Each knowledge-base file has a pointer line that says when to read it."""
+        text = (folder/'SKILL.md').read_text()
+        self.assertNotIn('local-rules.md', text)
+        self.assertNotRegex(text, r'(?i)take precedence|before answering')
+        for path in sorted((folder/'knowledge-base').glob('*.md')):
+            rel = path.relative_to(folder).as_posix()
+            lines = [line for line in text.splitlines() if '](' + rel + ')' in line]
+            self.assertEqual(len(lines), 1, rel)
+            self.assertRegex(lines[0], r'^Read \[' + re.escape(rel) + r'\]\(' + re.escape(rel) + r'\) when ', rel)
+            self.assertNotRegex(lines[0], r'(?i)\balways\b|\bwins?\b|follow them')
+
+    def test_pointer_and_source(self):
         lock = json.loads((META / 'upstream-lock.json').read_text())
         sources = (ROOT / 'SKILL-SOURCES.md').read_text()
         seen = set()
@@ -26,9 +39,7 @@ class InstalledGuides(unittest.TestCase):
                     seen.add(slug)
                     self.assertEqual(lock['skills'][key][0],source)
                     self.assertEqual(rule['mode'], 'patch')
-                    self.assertIn('](knowledge-base/local-rules.md)',guide.read_text())
-                    self.assertIn('precedence' if 'Local rules take precedence' in guide.read_text() else 'follow them',guide.read_text())
-                    self.assertTrue((folder/'knowledge-base/local-rules.md').read_text().strip())
+                    self.assert_pointers(folder)
                     a,b,rel=source.split('/',2)
                     repo=a+'/'+b
                     revision=lock.get('revisions',{}).get(source,lock['repositories'][repo]['commit'])
@@ -36,7 +47,7 @@ class InstalledGuides(unittest.TestCase):
                     for relative, original in rule['managed'].items():
                         if relative != 'SKILL.md':
                             self.assertEqual(hashlib.sha256((folder/relative).read_bytes()).hexdigest(),lock['files'][original])
-        self.assertTrue({'scholar-evaluation','skill-stocktake','planning','decision-interview',
+        self.assertTrue({'scholar-evaluation','skill-stocktake','decision-interview',
                          'handoff','teach','to-questionnaire'} <= seen)
 
     def test_fork_invocation(self):

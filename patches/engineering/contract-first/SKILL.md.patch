@@ -1,8 +1,8 @@
 diff --git a/engineering/skills/contract-first/SKILL.md b/engineering/skills/contract-first/SKILL.md
-index a828bd60db452daa6b4edaf4e6cc02d192b99071..269b34a0b31cd21abe15e9450b0d9b3a1a7159ac 100644
+index a828bd60db452daa6b4edaf4e6cc02d192b99071..626d080b2f0cf0b636df6270e4a9337f62e69681 100644
 --- a/engineering/skills/contract-first/SKILL.md
 +++ b/engineering/skills/contract-first/SKILL.md
-@@ -1,10 +1,10 @@
+@@ -1,8 +1,6 @@
  ---
  name: contract-first
 -description: Coordinate frontend/backend or service-to-service work through one authoritative machine-checkable contract (OpenAPI, AsyncAPI, Protocol Buffers, or JSON Schema), with generated consumer types and contract-verified integration. Use when parallel consumer and provider work must evolve an API or event schema without field drift, mock/production shape mismatch, or one side silently redefining the interface.
@@ -11,8 +11,4 @@ index a828bd60db452daa6b4edaf4e6cc02d192b99071..269b34a0b31cd21abe15e9450b0d9b3a
 +description: Align independently deployed API or event consumers and providers using a versioned schema, compatible fixtures and contract tests. Use for "the client rejects null" or "will the old consumer still work?" Report compatibility by consumer and version.
  ---
  
-+Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
-+
  # Contract-First Collaboration
- 
- Coordinate frontend/backend or service-to-service work through one authoritative,

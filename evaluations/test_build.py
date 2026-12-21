@@ -55,9 +55,8 @@ class Build(unittest.TestCase):
         }.items():
             body = (ROOT/'data'/'skills'/name/'SKILL.md').read_text().split('---', 2)[2]
             if name in ('pytorch-patterns','structured-text-extraction'):
-                path = ROOT/'data'/'skills'/name/'knowledge-base/local-rules.md'
-                self.assertIn('](knowledge-base/local-rules.md)', body)
-                self.assertTrue(path.is_file())
-                body += '\n' + path.read_text().split('---', 2)[-1]
+                for path in sorted((ROOT/'data'/'skills'/name/'knowledge-base').glob('*.md')):
+                    self.assertIn('](knowledge-base/' + path.name + ')', body)
+                    body += '\n' + path.read_text()
             for term in terms:
                 self.assertIn(term, body, name)

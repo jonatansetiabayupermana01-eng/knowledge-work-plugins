@@ -4,7 +4,9 @@ description: Audit changed local plugin skills from an explicit file list or a s
 disable-model-invocation: true
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions. Inspect only the supplied file list, avoiding global settings and personal logs.
+Inspect only the supplied file list, avoiding global settings and personal logs.
+
+Read [knowledge-base/plugin-scan.md](knowledge-base/plugin-scan.md) when choosing which skills to review, running the quick scan, or judging a skill.
 
 # skill-stocktake
 

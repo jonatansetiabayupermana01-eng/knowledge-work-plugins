@@ -3,7 +3,7 @@ name: database-migrations
 description: Plan or implement database schema changes, data backfills and index rollouts. Use for "rename this column without downtime" or "resume an interrupted backfill". Include mixed-version compatibility, lock risks, recovery and verification.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
+Read [knowledge-base/rollout-checks.md](knowledge-base/rollout-checks.md) when planning a migration on a live database, running a backfill, or describing recovery.
 
 # Database Migration Patterns
 

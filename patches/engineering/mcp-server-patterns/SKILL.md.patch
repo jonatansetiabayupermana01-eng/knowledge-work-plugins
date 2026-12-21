@@ -1,5 +1,5 @@
 diff --git a/engineering/skills/mcp-server-patterns/SKILL.md b/engineering/skills/mcp-server-patterns/SKILL.md
-index 503c31bad5ef287368e3badf23226314fad68dbe..b3e8836cb0d44225224e42a8af52fe1779b112ca 100644
+index 503c31bad5ef287368e3badf23226314fad68dbe..5f5de1a2d04c788b1552ca1b095056b5f7f84ade 100644
 --- a/engineering/skills/mcp-server-patterns/SKILL.md
 +++ b/engineering/skills/mcp-server-patterns/SKILL.md
 @@ -1,10 +1,10 @@
@@ -11,7 +11,7 @@ index 503c31bad5ef287368e3badf23226314fad68dbe..b3e8836cb0d44225224e42a8af52fe17
 +description: Design, implement or debug a Model Context Protocol server. Use for "my client cannot see this tool", resource and prompt registration, transport selection or validating tool arguments. Return the server design or fix and client checks.
  ---
  
-+Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++Read [knowledge-base/server-checks.md](knowledge-base/server-checks.md) when writing a stdio server, defining a tool's input and access, or checking a server with a client.
 +
  # MCP Server Patterns
  

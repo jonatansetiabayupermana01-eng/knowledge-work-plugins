@@ -3,7 +3,7 @@ name: mcp-server-patterns
 description: Design, implement or debug a Model Context Protocol server. Use for "my client cannot see this tool", resource and prompt registration, transport selection or validating tool arguments. Return the server design or fix and client checks.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
+Read [knowledge-base/server-checks.md](knowledge-base/server-checks.md) when writing a stdio server, defining a tool's input and access, or checking a server with a client.
 
 # MCP Server Patterns
 

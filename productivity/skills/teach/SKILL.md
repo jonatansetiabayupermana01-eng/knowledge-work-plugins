@@ -3,7 +3,9 @@ name: teach
 description: Teach a concept or practical skill through a short lesson, guided practice, and feedback. Use for tutoring or step-by-step learning when the learner wants to build understanding.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
+Read [knowledge-base/workspace-files.md](knowledge-base/workspace-files.md) when about to create or update a file in the teaching workspace.
+
+Read [knowledge-base/feedback-loop.md](knowledge-base/feedback-loop.md) when judging a learner's level or responding to their answer.
 
 The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
 

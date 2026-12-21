@@ -1,8 +1,8 @@
 diff --git a/engineering/skills/api-design/SKILL.md b/engineering/skills/api-design/SKILL.md
-index 655d730e64492b997bded91038c52f75398c5563..a120bb27d93b43272c3e9181d7919c9a6f3f9dac 100644
+index 655d730e64492b997bded91038c52f75398c5563..c9b5ad8f91f0f93649f3cef02f6fa89267426851 100644
 --- a/engineering/skills/api-design/SKILL.md
 +++ b/engineering/skills/api-design/SKILL.md
-@@ -1,10 +1,10 @@
+@@ -1,10 +1,12 @@
  ---
  name: api-design
 -description: REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs. Use when designing or reviewing REST endpoints, resource names, status codes, pagination, or versioning.
@@ -11,7 +11,9 @@ index 655d730e64492b997bded91038c52f75398c5563..a120bb27d93b43272c3e9181d7919c9a
 +description: Design REST endpoints, HTTP semantics, pagination, filtering, retries and error responses. Use for "how should this collection paginate?" or "what should POST return?" For mismatched client and server schemas use contract-first.
  ---
  
-+Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++Read [knowledge-base/pagination.md](knowledge-base/pagination.md) when a list endpoint is sorted by a field that can repeat, such as a timestamp.
++
++Read [knowledge-base/requests.md](knowledge-base/requests.md) when defining accepted fields, filters or sorts, or a write that callers may retry.
 +
  # API Design Patterns
  

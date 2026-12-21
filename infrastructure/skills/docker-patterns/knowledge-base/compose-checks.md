@@ -1,24 +1,27 @@
-# Compose checks
+# What Compose actually built
 
-## Confirm what was built
+Carried over from the fork's own version of this skill (used until 2026-12-20). No failure has been recorded yet, so each entry is ranked Needs a case.
 
-Identify the project name, Compose files in merge order, active profiles and selected build target. Compare the resulting ports, mounts and command with the intended environment. A development override can expose a debugger or mask files copied into the image. Review redacted fields only.
+## Check the merged configuration
 
-For reproducible builds, check the base image digest, platform, dependency lock and build context. Exclude local secrets, caches and unrelated outputs with `.dockerignore`. Pass private build inputs through secret mounts. Keep compilers and development dependencies in the builder stage. Verify the final stage contains the runtime files and that its user can write only to intended locations.
+**Type:** rule
 
-## Follow a connection
+**Rule:** Identify the project name, the Compose files in merge order, active profiles and the build target, and compare the resulting ports, mounts and command with the intended environment; on a trusted project, `docker compose config --quiet` validates the model. Read only redacted values. Propose a diff or diagnosis without starting services or removing volumes.
 
-| Symptom | Evidence to compare |
-|---|---|
-| Browser reaches the web app but API calls fail | Browser-visible URL versus internal Compose service name |
-| API cannot resolve the database | Service name, aliases and overlapping networks |
-| Name resolves but connection fails | Container port, listening interface, readiness and retry timing |
-| Development works but deployment fails | Selected target, override files, runtime user and mounted paths |
+**Reason:** SKILL.md > Override Files shows that overrides load automatically but not how to see their combined effect; a development override can publish a debugger or hide files copied into the image.
 
-For example, a web service and API can share a front network while the API and database share a back network. The API connects to the database service on its container port. Leave the database port unpublished if only that network needs it.
+**Trigger case:** none yet.
 
-## Identify the durable copy
+**Evidence:** none yet.
 
-Trace a sample record to the application's actual data directory. Match the mount destination to its source and verify ownership. A named volume can change identity when the Compose project name changes. A bind mount can hide the files beneath its destination. Check both before concluding data was lost.
+## Build inputs and risky settings
 
-For an authorized disposable test, record a synthetic marker, recreate the service with the same storage and verify the marker. A restart alone can preserve the container's writable layer. For recovery, restore a backup to separate storage and compare the marker and record count. Keep the original volume untouched.
+**Type:** rule
+
+**Rule:** Check the dependency lock, platform and build context, pass private build inputs through secret mounts, and confirm the final stage holds only runtime files and its user can write only where intended. Flag privileged mode or a mounted engine socket for explicit justification.
+
+**Reason:** SKILL.md > Dockerfile Hardening covers tags, users and secrets in layers, but not build-time secrets or the engine socket.
+
+**Trigger case:** none yet.
+
+**Evidence:** none yet.

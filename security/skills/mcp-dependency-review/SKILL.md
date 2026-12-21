@@ -5,7 +5,7 @@ description: Statically inspect MCP server configuration for mutable npm, Python
 
 # MCP Dependency Review
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/edge-cases.md](knowledge-base/edge-cases.md) when a server uses a remote URL, a file does not parse, or a fix needs rechecking.
 
 Use this skill to review MCP configuration for package references that can resolve to different code after the configuration itself was approved.
 

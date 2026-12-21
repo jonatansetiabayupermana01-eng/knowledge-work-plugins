@@ -3,7 +3,7 @@ name: to-questionnaire
 description: Draft an asynchronous questionnaire or meeting worksheet for someone else whose information is needed to make a decision. Use when the user wants questions to send to a stakeholder, vendor, or subject expert.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
+Read [knowledge-base/question-limits.md](knowledge-base/question-limits.md) when writing the questions.
 
 Turn something the user can't answer alone into a **questionnaire**: a Markdown document they hand to one person to fill in async, or fill out together over a meeting. The recipient holds knowledge the user lacks; the questionnaire pulls it out of them.
 

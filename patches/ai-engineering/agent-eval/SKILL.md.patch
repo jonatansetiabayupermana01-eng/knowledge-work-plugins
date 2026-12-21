@@ -1,8 +1,8 @@
 diff --git a/ai-engineering/skills/agent-eval/SKILL.md b/ai-engineering/skills/agent-eval/SKILL.md
-index c082704f19ad58e8f0aa986a25f1da0b29809922..b7caff7593091b1f97214abd3cdba566ab2fd237 100644
+index c082704f19ad58e8f0aa986a25f1da0b29809922..38d4b38a9a844cade201705ec855db7767a9c908 100644
 --- a/ai-engineering/skills/agent-eval/SKILL.md
 +++ b/ai-engineering/skills/agent-eval/SKILL.md
-@@ -1,14 +1,12 @@
+@@ -1,14 +1,14 @@
  ---
  name: agent-eval
 -description: Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, and consistency metrics. Use when choosing between coding agents, or when a change to an agent setup needs measured pass rate, cost, and time rather than an impression.
@@ -15,7 +15,9 @@ index c082704f19ad58e8f0aa986a25f1da0b29809922..b7caff7593091b1f97214abd3cdba566
  
  # Agent Eval Skill
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/run-matching.md](knowledge-base/run-matching.md) when comparing recorded runs, or when no runs exist yet.
++
++Read [knowledge-base/scoring.md](knowledge-base/scoring.md) when computing success rates, time or cost per success.
 +
  A lightweight CLI tool for comparing coding agents head-to-head on reproducible tasks. Every "which coding agent is best?" comparison runs on vibes — this tool systematizes it.
  

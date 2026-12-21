@@ -3,7 +3,9 @@ name: wayfinder
 description: Map a large product decision across multiple sessions when the destination is clear but several dependent choices remain open. Use for "map the open decisions for our launch" or "resume last week’s decision map." Return dependencies between choices before scheduling work.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions. Keep decisions in the reply unless the user asks to publish them.
+Keep decisions in the reply unless the user asks to publish them.
+
+Read [knowledge-base/reply-map.md](knowledge-base/reply-map.md) when the map is kept in the reply, when wiring dependencies, or when resuming a map.
 
 A loose idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Wayfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the repo's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
 

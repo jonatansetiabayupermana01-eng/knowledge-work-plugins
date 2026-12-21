@@ -3,7 +3,9 @@ name: decision-interview
 description: Interview the user to resolve a specific choice when asked to "grill me" or "ask me one question at a time." Use for a live dialogue ending in a decision summary. Leave open-ended product ideation and questionnaires for someone else to their own workflows.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions. Ask one question at a time.
+Ask one question at a time.
+
+Read [knowledge-base/closing-check.md](knowledge-base/closing-check.md) when the decision is nearly settled and the closing summary is next.
 
 Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
 

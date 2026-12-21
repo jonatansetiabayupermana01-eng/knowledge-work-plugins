@@ -5,7 +5,7 @@ description: Build or repair a Manim Community scene, including animated proofs,
 
 # Manim Video
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/accuracy-checks.md](knowledge-base/accuracy-checks.md) when a scene shows formulas, data or measured values.
 
 Use Manim for technical explainers where motion, structure, and clarity matter more than photorealism.
 

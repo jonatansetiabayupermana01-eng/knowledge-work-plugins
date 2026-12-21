@@ -5,7 +5,7 @@ description: Diagnose why an LLM application's behavior differs between a direct
 
 # Agent Architecture Audit
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/trace-comparison.md](knowledge-base/trace-comparison.md) when the audit starts from one bad response, or when collecting or replaying traces.
 
 A diagnostic workflow for agent systems that hide failures behind wrapper layers, stale memory, retry loops, or transport/rendering mutations.
 
