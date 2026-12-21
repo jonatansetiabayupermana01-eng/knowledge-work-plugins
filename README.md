@@ -59,6 +59,24 @@ data/skills/data-visualization/
 - **Auto-sync, local patch re-applied (53):** 33 ECC and Matt Pocock skills, 19 Anthropic skills changed here and `extract-design-md` from Stitch. The local changes are stored as patches and applied again on top of the new upstream text. A skill whose patch conflicts, or whose checks fail after the update, stays unchanged and is named in the pull request for a manual merge.
 - **Not auto-synced (13):** `motion-design`, `literature-review`, `research`, `homelab-network-setup`, `security-review`, `commit-and-pr` and `implement` combine several sources; `frontend-design-direction` and `remotion-video-creation` stay on the fork version until they match upstream in a new test; `prompt-enhancer`, `machine-learning` and `validate-model` are written here; `planning` keeps the fork text because its ECC source is a different skill.
 
+<details>
+<summary>Every skill by update group and source (93)</summary>
+
+| Update | Source | Skills |
+|---|---|---|
+| Auto-sync, copied as is | Anthropic (27) | `build-dashboard`, `competitive-brief`, `cowork-plugin-customizer`, `design-critique`, `design-handoff`, `design-system`, `digest`, `explore-data`, `incident-response`, `knowledge-synthesis`, `memory-management`, `metrics-review`, `product-brainstorming`, `research-synthesis`, `roadmap-update`, `source-management`, `sql-queries`, `stakeholder-update`, `standup`, `start`, `synthesize-research`, `task-management`, `tech-debt`, `update`, `user-research`, `ux-copy`, `write-query` |
+| Auto-sync, local patch re-applied | Anthropic (19) | `accessibility-review`, `analyze`, `architecture`, `code-review`, `create-cowork-plugin`, `create-viz`, `data-context-extractor`, `data-visualization`, `debug`, `deploy-checklist`, `documentation`, `search`, `search-strategy`, `sprint-planning`, `statistical-analysis`, `system-design`, `testing-strategy`, `validate-data`, `write-spec` |
+| Auto-sync, local patch re-applied | ECC (25) | `agent-architecture-audit`, `agent-eval`, `agent-security-hardening`, `api-design`, `benchmark`, `blender-motion-state-inspection`, `contract-first`, `database-migrations`, `deployment-patterns`, `docker-patterns`, `eval-harness`, `kubernetes-patterns`, `manim-video`, `mcp-dependency-review`, `mcp-server-patterns`, `network-config-validation`, `network-interface-health`, `python-testing`, `pytorch-patterns`, `recsys-pipeline-architect`, `scholar-evaluation`, `skill-stocktake`, `structured-text-extraction`, `terraform-patterns`, `video-editing` |
+| Auto-sync, local patch re-applied | Matt Pocock (8) | `decision-interview`, `handoff`, `prototype`, `retro`, `teach`, `to-questionnaire`, `wayfinder`, `writing-for-agents` |
+| Auto-sync, local patch re-applied | Google Stitch (1) | `extract-design-md` |
+| Not auto-synced: combines several sources | ECC, Matt Pocock (7) | `commit-and-pr`, `homelab-network-setup`, `implement`, `literature-review`, `motion-design`, `research`, `security-review` |
+| Not auto-synced: held on the fork version | ECC (fork rewrite) (2) | `frontend-design-direction`, `remotion-video-creation` |
+| Not auto-synced: written in this fork | Own text; ECC credited where used (4) | `machine-learning`, `planning`, `prompt-enhancer`, `validate-model` |
+
+`prompt-enhancer` is the owner's own text with no upstream source. `machine-learning`, `validate-model` and `planning` are fork guides that credit ECC material. The combined skills mix sources as listed in [SKILL-SOURCES.md](SKILL-SOURCES.md): `research`, `commit-and-pr` and `implement` draw on Matt Pocock, the others on ECC. External marketplace entries are not copied into this repository and are not in the table: `impeccable` (pbakaus/impeccable), `taste-skill` (Leonxlnx/taste-skill) and `financial-advisors` (anthropics/claude-for-financial-advisors), each pinned to a commit.
+
+</details>
+
 The rest of the Anthropic repository (other plugins, READMEs) is still merged by hand. A second monthly workflow ([upstream-license-check](.github/workflows/upstream-license-check.yml)) opens an issue when upstream licenses change or Anthropic has commits this fork lacks.
 
 **Installing this fork.** The marketplace ID is `work-plugins`, because Claude Code reserves `knowledge-work-plugins` for Anthropic's own repository. Install plugins as `data@work-plugins` and so on; plugin and skill names are unchanged. Plugin READMEs copied unchanged from upstream still show `@knowledge-work-plugins`; use `@work-plugins` with this fork. Anthropic's `claude-for-financial-advisors` is listed as `financial-advisors`, because names starting with `claude-` are only allowed in Anthropic's own marketplace; it installs the same Anthropic plugin. The Cowork directory at claude.com/plugins installs the upstream versions. To get this fork's versions, use the Claude Code commands under [Getting Started](#getting-started), or register a local checkout from the directory that holds this README:
