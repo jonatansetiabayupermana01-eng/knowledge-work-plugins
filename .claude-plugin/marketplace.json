@@ -221,7 +221,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/planetscale/claude-plugin.git",
-        "sha": "95c80f9f391be9b1b6172bf82d4191e1ec11b637"
+        "sha": "9a751507d20b4c309d95fce742408d27619e9b15"
       },
       "homepage": "https://planetscale.com/"
     },
