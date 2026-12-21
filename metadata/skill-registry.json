@@ -220,11 +220,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/recsys-pipeline-architect/SKILL.md"
       ],
-      "sha256": "019e35f7c7859d59d4b6e478b8004e3c22c5a44275ef223607171e9cb30b2175",
+      "sha256": "99b48c85f986fec4e242841d33e873c054fd7964a81194cac3824c108befdcbf",
       "base_sha256": "309fe65f0ffdb44b62005c63ab9f460ddbe813f994e010316f7a2e55fc52e436",
       "files": {
-        "SKILL.md": "019e35f7c7859d59d4b6e478b8004e3c22c5a44275ef223607171e9cb30b2175",
-        "knowledge-base/local-rules.md": "e9e0a6002bdbe8f979f7e0ed2a018d2a64c8d76002762af570306e317a3754b4"
+        "SKILL.md": "99b48c85f986fec4e242841d33e873c054fd7964a81194cac3824c108befdcbf",
+        "knowledge-base/replay-and-eval.md": "943e850a7ebbee0ee8596adfa51f4b6a42e624b3e9374c15763bce24ffde0ad0",
+        "knowledge-base/selection-rules.md": "86a7240862ec5f3e61e8c32ce5713c5decbee107433dd826b7fcbc14f212b1fa"
       }
     },
     {
@@ -1249,11 +1250,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-security-hardening/SKILL.md"
       ],
-      "sha256": "47328bb4d26b901c8337466c8aef77d3a8adfcc914aab45420c90f67739e66b8",
+      "sha256": "25a62858d75ca92443f7830087e64cd497a5e4ce7fea60b690709764d2b92187",
       "base_sha256": "0e0895ada90aa8fa085e4257961ebe15f2dff43b843785b1533d4c731186ad81",
       "files": {
-        "SKILL.md": "47328bb4d26b901c8337466c8aef77d3a8adfcc914aab45420c90f67739e66b8",
-        "knowledge-base/local-rules.md": "7c8dcd56da3b690a16031b2076dd4055b0e2b656cb077f9b9743643eed6e2c22"
+        "SKILL.md": "25a62858d75ca92443f7830087e64cd497a5e4ce7fea60b690709764d2b92187",
+        "knowledge-base/injection-fixture.md": "07ea2bfb88e0af2e44466b6521e1ae8ba0f3833280cd524742c04a5ae362ef68"
       }
     },
     {
@@ -1263,11 +1264,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mcp-dependency-review/SKILL.md"
       ],
-      "sha256": "c63ef25ef4771a827c100ccb2f47d41578d2f7fd5fe3c29e02c1373395adbd31",
+      "sha256": "cd72f4968dc3f93322cfe0399b013a3f8f4ef0ced640cdd7d8b110cf8b192125",
       "base_sha256": "766536baa981710a85c8f761675f6a57f58600fff42b23ccf6171606180f4c12",
       "files": {
-        "SKILL.md": "c63ef25ef4771a827c100ccb2f47d41578d2f7fd5fe3c29e02c1373395adbd31",
-        "knowledge-base/local-rules.md": "030f209ce1829f120a836f2a169379552a8ba90d718ea6c6eb606af96147faf7"
+        "SKILL.md": "cd72f4968dc3f93322cfe0399b013a3f8f4ef0ced640cdd7d8b110cf8b192125",
+        "knowledge-base/edge-cases.md": "0bfcf34a023213d00a54b2058da5751fa818fe545d692659cbdfa9eb721b89b6"
       }
     },
     {
@@ -1297,12 +1298,13 @@
         "https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md"
       ],
       "base_sha256": null,
-      "sha256": "b6f84ccf3a7c32a336c24ecd7f0656e7da3931d706e742127bc22e43ba63dbb5",
+      "sha256": "0552f364a5b7a176790e5ce1dd0b17f03503a4ae462f5ff0deda2375597389af",
       "files": {
         "LICENSE": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42",
-        "SKILL.md": "b6f84ccf3a7c32a336c24ecd7f0656e7da3931d706e742127bc22e43ba63dbb5",
+        "SKILL.md": "0552f364a5b7a176790e5ce1dd0b17f03503a4ae462f5ff0deda2375597389af",
         "examples/DESIGN.md": "9a14478effd073d9fefc1f0e1084aab299078603d248406f1381462cd5a01c26",
-        "knowledge-base/local-rules.md": "a889bcc363edbcc624d275adbaa635394d2e548c67c4625377cc3df977c55b0c",
+        "knowledge-base/other-tools.md": "73de71f88c0aae4a376cdabf1a3dbd76c8fd66113a6cebc9bb2af7abf001d6de",
+        "knowledge-base/output-paths.md": "f540e528ffeb3077c706d453e089fd7fe5bc54fc0d34a4c23fd613c56bc5759e",
         "references/angular.md": "d43ea54ae1fb25d72f4d2ae28df73bf3c16b92d9da35a6638f5aa572ceeff8b3",
         "references/plain-css.md": "a4e7a8efa8d8d7b33a214a4b146263bb029ba4ead478305436e7bb7ebeace80a",
         "references/react-tailwind.md": "9b48abffd0240e7721edaa1526674699fbaaab5838efb5fac0276b7e5efc8e15",

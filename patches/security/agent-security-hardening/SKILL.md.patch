@@ -1,5 +1,5 @@
 diff --git a/security/skills/agent-security-hardening/SKILL.md b/security/skills/agent-security-hardening/SKILL.md
-index 726cd3e2e01e7b03103c98639585868dd3afc392..37aa4e09f56e75c577b016443cb49b584c06fca5 100644
+index 726cd3e2e01e7b03103c98639585868dd3afc392..8009c2da8796925237468821f9041f32bc8e526e 100644
 --- a/security/skills/agent-security-hardening/SKILL.md
 +++ b/security/skills/agent-security-hardening/SKILL.md
 @@ -1,12 +1,12 @@
@@ -13,7 +13,7 @@ index 726cd3e2e01e7b03103c98639585868dd3afc392..37aa4e09f56e75c577b016443cb49b58
  
  # Agent Security Hardening
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/injection-fixture.md](knowledge-base/injection-fixture.md) when proving a tool or tenant boundary, or when reviewing without a live system.
 +
  Harden the boundaries where an agent turns untrusted data into filesystem, network, memory, or tool actions. Produce concrete controls and tests for the framework being reviewed; a checklist without enforcement evidence is incomplete.
  

@@ -1,8 +1,8 @@
 diff --git a/design/skills/extract-design-md/SKILL.md b/design/skills/extract-design-md/SKILL.md
-index bce30aee446e314a43dbd8393dbfe2120fd57076..8a69e59dceb051cf9445279085f58e538d5f6f3a 100644
+index bce30aee446e314a43dbd8393dbfe2120fd57076..47bb12a426d3238bd4ba029c8f80b4bd8456a76d 100644
 --- a/design/skills/extract-design-md/SKILL.md
 +++ b/design/skills/extract-design-md/SKILL.md
-@@ -1,28 +1,18 @@
+@@ -1,28 +1,20 @@
  ---
 -name: stitch::extract-design-md
 +name: extract-design-md
@@ -31,11 +31,13 @@ index bce30aee446e314a43dbd8393dbfe2120fd57076..8a69e59dceb051cf9445279085f58e53
 +allowed-tools: Bash, Read, Write, WebFetch
  ---
  
-+<!-- Modified from google-labs-code/stitch-skills (plugins/stitch-design/skills/extract-design-md at 10b1e077b1f59054af29a3bce87988741f4784e3), Apache-2.0. Changes: local header and the pointer to knowledge-base/local-rules.md. See LICENSE in this folder. -->
++<!-- Modified from google-labs-code/stitch-skills (plugins/stitch-design/skills/extract-design-md at 10b1e077b1f59054af29a3bce87988741f4784e3), Apache-2.0. Changes: local header and pointer lines to files in knowledge-base/. See LICENSE in this folder. -->
 +
  # Extract Design System from Frontend Code
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/output-paths.md](knowledge-base/output-paths.md) when choosing where to write DESIGN.md, working files or the live-URL screenshot.
++
++Read [knowledge-base/other-tools.md](knowledge-base/other-tools.md) when writing the generation notes or handing the design system to another tool.
 +
  Analyze frontend source code to extract a comprehensive design system document
  (DESIGN.md) that captures the project's visual language — colors, typography,

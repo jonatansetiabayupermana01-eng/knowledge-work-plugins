@@ -18,6 +18,11 @@ Existing plugin directories and skill IDs remain intact. The marketplace ID is `
 | [security](security/README.md) | 3 | 3 | 0 |
 
 
+## Unreleased · 2026-12-21
+
+- The 34 `knowledge-base/local-rules.md` copies of the fork's old guides are replaced by entries in the skill-knowledge-base template. Content the upstream skill already covers, and preferences with no failure behind them, are dropped; `contract-first` keeps no entry. Pointer lines now say when to read each file, without "before answering" or local priority. Conflicts with the upstream text are labelled `CORRECTION`. Carried-over entries are marked Needs a case.
+- `kubernetes-patterns` drops `references/object-checks.md`, a fork-local file reached only through its local rules; the uncovered parts are knowledge-base entries now. `cpu-step.md` and `order-parser.md` get their own pointer lines.
+
 ## 1.3 · 2026-12-20
 
 - The marketplace is renamed `work-plugins`, because Claude Code reserves `knowledge-work-plugins` for Anthropic. Anthropic's financial advisors plugin is listed as `financial-advisors`. See [maintenance](MAINTENANCE.md) for moving an existing install.

@@ -1,5 +1,5 @@
 diff --git a/security/skills/mcp-dependency-review/SKILL.md b/security/skills/mcp-dependency-review/SKILL.md
-index 4b08af8b05d44a0301693fc025a60ca5f4e8ee6d..4e36fcff6b8789fed6363253aebf0924da1b9545 100644
+index 4b08af8b05d44a0301693fc025a60ca5f4e8ee6d..83c7ca99a17320c309ae7c25bb54d29ddd27b002 100644
 --- a/security/skills/mcp-dependency-review/SKILL.md
 +++ b/security/skills/mcp-dependency-review/SKILL.md
 @@ -1,12 +1,12 @@
@@ -13,7 +13,7 @@ index 4b08af8b05d44a0301693fc025a60ca5f4e8ee6d..4e36fcff6b8789fed6363253aebf0924
  
  # MCP Dependency Review
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/edge-cases.md](knowledge-base/edge-cases.md) when a server uses a remote URL, a file does not parse, or a fix needs rechecking.
 +
  Use this skill to review MCP configuration for package references that can resolve to different code after the configuration itself was approved.
  
