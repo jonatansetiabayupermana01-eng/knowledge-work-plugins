@@ -1187,11 +1187,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/blender-motion-state-inspection/SKILL.md"
       ],
-      "sha256": "d3cc31c63227c0e468dd6a3e7d52977529469c178f54620a3f73e4d8cb6513b8",
+      "sha256": "41fd44c31a1ee2529081fa8bf9f0a5666ad0699183454e2b22a6bb2addd0d3f3",
       "base_sha256": "85f6ad9b0a54de1e4f6ff93ae0d681da25ffcdfe1fc67b9e3261fe1b6da11ee5",
       "files": {
-        "SKILL.md": "d3cc31c63227c0e468dd6a3e7d52977529469c178f54620a3f73e4d8cb6513b8",
-        "knowledge-base/local-rules.md": "3b6e2aea746332bef9bdbd7d6b98a64593f8b3c5b2609fd23d8c8b2f12140277"
+        "SKILL.md": "41fd44c31a1ee2529081fa8bf9f0a5666ad0699183454e2b22a6bb2addd0d3f3",
+        "knowledge-base/contact-measurement.md": "cd73df3a310afa1bea066b089669c305671f13c7fc62134bc751abec2271e502",
+        "knowledge-base/file-safety.md": "6728565825b5c4a33b8a42a23a6e9cffa026479ade2f01d40467c40d550952de"
       }
     },
     {
@@ -1201,12 +1202,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/manim-video/SKILL.md"
       ],
-      "sha256": "c750aba5b6445916bda5f163a32e012721e55837bb85947eb7cdd94355713d57",
+      "sha256": "67bd522515500ea2c79322600cb5f6c4b6d1c33efd0ca5d338602b020564b34a",
       "base_sha256": "bb890b019664a995ca2bf6c08add444a85099caf4c0085de50e9ad6f62d62d5f",
       "files": {
-        "SKILL.md": "c750aba5b6445916bda5f163a32e012721e55837bb85947eb7cdd94355713d57",
+        "SKILL.md": "67bd522515500ea2c79322600cb5f6c4b6d1c33efd0ca5d338602b020564b34a",
         "assets/network_graph_scene.py": "5d8ef9a5c55b244610a910229d195b10a5bb0b7d7e2add584b9915be6aa8a306",
-        "knowledge-base/local-rules.md": "687c7b44b5704ebb3901ec41ec0fbcf99a4ff096b1832602dd18878a838c7281"
+        "knowledge-base/accuracy-checks.md": "993a28c4efe4bb429bccc262e5059d2c5ff1dc628e92b4924ae42a74f12b48fc"
       }
     },
     {
@@ -1229,15 +1230,16 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/video-editing/SKILL.md"
       ],
-      "sha256": "b724791bf4434f239fec0609394d1323c2c7e4af03f47078c9dcf8b2ea355df1",
+      "sha256": "945206d14af70edae129b52844dae957e51d44bb2d6e4e9469e3d09235f0f38c",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "b724791bf4434f239fec0609394d1323c2c7e4af03f47078c9dcf8b2ea355df1",
+        "SKILL.md": "945206d14af70edae129b52844dae957e51d44bb2d6e4e9469e3d09235f0f38c",
         "assets/fusion/ito-production-v1/README.md": "fbae2d79d7f0ac1bdf0ac5c8b2ffb969f7737321e3e8f87faa5d7d12b9e3181e",
         "assets/fusion/ito-production-v1/provenance.json": "04f255db2e35f3bf062faf183a0ac1cfadede5c5a8b9fbcb1b813b7f600c06c6",
         "assets/fusion/ito-v28/README.md": "b24ba1f873aa5f4bb178719995b0f06af6c6d5a46c5e48daaa79e4d562fff2f1",
         "assets/fusion/ito-v28/provenance.json": "9306a1b61b1c4b1b4c28b2e2a223894558e3dfa8da53b5f884c6e0fcf81c7594",
-        "knowledge-base/local-rules.md": "34f72ef9fff1be9b7b8f48dbb3ce9f7a87a0057fb4657676bd89ebea65364766"
+        "knowledge-base/precise-cuts.md": "d50eacb39c26153d3eb28f8db4cab0fac3bd6c23749078e918392b1a9c9cc4ff",
+        "knowledge-base/source-handling.md": "60ef1d9e1996d523548766c16ec6f611e1015b43416e2c83de5b2a225b43c695"
       }
     },
     {

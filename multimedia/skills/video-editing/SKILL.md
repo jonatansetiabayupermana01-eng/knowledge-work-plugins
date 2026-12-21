@@ -3,7 +3,9 @@ name: video-editing
 description: Edit existing footage, trim takes, combine clips, synchronize sound, add captions or reframe an interview or demo. Use when the main deliverable is an edit of source footage or a timecoded cut list.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
+Read [knowledge-base/precise-cuts.md](knowledge-base/precise-cuts.md) when cutting a segment at an exact time.
+
+Read [knowledge-base/source-handling.md](knowledge-base/source-handling.md) when receiving footage, sending it to a service, or checking an export.
 
 # Video Editing
 

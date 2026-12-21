@@ -5,7 +5,9 @@ description: Inspect an existing Blender rig or animation for foot sliding, reta
 
 # Blender Motion State Inspection
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/file-safety.md](knowledge-base/file-safety.md) when opening a .blend file, or when only images are available.
+
+Read [knowledge-base/contact-measurement.md](knowledge-base/contact-measurement.md) when checking foot contact, sliding or ground penetration.
 
 ## When to Use
 

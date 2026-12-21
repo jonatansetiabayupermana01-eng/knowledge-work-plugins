@@ -1,5 +1,5 @@
 diff --git a/multimedia/skills/manim-video/SKILL.md b/multimedia/skills/manim-video/SKILL.md
-index 2e2121a14b513634fa2fde71aba48f614408ad82..e8fbb2001b4173351e9139dc06eed96da0234383 100644
+index 2e2121a14b513634fa2fde71aba48f614408ad82..653e918c2bfe182b3c7cab9f0f073edeaa8a1a59 100644
 --- a/multimedia/skills/manim-video/SKILL.md
 +++ b/multimedia/skills/manim-video/SKILL.md
 @@ -1,12 +1,12 @@
@@ -13,7 +13,7 @@ index 2e2121a14b513634fa2fde71aba48f614408ad82..e8fbb2001b4173351e9139dc06eed96d
  
  # Manim Video
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/accuracy-checks.md](knowledge-base/accuracy-checks.md) when a scene shows formulas, data or measured values.
 +
  Use Manim for technical explainers where motion, structure, and clarity matter more than photorealism.
  
