@@ -66,6 +66,8 @@ python3 -I -B evaluations/check_data.py
 python3 -I -B -m unittest discover -s evaluations
 ```
 
+[checks](.github/workflows/checks.yml) runs `scripts/check.sh` with these dependencies on every pull request and push to main, and fails when `metadata/skill-audit.json` is stale.
+
 Set SKILL_CACHE to reuse a verified directory offline. Fetch checks each SHA-256, including the legacy Anthropic tokenizer. The cache defaults to ~/.cache/knowledge-work-plugins. A corrupt file fails verification. Remove only that cache entry before fetching again. To reconstruct managed outputs in a disposable checkout use build.py --restore. This overwrites managed outputs. The default is read-only.
 
 The frozen baseline uses NFKC and the pinned legacy tokenizer on each description separately. Compare all descriptions and the subset allowing model invocation. Neither sum may grow. This is a consistent proxy for comparisons, not a billable Claude count. The guide total includes frontmatter and excludes optional files. Review descriptions above 100 tokens and lexical pairs at Jaccard 0.25 or higher. Vocabulary overlap alone cannot establish a routing error.
