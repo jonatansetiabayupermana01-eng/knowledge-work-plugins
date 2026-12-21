@@ -12,6 +12,43 @@
       "assets/network_graph_scene.py": "affaan-m/ECC/skills/manim-video/assets/network_graph_scene.py"
     }
   },
+  "multimedia/remotion-video-creation": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
+      "rules/3d.md": "affaan-m/ECC/skills/remotion-video-creation/rules/3d.md",
+      "rules/animations.md": "affaan-m/ECC/skills/remotion-video-creation/rules/animations.md",
+      "rules/assets.md": "affaan-m/ECC/skills/remotion-video-creation/rules/assets.md",
+      "rules/assets/charts-bar-chart.tsx": "affaan-m/ECC/skills/remotion-video-creation/rules/assets/charts-bar-chart.tsx",
+      "rules/assets/text-animations-typewriter.tsx": "affaan-m/ECC/skills/remotion-video-creation/rules/assets/text-animations-typewriter.tsx",
+      "rules/assets/text-animations-word-highlight.tsx": "affaan-m/ECC/skills/remotion-video-creation/rules/assets/text-animations-word-highlight.tsx",
+      "rules/audio.md": "affaan-m/ECC/skills/remotion-video-creation/rules/audio.md",
+      "rules/calculate-metadata.md": "affaan-m/ECC/skills/remotion-video-creation/rules/calculate-metadata.md",
+      "rules/can-decode.md": "affaan-m/ECC/skills/remotion-video-creation/rules/can-decode.md",
+      "rules/charts.md": "affaan-m/ECC/skills/remotion-video-creation/rules/charts.md",
+      "rules/compositions.md": "affaan-m/ECC/skills/remotion-video-creation/rules/compositions.md",
+      "rules/display-captions.md": "affaan-m/ECC/skills/remotion-video-creation/rules/display-captions.md",
+      "rules/extract-frames.md": "affaan-m/ECC/skills/remotion-video-creation/rules/extract-frames.md",
+      "rules/fonts.md": "affaan-m/ECC/skills/remotion-video-creation/rules/fonts.md",
+      "rules/get-audio-duration.md": "affaan-m/ECC/skills/remotion-video-creation/rules/get-audio-duration.md",
+      "rules/get-video-dimensions.md": "affaan-m/ECC/skills/remotion-video-creation/rules/get-video-dimensions.md",
+      "rules/get-video-duration.md": "affaan-m/ECC/skills/remotion-video-creation/rules/get-video-duration.md",
+      "rules/gifs.md": "affaan-m/ECC/skills/remotion-video-creation/rules/gifs.md",
+      "rules/images.md": "affaan-m/ECC/skills/remotion-video-creation/rules/images.md",
+      "rules/import-srt-captions.md": "affaan-m/ECC/skills/remotion-video-creation/rules/import-srt-captions.md",
+      "rules/lottie.md": "affaan-m/ECC/skills/remotion-video-creation/rules/lottie.md",
+      "rules/measuring-dom-nodes.md": "affaan-m/ECC/skills/remotion-video-creation/rules/measuring-dom-nodes.md",
+      "rules/measuring-text.md": "affaan-m/ECC/skills/remotion-video-creation/rules/measuring-text.md",
+      "rules/sequencing.md": "affaan-m/ECC/skills/remotion-video-creation/rules/sequencing.md",
+      "rules/tailwind.md": "affaan-m/ECC/skills/remotion-video-creation/rules/tailwind.md",
+      "rules/text-animations.md": "affaan-m/ECC/skills/remotion-video-creation/rules/text-animations.md",
+      "rules/timing.md": "affaan-m/ECC/skills/remotion-video-creation/rules/timing.md",
+      "rules/transcribe-captions.md": "affaan-m/ECC/skills/remotion-video-creation/rules/transcribe-captions.md",
+      "rules/transitions.md": "affaan-m/ECC/skills/remotion-video-creation/rules/transitions.md",
+      "rules/trimming.md": "affaan-m/ECC/skills/remotion-video-creation/rules/trimming.md",
+      "rules/videos.md": "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md"
+    }
+  },
   "multimedia/video-editing": {
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/video-editing/SKILL.md",

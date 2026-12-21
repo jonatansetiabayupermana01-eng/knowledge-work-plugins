@@ -15,17 +15,17 @@
     "multimedia",
     "security"
   ],
-  "files": 227,
+  "files": 259,
   "status_counts": {
     "upstream": 27,
-    "extended": 49,
-    "patched": 7,
+    "extended": 50,
+    "patched": 6,
     "custom": 3,
     "composed": 7
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 177576,
+  "guide_tokens": 177952,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -3786,12 +3786,43 @@
     {
       "skill": "multimedia/remotion-video-creation",
       "path": "multimedia/skills/remotion-video-creation/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
-        "affaan-m/ECC/skills/remotion-video-creation/SKILL.md"
+        "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/3d.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/animations.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/assets.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/assets/charts-bar-chart.tsx",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/assets/text-animations-typewriter.tsx",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/assets/text-animations-word-highlight.tsx",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/audio.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/calculate-metadata.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/can-decode.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/charts.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/compositions.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/display-captions.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/extract-frames.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/fonts.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/get-audio-duration.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/get-video-dimensions.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/get-video-duration.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/gifs.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/images.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/import-srt-captions.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/lottie.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/measuring-dom-nodes.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/measuring-text.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/sequencing.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/tailwind.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/text-animations.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/timing.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/transcribe-captions.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/transitions.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/trimming.md",
+        "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md"
       ],
       "licenses": [
         "MIT"
@@ -3799,25 +3830,62 @@
       "invocation": "auto",
       "description_chars": 185,
       "primary_diff": {
-        "added": 32,
-        "removed": 35,
+        "added": 4,
+        "removed": 3,
         "old_bytes": 3642,
-        "new_bytes": 2883
+        "new_bytes": 3611
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/remotion-video-creation/SKILL.md",
-          "added": 32,
-          "removed": 35,
+          "added": 4,
+          "removed": 3,
           "old_bytes": 3642,
-          "new_bytes": 2883
+          "new_bytes": 3611
+        },
+        "knowledge-base/frame-checks.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1130
         }
       },
-      "dependencies": [],
+      "dependencies": [
+        "knowledge-base/frame-checks.md",
+        "rules/3d.md",
+        "rules/animations.md",
+        "rules/assets.md",
+        "rules/audio.md",
+        "rules/calculate-metadata.md",
+        "rules/can-decode.md",
+        "rules/charts.md",
+        "rules/compositions.md",
+        "rules/display-captions.md",
+        "rules/extract-frames.md",
+        "rules/fonts.md",
+        "rules/get-audio-duration.md",
+        "rules/get-video-dimensions.md",
+        "rules/get-video-duration.md",
+        "rules/gifs.md",
+        "rules/images.md",
+        "rules/import-srt-captions.md",
+        "rules/lottie.md",
+        "rules/measuring-dom-nodes.md",
+        "rules/measuring-text.md",
+        "rules/sequencing.md",
+        "rules/tailwind.md",
+        "rules/text-animations.md",
+        "rules/timing.md",
+        "rules/transcribe-captions.md",
+        "rules/transitions.md",
+        "rules/trimming.md",
+        "rules/videos.md"
+      ],
       "scripts": [],
-      "sync": "review",
+      "sync": "patch",
       "description_tokens": 39,
-      "guide_tokens": 652
+      "guide_tokens": 1028
     },
     {
       "skill": "multimedia/video-editing",
