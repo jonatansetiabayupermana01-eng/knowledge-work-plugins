@@ -3,7 +3,9 @@ name: handoff
 description: Prepare a concise continuation brief when a user wants to resume work in another session or transfer a project to a colleague. Use for "summarize this session for tomorrow" or a project restart note. Leave developer-facing design specifications to design handoff.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions. Reply inline unless a file is requested.
+Reply inline unless a file is requested.
+
+Read [knowledge-base/brief-contents.md](knowledge-base/brief-contents.md) when writing what was decided, done and still open.
 
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace.
 

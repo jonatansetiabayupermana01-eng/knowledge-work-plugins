@@ -39,8 +39,8 @@ class Fragments(unittest.TestCase):
                         target.write_text(orig)
     def test_prototype_boundaries(self):
         folder=Path(__file__).resolve().parents[1]/'engineering/skills/prototype'
-        rules=''.join((folder/'knowledge-base'/name).read_text() for name in ['limits.md','order-walkthrough.md'])
-        for phrase in ['external systems','Pay → Cancel','Pay → Dispatch → Cancel','Cancel → Cancel']:
+        rules=(folder/'SKILL.md').read_text()+(folder/'knowledge-base/order-walkthrough.md').read_text()
+        for phrase in ['external writes','Pay → Cancel','Pay → Dispatch → Cancel','Cancel → Cancel']:
             self.assertIn(phrase,rules)
         for name in ['UI.md','LOGIC.md']:
             self.assertFalse((folder/'knowledge-base'/name).exists())

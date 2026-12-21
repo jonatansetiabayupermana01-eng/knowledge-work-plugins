@@ -1,8 +1,8 @@
 diff --git a/product-management/skills/wayfinder/SKILL.md b/product-management/skills/wayfinder/SKILL.md
-index 86c3ccac5f012d064e195a169c8d4995c8d8adaf..7590833d9392e04052deebc1e757e1cde74276e1 100644
+index 86c3ccac5f012d064e195a169c8d4995c8d8adaf..62e7490f3017246c085f719e591dac4aa7eaa31a 100644
 --- a/product-management/skills/wayfinder/SKILL.md
 +++ b/product-management/skills/wayfinder/SKILL.md
-@@ -1,9 +1,10 @@
+@@ -1,9 +1,12 @@
  ---
  name: wayfinder
 -description: Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.
@@ -10,7 +10,9 @@ index 86c3ccac5f012d064e195a169c8d4995c8d8adaf..7590833d9392e04052deebc1e757e1cd
 +description: Map a large product decision across multiple sessions when the destination is clear but several dependent choices remain open. Use for "map the open decisions for our launch" or "resume last week’s decision map." Return dependencies between choices before scheduling work.
  ---
  
-+Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions. Keep decisions in the reply unless the user asks to publish them.
++Keep decisions in the reply unless the user asks to publish them.
++
++Read [knowledge-base/reply-map.md](knowledge-base/reply-map.md) when the map is kept in the reply, when wiring dependencies, or when resuming a map.
 +
  A loose idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the **destination** isn't visible yet. Wayfinding is about finding that way, not charging at the destination. This skill charts the way as a **shared map** on the repo's issue tracker, then works its **decision tickets** (questions whose resolution is a decision, not slices of a build to execute) one at a time until the route is clear.
  

@@ -55,10 +55,10 @@
       ],
       "base_sha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
       "manual": true,
-      "sha256": "e4aed345250e4feb21a55d0ead39db0c7e9b39d585b27e3fab5ff855f62cad9c",
+      "sha256": "129ab1bcf7156b5a5823e4f9f375f6b8530b9d10eae7300003840daa86befcad",
       "files": {
-        "SKILL.md": "e4aed345250e4feb21a55d0ead39db0c7e9b39d585b27e3fab5ff855f62cad9c",
-        "knowledge-base/local-rules.md": "48467ec2f2c4c73f78acbebc9ecef0846572ee4bd9db4ed13f3444bcee23981f"
+        "SKILL.md": "129ab1bcf7156b5a5823e4f9f375f6b8530b9d10eae7300003840daa86befcad",
+        "knowledge-base/session-evidence.md": "cd6a646cd2b5c539d9505c0c47e2467e341caf30535461fb35f088ea51177cf9"
       }
     },
     {
@@ -70,10 +70,10 @@
       ],
       "base_sha256": null,
       "manual": true,
-      "sha256": "c251c98851be57d40ff3b5c0e39e51437e83c41b731f1e6032cd49b11157f153",
+      "sha256": "3de687048f969b7589f32349c6b13b885c6a43f82c9fe7cf669741bb8254b157",
       "files": {
-        "SKILL.md": "c251c98851be57d40ff3b5c0e39e51437e83c41b731f1e6032cd49b11157f153",
-        "knowledge-base/local-rules.md": "cde21f2ff80a3287c4da788989a05fa8d9e5b87de54697a6f8d0b1a64a07a0a4",
+        "SKILL.md": "3de687048f969b7589f32349c6b13b885c6a43f82c9fe7cf669741bb8254b157",
+        "knowledge-base/plugin-scan.md": "8833f9a5218ace223a41eaa4774ca6754408b16119aa299dd5aaefbbe8fee2aa",
         "scripts/quick_scan.py": "d7b14013b1201c1ea942702f7a136db7d83e7e0d959b8e6b46e8826ce2f43d4f"
       }
     },
@@ -84,12 +84,12 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/writing-for-agents/SKILL.md"
       ],
-      "sha256": "73343104e73b8ea6194c1e5369493c8c73421bff4cfcc1c298bff80cd0060e70",
+      "sha256": "956813158ee8a1515a4606db351617e9c7ff0e75e26e385ad8634631bb1f3bed",
       "base_sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
       "files": {
         "SKILL-MECHANICS.md": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059",
-        "SKILL.md": "73343104e73b8ea6194c1e5369493c8c73421bff4cfcc1c298bff80cd0060e70",
-        "knowledge-base/local-rules.md": "0a6351dbd14736fd1515ca1412fb202c71052972c84d9b112ce5ac78f4f3a4cd"
+        "SKILL.md": "956813158ee8a1515a4606db351617e9c7ff0e75e26e385ad8634631bb1f3bed",
+        "knowledge-base/draft-checks.md": "5bd9d201d88af5eb6c2a3b21ee4dfe775ca62d7d24bf6931afa23cfc48fd3ae3"
       }
     },
     {
@@ -607,13 +607,13 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/prototype/SKILL.md"
       ],
-      "sha256": "e334417d52bcfb322e0fde18876103af01f09df5a6438688f8d17e17632c6750",
+      "sha256": "3a9f8f80d872c980a6252defb7caf6e926e3f422319efd719becec0936563727",
       "base_sha256": null,
       "files": {
         "LOGIC.md": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9",
-        "SKILL.md": "e334417d52bcfb322e0fde18876103af01f09df5a6438688f8d17e17632c6750",
+        "SKILL.md": "3a9f8f80d872c980a6252defb7caf6e926e3f422319efd719becec0936563727",
         "UI.md": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3",
-        "knowledge-base/limits.md": "c145cf125d1727d7ef322fbdc81f84cf1ebe6dcf1f1befa83a8474ae3e8c2683",
+        "knowledge-base/limits.md": "4483f79b4ecd9d4ddb9830927df9bf0a27dc8c9cc2c579f9ad49fe30d05b8f44",
         "knowledge-base/order-walkthrough.md": "25848e68d1a0d97f6d124a33948c061168bead6602fd571afe18f6d3a7e7d5d5",
         "knowledge-base/ui-checks.md": "9a9619a561ddf3b37e3a78665944a5e02c822867e47b835a975cc067bee561a5"
       }
@@ -831,11 +831,11 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/wayfinder/SKILL.md"
       ],
-      "sha256": "01c93120c6f7b4560a45c5e3f916a15da0dacef87015060ae5b5c6b9839bbb95",
+      "sha256": "3680b8a6679dc95d54c476e5e8fba3c1b3f6ea1d3876dc66260fe4c5f91811bf",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "01c93120c6f7b4560a45c5e3f916a15da0dacef87015060ae5b5c6b9839bbb95",
-        "knowledge-base/local-rules.md": "dc7fb3359a7d8a45ab7f0c6162f84b9ab5fabbc9804dc5e7bc1446c382f190d4"
+        "SKILL.md": "3680b8a6679dc95d54c476e5e8fba3c1b3f6ea1d3876dc66260fe4c5f91811bf",
+        "knowledge-base/reply-map.md": "1c3e631d12faa016d660ced889269ef8433aadf7234a4c1f845dd5d17e01005f"
       }
     },
     {
@@ -859,11 +859,11 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/grilling/SKILL.md"
       ],
-      "sha256": "3286d5d8b8e052da3b3700ff249e98887feeb467f36f58792a7a82b8447737c9",
+      "sha256": "9183349d017e999d9a6da65dcc2354c4ef4334845972395215c5f85a6ca4afd1",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "3286d5d8b8e052da3b3700ff249e98887feeb467f36f58792a7a82b8447737c9",
-        "knowledge-base/local-rules.md": "6128cd503c81082ac7f6285d0e519c2c82ef975ffc24cdfb74f3389350ab7be2"
+        "SKILL.md": "9183349d017e999d9a6da65dcc2354c4ef4334845972395215c5f85a6ca4afd1",
+        "knowledge-base/closing-check.md": "41cdaebcfdd3262bb3c0a6c255fc4ede61f55777b8f1e2b6b6978c0fdbd02ab7"
       }
     },
     {
@@ -873,11 +873,11 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/handoff/SKILL.md"
       ],
-      "sha256": "d275a0a061498a4dd89fe8211167863845da4c40de09115c6f0ca06b77763852",
+      "sha256": "6948845cef72e392644896b0ea9b702a2b14678852b0ee7bdf5431ac94f6a53d",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "d275a0a061498a4dd89fe8211167863845da4c40de09115c6f0ca06b77763852",
-        "knowledge-base/local-rules.md": "d7fbc395e74177d5ba95db9d775d472b8852a0c285d0cfe854922e414a79661a"
+        "SKILL.md": "6948845cef72e392644896b0ea9b702a2b14678852b0ee7bdf5431ac94f6a53d",
+        "knowledge-base/brief-contents.md": "58e32ca58a831b847ef09de736150956a83b370112fe1373d73f18b4ef42f807"
       }
     },
     {
@@ -898,11 +898,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agentic-engineering/SKILL.md"
       ],
-      "sha256": "7f72952fab09aed7abbd97c36d7cf1564e14421cb868cd994c5675f332db957f",
+      "sha256": "cae7542652fda25b317d3498e9304fe790de82b4b3fd9b04e3782b98a610b7f2",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "7f72952fab09aed7abbd97c36d7cf1564e14421cb868cd994c5675f332db957f",
-        "knowledge-base/local-rules.md": "ea0b21f02b5a22d9eabcbbd9028a8b0ba848d5ac2cd321446b98bb6215f16bbe"
+        "SKILL.md": "cae7542652fda25b317d3498e9304fe790de82b4b3fd9b04e3782b98a610b7f2",
+        "knowledge-base/assignment-plans.md": "089919cbfdc0dd21f892f9e2d3abee31e9da092f523ac08d788f866f5c83ea12"
       }
     },
     {
@@ -934,14 +934,15 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/teach/SKILL.md"
       ],
-      "sha256": "1b96eaa6276e058f0a3c15ea9879098f1435dcfb3920a9bf11c11fbcc003d51f",
+      "sha256": "9bef39d6ee488e707c6cba8f7044e22aea4f1630a6e840e03d57fdba972d17ad",
       "base_sha256": null,
       "files": {
         "LEARNING-RECORD-FORMAT.md": "30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf",
         "MISSION-FORMAT.md": "8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418",
         "RESOURCES-FORMAT.md": "e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec",
-        "SKILL.md": "1b96eaa6276e058f0a3c15ea9879098f1435dcfb3920a9bf11c11fbcc003d51f",
-        "knowledge-base/local-rules.md": "d527319a5341dea3c03d0e4af7b68bf3048064e52b8adc6c1496099c5fb22268"
+        "SKILL.md": "9bef39d6ee488e707c6cba8f7044e22aea4f1630a6e840e03d57fdba972d17ad",
+        "knowledge-base/feedback-loop.md": "54e516beb7c9150eb0e99f12b85da7b5cec674a96f6c6a6633c36a88d32a1dbd",
+        "knowledge-base/workspace-files.md": "148f12a563c6e81d3a654a1e6aa603057ddb59b28950d38079dce16a8ce6e435"
       }
     },
     {
@@ -951,11 +952,11 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/to-questionnaire/SKILL.md"
       ],
-      "sha256": "fddd5540c0a80dd8988e7ea7ebca42e3568c692b67606d3c0ba3391deba53ec3",
+      "sha256": "da62dcee32fb37793565a4cbee1bccc0ec758ab2a218e43d3535d0682d92eb7e",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "fddd5540c0a80dd8988e7ea7ebca42e3568c692b67606d3c0ba3391deba53ec3",
-        "knowledge-base/local-rules.md": "84d538d9d471715fe99e06f675769d63a4c44052144f7878436ffbe0883409e8"
+        "SKILL.md": "da62dcee32fb37793565a4cbee1bccc0ec758ab2a218e43d3535d0682d92eb7e",
+        "knowledge-base/question-limits.md": "309712addc5fe8a1f7594a52b69e3406730dcba82f91fd278531163bd94706d2"
       }
     },
     {

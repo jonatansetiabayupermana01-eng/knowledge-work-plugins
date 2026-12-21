@@ -3,7 +3,9 @@ name: prototype
 description: Build a disposable interactive experiment to answer a specific question about business logic, state transitions or a UI layout. Use for "let me try this flow" or "compare these layouts" before committing to production code. Deliver a runnable demo and a scenario to try.
 ---
 
-Read [knowledge-base/limits.md](knowledge-base/limits.md) when choosing a prototype's data or keeping a finished prototype, before any commit, branch or outside write.
+No external writes or commits without an explicit request.
+
+Read [knowledge-base/limits.md](knowledge-base/limits.md) when choosing the data or credentials a prototype uses.
 
 Read [knowledge-base/order-walkthrough.md](knowledge-base/order-walkthrough.md) when prototyping order, payment or cancellation states.
 

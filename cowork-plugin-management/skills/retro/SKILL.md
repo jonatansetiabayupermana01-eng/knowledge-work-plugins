@@ -3,7 +3,7 @@ name: retro
 description: Review a completed coding session and propose small improvements to project guidance, checks or tool use. Run only when the user requests a retrospective.
 disable-model-invocation: true
 ---
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/session-evidence.md](knowledge-base/session-evidence.md) when choosing which session to review or writing up a proposal.
 
 The user has asked for a **retrospective**. You are suggesting improvements to the coding agent's **environment** to improve future runs.
 

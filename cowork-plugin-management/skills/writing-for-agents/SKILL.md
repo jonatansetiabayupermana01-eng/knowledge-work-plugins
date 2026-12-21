@@ -2,7 +2,7 @@
 name: writing-for-agents
 description: Write or tighten instructions for an AI assistant in SKILL.md, AGENTS.md, or project guidance. Use for "rewrite this skill trigger," "shorten AGENTS.md," or a request for clearer completion checks. Leave whole-plugin packaging to create-cowork-plugin.
 ---
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/draft-checks.md](knowledge-base/draft-checks.md) when a draft is written and needs checking, or when the document is a skill package.
 
 Reference for writing any document an agent consumes: a skill, an `AGENTS.md` / `CLAUDE.md`, a doc reached by a pointer. The packaging differs; the writing does not: the same levers make each one predictable, since the agent takes the same _process_ every run rather than producing the same output.
 

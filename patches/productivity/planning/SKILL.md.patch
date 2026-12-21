@@ -1,5 +1,5 @@
 diff --git a/productivity/skills/planning/SKILL.md b/productivity/skills/planning/SKILL.md
-index 263e7fc2eb35c3ecdd65254ea6e4be7466fb9903..8b199a933b9dcfdf2bfa842c76bdb6cfc7c8385d 100644
+index 263e7fc2eb35c3ecdd65254ea6e4be7466fb9903..2988a187cdcc1e685f5a535e87acb9a7642edd3d 100644
 --- a/productivity/skills/planning/SKILL.md
 +++ b/productivity/skills/planning/SKILL.md
 @@ -1,10 +1,10 @@
@@ -12,7 +12,7 @@ index 263e7fc2eb35c3ecdd65254ea6e4be7466fb9903..8b199a933b9dcfdf2bfa842c76bdb6cf
 +description: Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. Use for "plan my approach" or "how do I tackle this?" when the requested outcome is a sequence of steps. Leave task list updates and sprint allocation to their own workflows.
  ---
  
-+Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
++Read [knowledge-base/assignment-plans.md](knowledge-base/assignment-plans.md) when planning a personal assignment, such as a report or coursework, rather than agent engineering work.
 +
  # Agentic Engineering
  

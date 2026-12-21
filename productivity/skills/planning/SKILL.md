@@ -3,7 +3,7 @@ name: planning
 description: Draft a practical plan for a multi-step personal assignment with constraints, dependencies, and evidence of completion. Use for "plan my approach" or "how do I tackle this?" when the requested outcome is a sequence of steps. Leave task list updates and sprint allocation to their own workflows.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
+Read [knowledge-base/assignment-plans.md](knowledge-base/assignment-plans.md) when planning a personal assignment, such as a report or coursework, rather than agent engineering work.
 
 # Agentic Engineering
 
