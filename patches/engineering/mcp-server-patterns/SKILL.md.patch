@@ -1,8 +1,8 @@
 diff --git a/engineering/skills/mcp-server-patterns/SKILL.md b/engineering/skills/mcp-server-patterns/SKILL.md
-index 503c31bad5ef287368e3badf23226314fad68dbe..5f5de1a2d04c788b1552ca1b095056b5f7f84ade 100644
+index 503c31bad5ef287368e3badf23226314fad68dbe..347f68fe383aeea1f8e873b8c56cab7600557948 100644
 --- a/engineering/skills/mcp-server-patterns/SKILL.md
 +++ b/engineering/skills/mcp-server-patterns/SKILL.md
-@@ -1,10 +1,10 @@
+@@ -1,8 +1,6 @@
  ---
  name: mcp-server-patterns
 -description: Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API. Use when building or debugging an MCP server — tools, resources, prompts, validation, or transport choice.
@@ -11,8 +11,4 @@ index 503c31bad5ef287368e3badf23226314fad68dbe..5f5de1a2d04c788b1552ca1b095056b5
 +description: Design, implement or debug a Model Context Protocol server. Use for "my client cannot see this tool", resource and prompt registration, transport selection or validating tool arguments. Return the server design or fix and client checks.
  ---
  
-+Read [knowledge-base/server-checks.md](knowledge-base/server-checks.md) when writing a stdio server, defining a tool's input and access, or checking a server with a client.
-+
  # MCP Server Patterns
- 
- The Model Context Protocol (MCP) lets AI assistants call tools, read resources, and use prompts from your server. Use this skill when building or maintaining MCP servers. The SDK API evolves; check Context7 (query-docs for "MCP") or the official MCP documentation for current method names and signatures.

@@ -1,8 +1,8 @@
 diff --git a/engineering/skills/benchmark/SKILL.md b/engineering/skills/benchmark/SKILL.md
-index 3020088b5932d0db9275e19c7c0047c92abf84d3..fe855e321fbe1954bb4555a7c93136a2f819d2d1 100644
+index 3020088b5932d0db9275e19c7c0047c92abf84d3..d166ba38feea372ccb5f295c9a3f6367f52e3b59 100644
 --- a/engineering/skills/benchmark/SKILL.md
 +++ b/engineering/skills/benchmark/SKILL.md
-@@ -1,13 +1,12 @@
+@@ -1,9 +1,6 @@
  ---
  name: benchmark
 -description: Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency percentiles, and build/test feedback times, with before/after comparison stored in git-tracked .ecc/benchmarks JSON. Use when checking page speed, responding to 'it feels slow' reports, verifying launch performance targets, or comparing stack alternatives.
@@ -13,9 +13,3 @@ index 3020088b5932d0db9275e19c7c0047c92abf84d3..fe855e321fbe1954bb4555a7c93136a2
  ---
  
  # Benchmark — Performance Baseline & Regression Detection
- 
-+Read [knowledge-base/measurement.md](knowledge-base/measurement.md) when comparing a baseline with a candidate or reporting repeated timings.
-+
- ## When to Use
- 
- - Before and after a PR to measure performance impact

@@ -20,7 +20,7 @@ Inspect the order of splitting, imputation, scaling, feature selection, target e
 
 ## Serving parity
 
-See [serving parity](../knowledge-base/serving-parity.md).
+See [serving parity](../knowledge-base/my-reference/serving-parity.md).
 
 ## Example verdict
 

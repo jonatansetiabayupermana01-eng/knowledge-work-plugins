@@ -1,8 +1,8 @@
 diff --git a/infrastructure/skills/network-config-validation/SKILL.md b/infrastructure/skills/network-config-validation/SKILL.md
-index b3f059fac05165a23354b1a844f4bbe3e9a39889..e459799ddafff625a56f6fd5b66726b9eb9ef31b 100644
+index b3f059fac05165a23354b1a844f4bbe3e9a39889..32297ecf78195ea20078bd99f80cce4654083511 100644
 --- a/infrastructure/skills/network-config-validation/SKILL.md
 +++ b/infrastructure/skills/network-config-validation/SKILL.md
-@@ -1,12 +1,12 @@
+@@ -1,8 +1,6 @@
  ---
  name: network-config-validation
 -description: Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk, and IOS-style security hygiene. Use when reviewing a router or switch configuration before deployment.
@@ -12,9 +12,3 @@ index b3f059fac05165a23354b1a844f4bbe3e9a39889..e459799ddafff625a56f6fd5b66726b9
  ---
  
  # Network Config Validation
- 
-+Read [knowledge-base/change-scope.md](knowledge-base/change-scope.md) when comparing addresses across routing contexts, reviewing a partial diff, or checking where a policy applies.
-+
- Use this skill to review network configuration before a change window or before
- an automation run touches production devices.
- 

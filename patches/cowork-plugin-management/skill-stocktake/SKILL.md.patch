@@ -1,8 +1,8 @@
 diff --git a/cowork-plugin-management/skills/skill-stocktake/SKILL.md b/cowork-plugin-management/skills/skill-stocktake/SKILL.md
-index aa4d16bfd22c297a538cc696ecc4e3e2ee3342d8..23baf2d6bd8b4015417a1f02c468b9023fe904b2 100644
+index aa4d16bfd22c297a538cc696ecc4e3e2ee3342d8..9298f3e541f739305bcbe153038495ca7f2e486b 100644
 --- a/cowork-plugin-management/skills/skill-stocktake/SKILL.md
 +++ b/cowork-plugin-management/skills/skill-stocktake/SKILL.md
-@@ -1,10 +1,13 @@
+@@ -1,10 +1,11 @@
  ---
  name: skill-stocktake
 -description: "Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential subagent batch evaluation."
@@ -13,8 +13,6 @@ index aa4d16bfd22c297a538cc696ecc4e3e2ee3342d8..23baf2d6bd8b4015417a1f02c468b902
  ---
  
 +Inspect only the supplied file list, avoiding global settings and personal logs.
-+
-+Read [knowledge-base/plugin-scan.md](knowledge-base/plugin-scan.md) when choosing which skills to review, running the quick scan, or judging a skill.
 +
  # skill-stocktake
  

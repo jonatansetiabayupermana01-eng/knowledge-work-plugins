@@ -1,8 +1,8 @@
 diff --git a/data/skills/pytorch-patterns/SKILL.md b/data/skills/pytorch-patterns/SKILL.md
-index 068225c16284e92130f46b1f411319a04f7188a0..ea7f76dd8ebb624a9a3c2a03affd174b157f9b98 100644
+index 068225c16284e92130f46b1f411319a04f7188a0..86ccbd9021ed4732263c1c5943d298c4edba6de1 100644
 --- a/data/skills/pytorch-patterns/SKILL.md
 +++ b/data/skills/pytorch-patterns/SKILL.md
-@@ -1,10 +1,18 @@
+@@ -1,10 +1,10 @@
  ---
  name: pytorch-patterns
 -description: PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, and data loading. Use when writing or reviewing PyTorch training loops, model architectures, or data loading, or when a run will not reproduce.
@@ -12,14 +12,6 @@ index 068225c16284e92130f46b1f411319a04f7188a0..ea7f76dd8ebb624a9a3c2a03affd174b
  ---
  
 +For validation, weight each mean loss by its actual denominator, including partial batches.
-+
-+Read [knowledge-base/validation-loss.md](knowledge-base/validation-loss.md) when computing validation loss or metrics over batches.
-+
-+Read [knowledge-base/batch-contract.md](knowledge-base/batch-contract.md) when setting up data, shapes, loss inputs or seeds for training.
-+
-+Read [knowledge-base/cpu-step.md](knowledge-base/cpu-step.md) when checking a new model or training loop before a full run.
-+
-+Read [knowledge-base/checkpoints-and-speed.md](knowledge-base/checkpoints-and-speed.md) when saving or reloading a model, or trying to make training faster.
 +
  # PyTorch Development Patterns
  

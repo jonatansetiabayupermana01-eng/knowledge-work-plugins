@@ -5,12 +5,6 @@ description: Build a disposable interactive experiment to answer a specific ques
 
 No external writes or commits without an explicit request.
 
-Read [knowledge-base/limits.md](knowledge-base/limits.md) when choosing the data or credentials a prototype uses.
-
-Read [knowledge-base/order-walkthrough.md](knowledge-base/order-walkthrough.md) when prototyping order, payment or cancellation states.
-
-Read [knowledge-base/ui-checks.md](knowledge-base/ui-checks.md) when building or comparing UI variants.
-
 # Prototype
 
 A prototype is **throwaway code that answers a question**. The question decides the shape.

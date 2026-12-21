@@ -86,7 +86,7 @@ SOFTWARE.
 
 ## google-labs-code/stitch-skills
 
-The design extract-design-md skill is modified from [Stitch extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md), licensed under the Apache License 2.0. The full license text ships with the skill in `design/skills/extract-design-md/LICENSE`. The upstream repository has no NOTICE file. SKILL.md carries the upstream text with a local header, recorded in its first comment; the tool-neutral output paths and hand-off steps live in `knowledge-base/local-rules.md`. The script, tests, references and example are unmodified.
+The design extract-design-md skill is modified from [Stitch extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md), licensed under the Apache License 2.0. The full license text ships with the skill in `design/skills/extract-design-md/LICENSE`. The upstream repository has no NOTICE file. SKILL.md carries the upstream text with a local header, recorded in its first comment; the tool-neutral output paths and hand-off steps live in `knowledge-base/rules/`, which the design plugin's hook adds when the skill runs. The script, tests, references and example are unmodified.
 
 ## External marketplace entries
 

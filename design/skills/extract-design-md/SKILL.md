@@ -7,13 +7,9 @@ description: >-
 allowed-tools: Bash, Read, Write, WebFetch
 ---
 
-<!-- Modified from google-labs-code/stitch-skills (plugins/stitch-design/skills/extract-design-md at 10b1e077b1f59054af29a3bce87988741f4784e3), Apache-2.0. Changes: local header and pointer lines to files in knowledge-base/. See LICENSE in this folder. -->
+<!-- Modified from google-labs-code/stitch-skills (plugins/stitch-design/skills/extract-design-md at 10b1e077b1f59054af29a3bce87988741f4784e3), Apache-2.0. Changes: local header; local rules in knowledge-base/rules/. See LICENSE in this folder. -->
 
 # Extract Design System from Frontend Code
-
-Read [knowledge-base/output-paths.md](knowledge-base/output-paths.md) when choosing where to write DESIGN.md, working files or the live-URL screenshot.
-
-Read [knowledge-base/other-tools.md](knowledge-base/other-tools.md) when writing the generation notes or handing the design system to another tool.
 
 Analyze frontend source code to extract a comprehensive design system document
 (DESIGN.md) that captures the project's visual language — colors, typography,

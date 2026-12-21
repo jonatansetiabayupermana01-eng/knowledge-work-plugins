@@ -55,8 +55,9 @@ class Build(unittest.TestCase):
         }.items():
             body = (ROOT/'data'/'skills'/name/'SKILL.md').read_text().split('---', 2)[2]
             if name in ('pytorch-patterns','structured-text-extraction'):
-                for path in sorted((ROOT/'data'/'skills'/name/'knowledge-base').glob('*.md')):
-                    self.assertIn('](knowledge-base/' + path.name + ')', body)
+                # The data plugin's hook delivers knowledge-base/ (rules every run,
+                # my-reference/ by its "Read when" line), so no link is needed.
+                for path in sorted((ROOT/'data'/'skills'/name/'knowledge-base').rglob('*.md')):
                     body += '\n' + path.read_text()
             for term in terms:
                 self.assertIn(term, body, name)

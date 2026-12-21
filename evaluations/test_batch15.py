@@ -1,26 +1,27 @@
 """Local integration invariants for single-source guides."""
 import hashlib
 import re
+import sys
 import json
 from pathlib import Path
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 META = ROOT / 'metadata'
+sys.path.insert(0, str(ROOT / 'scripts' / 'kb'))
+import check_kb  # noqa: E402
 
 
 class InstalledGuides(unittest.TestCase):
     def assert_pointers(self, folder):
-        """Each knowledge-base file has a pointer line that says when to read it."""
+        """SKILL.md carries no pointer lines: the plugin hook delivers knowledge-base/.
+        Every knowledge-base file passes the skill-knowledge-base checker."""
         text = (folder/'SKILL.md').read_text()
         self.assertNotIn('local-rules.md', text)
+        self.assertNotIn('knowledge-base/', text)
         self.assertNotRegex(text, r'(?i)take precedence|before answering')
-        for path in sorted((folder/'knowledge-base').glob('*.md')):
-            rel = path.relative_to(folder).as_posix()
-            lines = [line for line in text.splitlines() if '](' + rel + ')' in line]
-            self.assertEqual(len(lines), 1, rel)
-            self.assertRegex(lines[0], r'^Read \[' + re.escape(rel) + r'\]\(' + re.escape(rel) + r'\) when ', rel)
-            self.assertNotRegex(lines[0], r'(?i)\balways\b|\bwins?\b|follow them')
+        for path in sorted((folder/'knowledge-base').rglob('*.md')):
+            self.assertEqual(check_kb.check_file(path), [], path.relative_to(folder).as_posix())
 
     def test_pointer_and_source(self):
         lock = json.loads((META / 'upstream-lock.json').read_text())

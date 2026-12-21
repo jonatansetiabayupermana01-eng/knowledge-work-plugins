@@ -1,8 +1,8 @@
 diff --git a/productivity/skills/teach/SKILL.md b/productivity/skills/teach/SKILL.md
-index f99a4833485b8d9137aa0c85123e65b4aa1c583a..34612896443044bb3aaa7f0b2b08d7d7e2225497 100644
+index f99a4833485b8d9137aa0c85123e65b4aa1c583a..cd4031e014d9db493af5db63c3d27451eb7d71b0 100644
 --- a/productivity/skills/teach/SKILL.md
 +++ b/productivity/skills/teach/SKILL.md
-@@ -1,10 +1,12 @@
+@@ -1,8 +1,6 @@
  ---
  name: teach
 -description: Teach the user a new skill or concept, within this workspace.
@@ -11,10 +11,4 @@ index f99a4833485b8d9137aa0c85123e65b4aa1c583a..34612896443044bb3aaa7f0b2b08d7d7
 +description: Teach a concept or practical skill through a short lesson, guided practice, and feedback. Use for tutoring or step-by-step learning when the learner wants to build understanding.
  ---
  
-+Read [knowledge-base/workspace-files.md](knowledge-base/workspace-files.md) when about to create or update a file in the teaching workspace.
-+
-+Read [knowledge-base/feedback-loop.md](knowledge-base/feedback-loop.md) when judging a learner's level or responding to their answer.
-+
  The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
- 
- ## Teaching Workspace

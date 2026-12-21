@@ -5,8 +5,6 @@ description: Measure web page performance, HTTP latency or build and test durati
 
 # Benchmark — Performance Baseline & Regression Detection
 
-Read [knowledge-base/measurement.md](knowledge-base/measurement.md) when comparing a baseline with a candidate or reporting repeated timings.
-
 ## When to Use
 
 - Before and after a PR to measure performance impact

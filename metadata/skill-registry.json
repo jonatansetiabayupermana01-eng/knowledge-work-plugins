@@ -55,10 +55,11 @@
       ],
       "base_sha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
       "manual": true,
-      "sha256": "129ab1bcf7156b5a5823e4f9f375f6b8530b9d10eae7300003840daa86befcad",
+      "sha256": "f374cedb5be527ebd0ae39719bba59e95fd8151387ecceab8fd791b481ff47c1",
       "files": {
-        "SKILL.md": "129ab1bcf7156b5a5823e4f9f375f6b8530b9d10eae7300003840daa86befcad",
-        "knowledge-base/session-evidence.md": "cd6a646cd2b5c539d9505c0c47e2467e341caf30535461fb35f088ea51177cf9"
+        "SKILL.md": "f374cedb5be527ebd0ae39719bba59e95fd8151387ecceab8fd791b481ff47c1",
+        "knowledge-base/my-reference/session-evidence.md": "916409c29f0a8b5732789794734b865fc3d7d020da5118871b6aedc615770f84",
+        "knowledge-base/rules/use-only-the-session-material-you-were-given.md": "1b2f92cf701216547f2d75708c9171dda10d130df0702634fb40d63aff2853f9"
       }
     },
     {
@@ -70,10 +71,12 @@
       ],
       "base_sha256": null,
       "manual": true,
-      "sha256": "3de687048f969b7589f32349c6b13b885c6a43f82c9fe7cf669741bb8254b157",
+      "sha256": "74d4dc1d34d752a17ade1b886d554e4809524b951b53c8b214954957ebba2e46",
       "files": {
-        "SKILL.md": "3de687048f969b7589f32349c6b13b885c6a43f82c9fe7cf669741bb8254b157",
-        "knowledge-base/plugin-scan.md": "8833f9a5218ace223a41eaa4774ca6754408b16119aa299dd5aaefbbe8fee2aa",
+        "SKILL.md": "74d4dc1d34d752a17ade1b886d554e4809524b951b53c8b214954957ebba2e46",
+        "knowledge-base/my-reference/plugin-scan.md": "8dc9038ab1eae6cc89dabdaa10f917c4f42d4e374d5ea2c511911cedc9a326e3",
+        "knowledge-base/rules/scope-is-the-supplied-change-list.md": "1f788830846c4165e7500c84bb260bdd71a793171628ca626dcb6e5e6ec9902a",
+        "knowledge-base/rules/use-the-local-quick-scan-script.md": "3be852d6ec188c560e65d4ae3d37ef8e535fe0f60f3fadaf8e07026173a0420c",
         "scripts/quick_scan.py": "d7b14013b1201c1ea942702f7a136db7d83e7e0d959b8e6b46e8826ce2f43d4f"
       }
     },
@@ -84,12 +87,12 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/writing-for-agents/SKILL.md"
       ],
-      "sha256": "956813158ee8a1515a4606db351617e9c7ff0e75e26e385ad8634631bb1f3bed",
+      "sha256": "718ec2c6387133518199632f7033c712464575015f4871043aedcbd487c5fbea",
       "base_sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
       "files": {
         "SKILL-MECHANICS.md": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059",
-        "SKILL.md": "956813158ee8a1515a4606db351617e9c7ff0e75e26e385ad8634631bb1f3bed",
-        "knowledge-base/draft-checks.md": "5bd9d201d88af5eb6c2a3b21ee4dfe775ca62d7d24bf6931afa23cfc48fd3ae3"
+        "SKILL.md": "718ec2c6387133518199632f7033c712464575015f4871043aedcbd487c5fbea",
+        "knowledge-base/my-reference/draft-checks.md": "282658948b3d711af67311c75336add8fdc587f3a02b94d3f216b6aa51bf2fc3"
       }
     },
     {
@@ -97,13 +100,13 @@
       "status": "restored",
       "path": "data/skills/analyze/SKILL.md",
       "source_urls": [],
-      "sha256": "20ebde868bb3812a117268ce8061aa004956936457d7c45bdbac276fe070e507",
+      "sha256": "65005bc24692328ca878098577d3736d3fb3894d86c79796f6edb41e579f3371",
       "base_sha256": "ff19e62ae445e9d9baad55328cc31cce0159e185b2dff439cac997f1156e541d",
       "archive": "data-integrated-v4.4.1.zip",
       "archive_sha256": "a07a7eb2e99f9a35fcef9df8a2943a8f09796c8b7650b98c00f1fa47c0c6d3dd",
       "files": {
-        "SKILL.md": "20ebde868bb3812a117268ce8061aa004956936457d7c45bdbac276fe070e507",
-        "knowledge-base/comparisons.md": "60abb5be122840ec9646e6188976f5b7fafcd4638d5879aa4e106640f958f78d"
+        "SKILL.md": "65005bc24692328ca878098577d3736d3fb3894d86c79796f6edb41e579f3371",
+        "knowledge-base/my-reference/comparisons.md": "ce1a6f6370a282fa2db16b7a4e4c2853df906fc5237b027483a505bfc160d2a7"
       }
     },
     {
@@ -122,11 +125,11 @@
       "status": "unchanged",
       "path": "data/skills/create-viz/SKILL.md",
       "source_urls": [],
-      "sha256": "4a588d4837762047280ac91f6f1bd43ef77dec65ecc7b7cace2d4d90d0e251ea",
+      "sha256": "1dc67033b3e6b8fd0706eda3be0d1880ec880010b73866916499fccef10b6dd3",
       "base_sha256": "8226c8a306f4b41a5751f2eac6c7346bedfe62fde0e48bada1d9835b24ee09d3",
       "files": {
-        "SKILL.md": "4a588d4837762047280ac91f6f1bd43ef77dec65ecc7b7cace2d4d90d0e251ea",
-        "knowledge-base/static-example.md": "6d4aa7da208beea1e155d30c37dd53e11c769d7153a6bb62191e30ca428347b8"
+        "SKILL.md": "1dc67033b3e6b8fd0706eda3be0d1880ec880010b73866916499fccef10b6dd3",
+        "knowledge-base/my-reference/static-example.md": "3c2a24f198fbd2a6bfaf119550b02305b6f008baa6b4d8cf1480f87f84b4051f"
       }
     },
     {
@@ -150,18 +153,18 @@
       "status": "restored",
       "path": "data/skills/data-visualization/SKILL.md",
       "source_urls": [],
-      "sha256": "9b7ef9c979df1e35f72e6ddd95d07a83f360c2d3fe79c406bc47bace92b2668b",
+      "sha256": "b834302c5a9ae329884b600b14426201e56d68bc8f227d7579cd0645ee20e1fc",
       "base_sha256": "b86b30052458c20ebf3105767b15c9293cd31e42b1886175b0ca4cff4cd01a05",
       "archive": "data-integrated-v4.4.1.zip",
       "archive_sha256": "a07a7eb2e99f9a35fcef9df8a2943a8f09796c8b7650b98c00f1fa47c0c6d3dd",
       "files": {
-        "SKILL.md": "9b7ef9c979df1e35f72e6ddd95d07a83f360c2d3fe79c406bc47bace92b2668b",
-        "knowledge-base/interactive.md": "6996cc04f12372fb327c2799d04eaee9f1a43a190e66c07c2e118be8862f712a",
-        "knowledge-base/line-charts.md": "fa9aa91cee4fc1492f78f4783a4597cb8bb234b5dfba4b4c3fdbb48a261af7e4",
-        "knowledge-base/number-format.md": "97022cd526ea6c88acb14a2a9fec6ae4d334c46587306b545b4d948b593c5c69",
-        "knowledge-base/setup.md": "a82c4f764734fdca5ead463d4f3b5ea0050cd3d9d4048e2337729a5601c4971d",
-        "knowledge-base/static.md": "2d0d178e0d2df1f62057072b328b3f0c6fc381de583825b0e6d67f788bd55879",
-        "knowledge-base/time-series.md": "657db3cc5d38fc58fac5ce215b574511acd111dc1527250baf4ae99145ebc847",
+        "SKILL.md": "b834302c5a9ae329884b600b14426201e56d68bc8f227d7579cd0645ee20e1fc",
+        "knowledge-base/my-reference/interactive.md": "11e019c814a46afb731cd6cbba8a44bace3dc2c0bcc19c65bae32ce6b1849ce7",
+        "knowledge-base/my-reference/line-charts.md": "0af2b13492247c8da35c3ba37e54f939f58a0f8558c7097196ce53cc730f28d1",
+        "knowledge-base/my-reference/number-format.md": "e8c9485c4bbbe00486f0a7e91f7353c71072b831dc120f7e11d3e5d5ef3f8a50",
+        "knowledge-base/my-reference/setup.md": "df875e7ed72fd060762a5342cf7b13051ffe48331d3642dff77d9ca63ba76117",
+        "knowledge-base/my-reference/static.md": "1706e8ac27f781bf1243a684862e9c489eb98aa4603d8b77634c73e8d4699df2",
+        "knowledge-base/my-reference/time-series.md": "2ba6c389ef062eef6e7cbd967f36ff3261f5b6552b5a0db028a25ed8b8f943d6",
         "scripts/check_export.py": "ed3e62073fde440f3fe671c16a5ff2afb7007a05853908f75d9bc5af19b05e10"
       }
     },
@@ -184,14 +187,14 @@
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md",
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/ml-adoption-playbook/SKILL.md"
       ],
-      "sha256": "f8d678ecaf26b7a7542db627eb25220b3310251897394d4cc0ef77b1b8195fde",
+      "sha256": "68be40ef6a5b3c92d36ddd143a68bde22ad4333398ea94e8f1fd057cd4066bb7",
       "base_sha256": "1512911499380652a5b38ec5da9a749985cdb46ebbd8d7517f296e5701699588",
       "files": {
-        "SKILL.md": "f8d678ecaf26b7a7542db627eb25220b3310251897394d4cc0ef77b1b8195fde",
-        "knowledge-base/experiment-rules.md": "6fd6bdc308a0480a1798a7a7d20ef648a335eff787f1ee89dc84817339b1085d",
+        "SKILL.md": "68be40ef6a5b3c92d36ddd143a68bde22ad4333398ea94e8f1fd057cd4066bb7",
+        "knowledge-base/my-reference/experiment-rules.md": "cc30d8c1900839392fb4b732cde9deae8e340c3671f2b36d91ee6c42917db4b6",
         "references/adoption.md": "5d510cfe4e38dd7322df9861119550973e4f6774a21b2d8959f1435dc04f69d3",
         "references/ecc-mle-workflow.md": "2497888dd543ca7bdf5d0cb4d90fce023eb2c1c14f860f0af8e8be42423131b4",
-        "references/models.md": "2963d769a374753288af2b4e74628fbb532f753c41577bf535b71bb81af9ec80",
+        "references/models.md": "39ddc09a11bf780cf7d800925d838ce3e8c7f9380fc72ab924003a73a77670bd",
         "references/runner.md": "e5ff91bb3a22a97816f2176f85fca6e55b5d4e7555cb218aa9dcf87a3fc254ab",
         "references/splits.md": "7ece9d048ff6529670b8fcbef0aa9a5356a0ab0bde3cdfae88852fdd4ce07d94",
         "scripts/compare.py": "af44cc2fee90f14d5839dd9d2289cd419cf20e484e7637370cca1a2ad42b3f70"
@@ -204,14 +207,14 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/pytorch-patterns/SKILL.md"
       ],
-      "sha256": "a74bfedbc1ab7a4ed0ed0589bcbae683b043ce23db853db3ceede0f6d68f77d3",
+      "sha256": "1fe2ff26302c8aff30dbba37e08972a03ea2e0f0ddb6256842bee7568fafc5c7",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "a74bfedbc1ab7a4ed0ed0589bcbae683b043ce23db853db3ceede0f6d68f77d3",
-        "knowledge-base/batch-contract.md": "c5cfd38fe7b9ee23373d383ef29a2072eafcc0712883bd5b8817508ece498ff0",
-        "knowledge-base/checkpoints-and-speed.md": "81189d905cbc3ea1809a1bb5987ea8a9c5d78b45440e6e550f271d88edc40d30",
-        "knowledge-base/cpu-step.md": "7db6a3be8121ea4a14a44debc4fadca81efa05585ac98432e26ce9fba6397417",
-        "knowledge-base/validation-loss.md": "56308598ccb5c49c18adc8fb80f672b50ff60ce7da29e4031423cc008bd9c612",
+        "SKILL.md": "1fe2ff26302c8aff30dbba37e08972a03ea2e0f0ddb6256842bee7568fafc5c7",
+        "knowledge-base/my-reference/batch-contract.md": "f99faafa61478d0c9798d8e9d55aedd70469af009fa248c51c3970644f153a18",
+        "knowledge-base/my-reference/checkpoints-and-speed.md": "9a834a25041ec2bad904f8ad25d91188129bf12a61e92fa8c268eb6e8973a150",
+        "knowledge-base/my-reference/cpu-step.md": "4820adadd7f48802f41dde13579caf3c9d288b4bd3965106f490c14567e20c6e",
+        "knowledge-base/rules/weight-each-batch-by-its-loss-denominator.md": "c0147b85566b138e9599d083dfecf99698f4b7c5060fcf7b489cb9bfa441c894",
         "references/ecc-pytorch-patterns.md": "168c8740f548414a75f576265ddb03329be98ed57f06c5edaf79c7cd4b6a9cf4"
       }
     },
@@ -222,12 +225,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/recsys-pipeline-architect/SKILL.md"
       ],
-      "sha256": "99b48c85f986fec4e242841d33e873c054fd7964a81194cac3824c108befdcbf",
+      "sha256": "f3aca127dfbd47eed6427372f4638da5756bec0e8d6b5c92695a78a166a2088c",
       "base_sha256": "309fe65f0ffdb44b62005c63ab9f460ddbe813f994e010316f7a2e55fc52e436",
       "files": {
-        "SKILL.md": "99b48c85f986fec4e242841d33e873c054fd7964a81194cac3824c108befdcbf",
-        "knowledge-base/replay-and-eval.md": "943e850a7ebbee0ee8596adfa51f4b6a42e624b3e9374c15763bce24ffde0ad0",
-        "knowledge-base/selection-rules.md": "86a7240862ec5f3e61e8c32ce5713c5decbee107433dd826b7fcbc14f212b1fa"
+        "SKILL.md": "f3aca127dfbd47eed6427372f4638da5756bec0e8d6b5c92695a78a166a2088c",
+        "knowledge-base/my-reference/replay-and-eval.md": "1ce53d50815320d1d072cf594cb87912d20e203f6df9eaa4be5de10fd328ac29",
+        "knowledge-base/my-reference/selection-rules.md": "720dacf2a49f3a520d5cc18a9faaacbe13e7ef326665ce4e5f9ee0d9f81e0c5b"
       }
     },
     {
@@ -260,12 +263,12 @@
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/regex-vs-llm-structured-text/SKILL.md"
       ],
       "base_sha256": null,
-      "sha256": "a8f34f6489ecd0a6102f786cff72c9f188dd957bba04391635d6c296b0d71a64",
+      "sha256": "7ac68c8014d4bb5c0f6a408b029588719113acc7539b601dab2221acca564913",
       "files": {
-        "SKILL.md": "a8f34f6489ecd0a6102f786cff72c9f188dd957bba04391635d6c296b0d71a64",
-        "knowledge-base/order-parser.md": "a1be1d0294ab49751a5ae05e00b052e81c0c0327e9a1b5b393126a1ffa1e5c2b",
-        "knowledge-base/record-checks.md": "d968e7dd56c2cce10dbba77ec9af60b588bec638f1ebaef9d797c3dc4945c44b",
-        "knowledge-base/review-and-sharing.md": "a5e385e3791686897b31bf6a155343d92cafdffc037cb7793a2f8fd5d952b9b2",
+        "SKILL.md": "7ac68c8014d4bb5c0f6a408b029588719113acc7539b601dab2221acca564913",
+        "knowledge-base/my-reference/order-parser.md": "fadb3e70c49dbbb05061a4b7221892e1aaa77f478bd7345e4571a1c62865b3b0",
+        "knowledge-base/my-reference/record-checks.md": "c498eba7a50bb84c53fd90835210a676e3d340e28e1266f0aa68de5b7379d400",
+        "knowledge-base/rules/review-ambiguous-records-before-any-model-call.md": "3d4f69a1854bd6fc9732ada4b8c5ea679f02c40a8a943c720ea2b2f6950f86f1",
         "references/ecc-regex-vs-llm-structured-text.md": "5d7d04591ad656ba7b8064b2fa25e83936f8bd077449dac6cc599b4c41ce662a",
         "scripts/extract_orders.py": "11b0bce056ecd6972ef0603671b2804ffe5dedc994ad15c592e69cc175361bf3"
       }
@@ -293,12 +296,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md"
       ],
-      "sha256": "6275fd36de0d55769a427a8043f976b71948fd512df64989ea4efed457c905ff",
+      "sha256": "4f7d1e9c8a5c9415c03f14b3e36e9b513b761d01886a7e5f5d46a957bf6c7de5",
       "base_sha256": "d56ff3089712ca4694eb60fb1c7c349fe52ea4bb018b1e025610d8a68898f6c0",
       "files": {
-        "SKILL.md": "6275fd36de0d55769a427a8043f976b71948fd512df64989ea4efed457c905ff",
-        "knowledge-base/serving-parity.md": "e44e70f19cbcfee62e614c840b67f13f9a96e19d8c32bee01b7dd310f63cb814",
-        "references/audit.md": "9e1201bdb4b9f323e59224b61972fadd1893bc5a8df6d5d197bbe80c9a62cb71",
+        "SKILL.md": "4f7d1e9c8a5c9415c03f14b3e36e9b513b761d01886a7e5f5d46a957bf6c7de5",
+        "knowledge-base/my-reference/serving-parity.md": "b71526f5dc136172812118bdb23dd19d3ff2498e7756035a8f7c9c482a956533",
+        "references/audit.md": "01dee97d1aa2eaf661621bd99a311d919b765be4db90eb4375dbc0496a9d9f06",
         "references/replay.md": "97bbee5b7caf8fd772492ab8c633613b060c3fdf47c8ba873acbb49dc02afdb2",
         "scripts/replay.py": "44fffc4dbdab7791a7c15e859d79272d69be3ac73c403e3b7e63efea5b660cd5"
       }
@@ -431,12 +434,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/api-design/SKILL.md"
       ],
-      "sha256": "ff9734b11cd9148dea10a8aeaa19f3f18ff82730c09daa780c666f23fd0f8cb9",
+      "sha256": "d5501086593597d381dbca732f2b1a49ad78323ddc9a4a807b09137951095b1e",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "ff9734b11cd9148dea10a8aeaa19f3f18ff82730c09daa780c666f23fd0f8cb9",
-        "knowledge-base/pagination.md": "3c41981f301fbff5b95ac01b734b7f802483bdba27281f3371683832bf93a58b",
-        "knowledge-base/requests.md": "c95c5320746f11d143de8b1318b7e7285f0cd9f9e28fad0837c37c7b71ae944e"
+        "SKILL.md": "d5501086593597d381dbca732f2b1a49ad78323ddc9a4a807b09137951095b1e",
+        "knowledge-base/my-reference/pagination.md": "fb77459b2f6f2492032bf249ef76c4463351441e612d7642b93398d3a4f69581",
+        "knowledge-base/my-reference/requests.md": "06e35954bfd6b04c7bdb069b44e607e26a67ea2353d784d9a7f1b8a9e0cfe3f6"
       }
     },
     {
@@ -460,11 +463,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/benchmark/SKILL.md"
       ],
-      "sha256": "531acb3d38330f5e865d4551f406981b7659d1f25921aa1be22eca23576a2ab3",
+      "sha256": "d6397335f38f6a9fb3dee81f45cfc99c424ee02bc3bea5cb3714ac4cc8f7c71c",
       "base_sha256": "58e34c3ccf60ee5155e3db74357b73770015a7aad3594649b6758ba8375ab6ff",
       "files": {
-        "SKILL.md": "531acb3d38330f5e865d4551f406981b7659d1f25921aa1be22eca23576a2ab3",
-        "knowledge-base/measurement.md": "2230997b02057eb282ff63a827e2a5f975533ed42bfd91d8204ddbae46e81b98"
+        "SKILL.md": "d6397335f38f6a9fb3dee81f45cfc99c424ee02bc3bea5cb3714ac4cc8f7c71c",
+        "knowledge-base/my-reference/measurement.md": "63a58ae06bb4b13908a2b6e69f6e6e6e84d45265a97e470fb2c941ec1696488c"
       }
     },
     {
@@ -519,13 +522,13 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/database-migrations/SKILL.md"
       ],
-      "sha256": "613441d3933329b7b02813ef897964696eda11deb648deaf690dbd86f004eeb6",
+      "sha256": "c212049b2fb5984da2134f1c4943652deb9b8804dd0282492ebe570caea5c527",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "613441d3933329b7b02813ef897964696eda11deb648deaf690dbd86f004eeb6",
+        "SKILL.md": "c212049b2fb5984da2134f1c4943652deb9b8804dd0282492ebe570caea5c527",
         "examples/postgres-add-column.sql": "6a55d77daa0c1277fa301d6dfd0da36f794bf75cfdb0b1f3cd18f1773aeab1c9",
         "examples/postgres-column-rename.sql": "67c65e3c824eac86c011b9830c76e4ffdb034fc44ae1ac291927e0f3562c86c1",
-        "knowledge-base/rollout-checks.md": "dd533349202ca7959444eccc00d7d4c693c607e0bf5c5d41ecb57b29ad64967e"
+        "knowledge-base/my-reference/rollout-checks.md": "d973b31ca412f563dd9e62a07c0c087b56e9eee8c0d0f448f0baa14d406236b7"
       }
     },
     {
@@ -600,11 +603,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mcp-server-patterns/SKILL.md"
       ],
-      "sha256": "ef65fcd0d2d88659b067693469dab84305e8d8079bcdbccfb158a07260951c81",
+      "sha256": "f473642ca7e0a387e759dc9f854f64c08e04798d083e122c31f954c3592732ab",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "ef65fcd0d2d88659b067693469dab84305e8d8079bcdbccfb158a07260951c81",
-        "knowledge-base/server-checks.md": "f0797aaa3023aa66660ef84586d0c9512ad5889b963b143c390cf756c65e6f0f"
+        "SKILL.md": "f473642ca7e0a387e759dc9f854f64c08e04798d083e122c31f954c3592732ab",
+        "knowledge-base/my-reference/server-checks.md": "6045736f8d89699dcbb5b613d269fd41762b0ff7157a472fdfc57732de2c5a2f"
       }
     },
     {
@@ -614,15 +617,15 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/prototype/SKILL.md"
       ],
-      "sha256": "3a9f8f80d872c980a6252defb7caf6e926e3f422319efd719becec0936563727",
+      "sha256": "ee9508495eecb072c445c22fabe115ae6c42c8094883cba31bb18d7946f213e8",
       "base_sha256": null,
       "files": {
         "LOGIC.md": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9",
-        "SKILL.md": "3a9f8f80d872c980a6252defb7caf6e926e3f422319efd719becec0936563727",
+        "SKILL.md": "ee9508495eecb072c445c22fabe115ae6c42c8094883cba31bb18d7946f213e8",
         "UI.md": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3",
-        "knowledge-base/limits.md": "4483f79b4ecd9d4ddb9830927df9bf0a27dc8c9cc2c579f9ad49fe30d05b8f44",
-        "knowledge-base/order-walkthrough.md": "25848e68d1a0d97f6d124a33948c061168bead6602fd571afe18f6d3a7e7d5d5",
-        "knowledge-base/ui-checks.md": "9a9619a561ddf3b37e3a78665944a5e02c822867e47b835a975cc067bee561a5"
+        "knowledge-base/my-reference/limits.md": "7cddb95a24dc557fb07be7ff9c512470f5a9f7cb366e6642b808c7e049308288",
+        "knowledge-base/my-reference/order-walkthrough.md": "0a61b0bb0df6aecd4cfaa320f5464330d5963af5f5b5ed7476273e80d3baab87",
+        "knowledge-base/my-reference/ui-checks.md": "029fa022e71c40dd29349daea92488e6223042c945f7bfe3a447cd17cafbc933"
       }
     },
     {
@@ -632,11 +635,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/python-testing/SKILL.md"
       ],
-      "sha256": "513a901a8132388c30a798172849f33180b4e82a7f5060e03e882230c4a3c2db",
+      "sha256": "df5dcc6705d19e03d2f4216269ce8ceda26d693481739b640f33f38f448ae638",
       "base_sha256": "8f8c24020abbf953727c5995abce8aabeb28d2a593cbc39b7e5de36cf5002abd",
       "files": {
-        "SKILL.md": "513a901a8132388c30a798172849f33180b4e82a7f5060e03e882230c4a3c2db",
-        "knowledge-base/test-checks.md": "854b5f2253765a3829994591b22bd9003562c5ee72bc73b20262d517756efa1e"
+        "SKILL.md": "df5dcc6705d19e03d2f4216269ce8ceda26d693481739b640f33f38f448ae638",
+        "knowledge-base/my-reference/test-checks.md": "2cf9e603b0708e420d4d6aa61b3cdc7eea1306764c7bf2f87a422fdf63e77ac9",
+        "knowledge-base/rules/follow-the-project-s-coverage-policy.md": "9b55ff092f48a39804cb74a7f250a827bc1b9ee56bc78f4828e13c3adfa5f320"
       }
     },
     {
@@ -838,11 +842,11 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/wayfinder/SKILL.md"
       ],
-      "sha256": "3680b8a6679dc95d54c476e5e8fba3c1b3f6ea1d3876dc66260fe4c5f91811bf",
+      "sha256": "347b9ce0bb128d729fbd7500584696d65b1f59c61d3ed4e1e2db8eea14e3cb4c",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "3680b8a6679dc95d54c476e5e8fba3c1b3f6ea1d3876dc66260fe4c5f91811bf",
-        "knowledge-base/reply-map.md": "1c3e631d12faa016d660ced889269ef8433aadf7234a4c1f845dd5d17e01005f"
+        "SKILL.md": "347b9ce0bb128d729fbd7500584696d65b1f59c61d3ed4e1e2db8eea14e3cb4c",
+        "knowledge-base/my-reference/reply-map.md": "2c2f2d77cab33cc7df82aba07ce831b96261c7d8c5b3a9410d3d99322b8706f9"
       }
     },
     {
@@ -866,11 +870,11 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/grilling/SKILL.md"
       ],
-      "sha256": "9183349d017e999d9a6da65dcc2354c4ef4334845972395215c5f85a6ca4afd1",
+      "sha256": "1ba7246004b04445183cb7e2b25ba636d73f3228d2d350f08902833fa3a91a88",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "9183349d017e999d9a6da65dcc2354c4ef4334845972395215c5f85a6ca4afd1",
-        "knowledge-base/closing-check.md": "41cdaebcfdd3262bb3c0a6c255fc4ede61f55777b8f1e2b6b6978c0fdbd02ab7"
+        "SKILL.md": "1ba7246004b04445183cb7e2b25ba636d73f3228d2d350f08902833fa3a91a88",
+        "knowledge-base/my-reference/closing-check.md": "c4dc8174d97f23acfedd3822df6bb777afefb5f7273942b89f4f8b4878035c26"
       }
     },
     {
@@ -880,11 +884,11 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/handoff/SKILL.md"
       ],
-      "sha256": "6948845cef72e392644896b0ea9b702a2b14678852b0ee7bdf5431ac94f6a53d",
+      "sha256": "714e3d07bcdbd72d0c6d7eb49155bd2ff57cffb8966aaa678681bb42ac4b5f51",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "6948845cef72e392644896b0ea9b702a2b14678852b0ee7bdf5431ac94f6a53d",
-        "knowledge-base/brief-contents.md": "58e32ca58a831b847ef09de736150956a83b370112fe1373d73f18b4ef42f807"
+        "SKILL.md": "714e3d07bcdbd72d0c6d7eb49155bd2ff57cffb8966aaa678681bb42ac4b5f51",
+        "knowledge-base/my-reference/brief-contents.md": "ac6034cbbc4f2f97ba15d5e668fa72e42a4a9796e624e6172bf549b32626df1c"
       }
     },
     {
@@ -940,15 +944,15 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/teach/SKILL.md"
       ],
-      "sha256": "9bef39d6ee488e707c6cba8f7044e22aea4f1630a6e840e03d57fdba972d17ad",
+      "sha256": "eb3c96ae986ba00963bd2fe71a87ea94ba85c566d5cb37d8265458710009c33f",
       "base_sha256": null,
       "files": {
         "LEARNING-RECORD-FORMAT.md": "30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf",
         "MISSION-FORMAT.md": "8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418",
         "RESOURCES-FORMAT.md": "e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec",
-        "SKILL.md": "9bef39d6ee488e707c6cba8f7044e22aea4f1630a6e840e03d57fdba972d17ad",
-        "knowledge-base/feedback-loop.md": "54e516beb7c9150eb0e99f12b85da7b5cec674a96f6c6a6633c36a88d32a1dbd",
-        "knowledge-base/workspace-files.md": "148f12a563c6e81d3a654a1e6aa603057ddb59b28950d38079dce16a8ce6e435"
+        "SKILL.md": "eb3c96ae986ba00963bd2fe71a87ea94ba85c566d5cb37d8265458710009c33f",
+        "knowledge-base/my-reference/feedback-loop.md": "61d9f1d3749df83039e62b7ba64c433a67a9ddfd2998dbbe9752d15fc84b51e5",
+        "knowledge-base/rules/save-progress-only-when-asked.md": "27327ff2860c5d5619dee650f6518455fc5c73ee80e41082aba25df5acb91bb3"
       }
     },
     {
@@ -958,11 +962,11 @@
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/productivity/to-questionnaire/SKILL.md"
       ],
-      "sha256": "da62dcee32fb37793565a4cbee1bccc0ec758ab2a218e43d3535d0682d92eb7e",
+      "sha256": "ddfb7ab85291abeaa5e74a8d3de9b25c22f8615d34c105f02b4b69bd80fdcc94",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "da62dcee32fb37793565a4cbee1bccc0ec758ab2a218e43d3535d0682d92eb7e",
-        "knowledge-base/question-limits.md": "309712addc5fe8a1f7594a52b69e3406730dcba82f91fd278531163bd94706d2"
+        "SKILL.md": "ddfb7ab85291abeaa5e74a8d3de9b25c22f8615d34c105f02b4b69bd80fdcc94",
+        "knowledge-base/my-reference/question-limits.md": "d5309c5d597948411895d607d485c8c0261353cbc01e0484b3b7ca7ae907fb83"
       }
     },
     {
@@ -1017,11 +1021,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-scholar-evaluation/SKILL.md"
       ],
-      "sha256": "799e574ba6172cda19ce0a247f948971f849f592386f73d7696f404c38f48626",
+      "sha256": "c772ed7f56d67a9a14a58fb7658658f082c89653a78da419210cfcd2b88eef9d",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "799e574ba6172cda19ce0a247f948971f849f592386f73d7696f404c38f48626",
-        "knowledge-base/claim-checks.md": "7ce4ed84f2e0e86a7966f18b75e26770d6db03eef7643178b8ecdadf6e312df3"
+        "SKILL.md": "c772ed7f56d67a9a14a58fb7658658f082c89653a78da419210cfcd2b88eef9d",
+        "knowledge-base/my-reference/claim-checks.md": "7023ad803a3b42e131d329987080c4ce563a3d4cff1331c75874b2295b0bd9ae"
       }
     },
     {
@@ -1031,11 +1035,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-architecture-audit/SKILL.md"
       ],
-      "sha256": "84b92968fa3baf1d09c596fcd0e270f103216bc8e5f7000aaeb40943c3b8523c",
+      "sha256": "44557fc3fc2db720cc4bb49a2cb885b9b9e3d0439525f2069055690458c66311",
       "base_sha256": "64f57e232c3533877403703bc95b3c75df9de23f657899a306f13c703009ff57",
       "files": {
-        "SKILL.md": "84b92968fa3baf1d09c596fcd0e270f103216bc8e5f7000aaeb40943c3b8523c",
-        "knowledge-base/trace-comparison.md": "e4c9b7ff546b92fc45cc73f4b09a2e35a31f28509154758616a1a4c226cc6dc8"
+        "SKILL.md": "44557fc3fc2db720cc4bb49a2cb885b9b9e3d0439525f2069055690458c66311",
+        "knowledge-base/my-reference/trace-comparison.md": "cadd149b5a58028067c1a9b7ff1b73bb658a9016e0daa9f891e87f04242d34b6"
       }
     },
     {
@@ -1045,12 +1049,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-eval/SKILL.md"
       ],
-      "sha256": "fb406c13d7738931b33d6205329d86d720413ca0530fcdbdae720f43b3aea495",
+      "sha256": "df929d4fa19ae0ec77b0ae2c568714a02878df33aa64d31f6a409c7dc4c3ea49",
       "base_sha256": "57fa683e356b6f5612bc6d7dc101ae39c126e6edf9a48f4ec53afea3e80d7e5d",
       "files": {
-        "SKILL.md": "fb406c13d7738931b33d6205329d86d720413ca0530fcdbdae720f43b3aea495",
-        "knowledge-base/run-matching.md": "c0c8e4b4dc5dae3dbe03aaa4a11b4d5d08a48a77241cffc5369abe4f5331552a",
-        "knowledge-base/scoring.md": "8febe0baca2ce1ceb354869ae4dac47aa9503b9c61f1e185f95d7c462893a812"
+        "SKILL.md": "df929d4fa19ae0ec77b0ae2c568714a02878df33aa64d31f6a409c7dc4c3ea49",
+        "knowledge-base/my-reference/run-matching.md": "e8f95c7998ca772ba2b49d6d0c2f1f0db3c7b8fa14c63355d75f9f3544dd5bcd",
+        "knowledge-base/my-reference/scoring.md": "a0d27a1dcdd9847e9dc4ca52651bec330a84c221011348fb941814e929aff069"
       }
     },
     {
@@ -1060,12 +1064,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/eval-harness/SKILL.md"
       ],
-      "sha256": "a32be498aba973cd734e01055f4ccba78d321e72285493a6c073a161589016d9",
+      "sha256": "d06ba5c16bf874da65099792c03fd6630dd872497488dfa5bbdad7175b80f552",
       "base_sha256": "3a5339a5a80099a5c9d55da9b6c8e05a690f5befc6f78d779c75dd79d818ca07",
       "files": {
-        "SKILL.md": "a32be498aba973cd734e01055f4ccba78d321e72285493a6c073a161589016d9",
-        "knowledge-base/case-design.md": "4a26d8b4b84f0259c5cca8fe1b6a332be14a3ca11414725bbf2f78e738158a59",
-        "knowledge-base/grading.md": "f376b39dd52518f8f106a4a132ce560d9f23ab33156115c44271ead96f284772"
+        "SKILL.md": "d06ba5c16bf874da65099792c03fd6630dd872497488dfa5bbdad7175b80f552",
+        "knowledge-base/my-reference/case-design.md": "2f78876f1355697f5fe9113ac167f09175192a19b9414cfb0edb951ce108ac2d",
+        "knowledge-base/my-reference/grading.md": "87ad995e1bc30ed01624b10edcf597288fe6fe1e16b7b63f0755b7f57e669b2c"
       }
     },
     {
@@ -1075,11 +1079,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deployment-patterns/SKILL.md"
       ],
-      "sha256": "653cc58fe834915ee49d8f0ec1ab0ae7fe1db83bd38da9f77f42dbb8364886af",
+      "sha256": "f0f3f8749311ce33a6a16ff5f5423ba2b7c419b2dcea3a53f0cda39c95c1a9a2",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "653cc58fe834915ee49d8f0ec1ab0ae7fe1db83bd38da9f77f42dbb8364886af",
-        "knowledge-base/release-plan.md": "04d61fdcbc569d680a7bfe3200213a9b065f9752d8e7fb5637eac8d6abfb3f9d"
+        "SKILL.md": "f0f3f8749311ce33a6a16ff5f5423ba2b7c419b2dcea3a53f0cda39c95c1a9a2",
+        "knowledge-base/my-reference/release-plan.md": "4611b57b4be064a749b3f8779f8f2f390440696a49f895bfdae177325abcf2d5"
       }
     },
     {
@@ -1089,13 +1093,13 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/docker-patterns/SKILL.md"
       ],
-      "sha256": "d45b692c1853ba4dc014ab99b136ecc738f1a574f11f2f2a7e90d071e7c0a2f6",
+      "sha256": "c4c7c090e622869596fb5f6e52ecd1ab8f1b2846a0d3cb61beee42f99f9a9128",
       "base_sha256": "c0cedeb9b64d4468f5af3bb0a97659c654f0ceb916acbec867a29dc682dd633f",
       "files": {
-        "SKILL.md": "d45b692c1853ba4dc014ab99b136ecc738f1a574f11f2f2a7e90d071e7c0a2f6",
-        "knowledge-base/compose-checks.md": "47dedcece551e4c1b6749293b3ca1d1b6860d2103cef7a9fdb955a5d7bd9808d",
-        "knowledge-base/connections.md": "f789cfd59894d3c75419236f30019e1b990b3e81c8bdb5f77ff611a1fa2d4a98",
-        "knowledge-base/storage.md": "8689697835b6e88278122ddb149e07a9c6b6ea4bd8c91e834d0c1beab38fbffa"
+        "SKILL.md": "c4c7c090e622869596fb5f6e52ecd1ab8f1b2846a0d3cb61beee42f99f9a9128",
+        "knowledge-base/my-reference/compose-checks.md": "2a82d223eecbe44c15dd302a4c049cb8d1c5539e9d1cbd2965139c79d1e7a423",
+        "knowledge-base/my-reference/connections.md": "6742cd3eee2d73845810c3f4bf2b02177bfcf3987b463c88050d70e9ea42c552",
+        "knowledge-base/my-reference/storage.md": "88dc30e5712d411e3b42ab7eeef367451039c0a6c2be70884e9113d93b4a0422"
       }
     },
     {
@@ -1126,13 +1130,13 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/kubernetes-patterns/SKILL.md"
       ],
-      "sha256": "3aa8b6a91713c1bb52986c7efa74ed4a3c5216652e107af0a9473580c2d8e1ee",
+      "sha256": "e23e16b78379fa863aabfa2143fd9f87c8df2bbb4bdee0c450c28d00044f94ce",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "3aa8b6a91713c1bb52986c7efa74ed4a3c5216652e107af0a9473580c2d8e1ee",
-        "knowledge-base/access-and-traffic.md": "83e268e374ce1bd84245e744bcbe088b3fe91c706cc062643de43517d77fc63e",
-        "knowledge-base/config-and-namespaces.md": "40aa75a28544f0a92e418f4c61943c836d731c5f76f4fccec9cf949cda8be84e",
-        "knowledge-base/jobs.md": "8cad6a8db36fcc115fa122c09368aea71ac3ba88b68d8a1972c9b057ff85fda7",
+        "SKILL.md": "e23e16b78379fa863aabfa2143fd9f87c8df2bbb4bdee0c450c28d00044f94ce",
+        "knowledge-base/my-reference/access-and-traffic.md": "381fab59d54ec70f7fc528f5adcfc03cfac0efd9921856a65b90c1a7c661c639",
+        "knowledge-base/my-reference/config-and-namespaces.md": "183148096570c322af3168ec11ce8adf877cc5f32ab63cfcf42f7a5b3da944ea",
+        "knowledge-base/my-reference/jobs.md": "300b14e722382f74a371446b827c4e9b1b9f7fa235184340453242118f6f2c42",
         "references/autoscaling.md": "378c65cfaa0824bb1b9abf70d76a2b2b982a5e5450ee5b74644e12d9e6379826",
         "references/configmaps-and-secrets.md": "e82f08bbcfa68f2da1f04480d44b8c9ff35d11c2b3fddec2837c1242737fbb83",
         "references/deployment-template.md": "2ab132005392e9f3127338b20da500fb63bccb6aeb6aa059ea1006a75698ab49",
@@ -1148,11 +1152,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-config-validation/SKILL.md"
       ],
-      "sha256": "5d92de6543c1acd1f7694a2b5e648d429086b3b803e6882cc674899ec710aef2",
+      "sha256": "933b2cb3c097b1eeb8a01ab6217150ed10baf90272ad86449700c6b4f5757c6c",
       "base_sha256": "08ba871a685d55e14e0866de27eb98a37ebf91dc2d0d06976c4acb4e99f76550",
       "files": {
-        "SKILL.md": "5d92de6543c1acd1f7694a2b5e648d429086b3b803e6882cc674899ec710aef2",
-        "knowledge-base/change-scope.md": "effdfb99f80152f51aaa86ceacf820435f68fc66110d219d8cae74dd84261353"
+        "SKILL.md": "933b2cb3c097b1eeb8a01ab6217150ed10baf90272ad86449700c6b4f5757c6c",
+        "knowledge-base/my-reference/change-scope.md": "dfa907e09a30fd8de401f68a1f661a49ed7b40b798ec39df13fbef162ecc3637"
       }
     },
     {
@@ -1162,11 +1166,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-interface-health/SKILL.md"
       ],
-      "sha256": "4e106447b9057c51ce229f10340b22af1ceb71a101f581985cbf3741bca631ce",
+      "sha256": "eaa87753f01e9b259a9dfc6cdeaed657e8b13d3cfa9631fa69b5ed4eca93a553",
       "base_sha256": "612cd44e1b80e10dd56f9a2296348cb48882fe24e2435654dae3b6447555e0a3",
       "files": {
-        "SKILL.md": "4e106447b9057c51ce229f10340b22af1ceb71a101f581985cbf3741bca631ce",
-        "knowledge-base/counter-rates.md": "8d517b39e1aa0343ff0269b6acd1d486afbec466d7727bab948fe7e937e1ae3d"
+        "SKILL.md": "eaa87753f01e9b259a9dfc6cdeaed657e8b13d3cfa9631fa69b5ed4eca93a553",
+        "knowledge-base/my-reference/counter-rates.md": "51c88b4e115be4c7b6bebed3de851e19cf1f458ad5211e3e925fd584787bc589"
       }
     },
     {
@@ -1176,11 +1180,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/terraform-patterns/SKILL.md"
       ],
-      "sha256": "b035ee5bfa6fde752b50cca487a21103f75462a63659d0d65e6fe67e34cbb8e8",
+      "sha256": "3bc4f6925940cc4487b41fd63258de4fa30bfd27277fae2fee8af48a4beaed83",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "b035ee5bfa6fde752b50cca487a21103f75462a63659d0d65e6fe67e34cbb8e8",
-        "knowledge-base/plan-review.md": "8e9ac5805453b861806338c4cc1341375f275a0e9e87b32ce8e673859d68eadc"
+        "SKILL.md": "3bc4f6925940cc4487b41fd63258de4fa30bfd27277fae2fee8af48a4beaed83",
+        "knowledge-base/my-reference/plan-review.md": "f958245b1e6781e3036406150c0f6a9cd26db4f65cbce9208605694237a9cb1c"
       }
     },
     {
@@ -1190,12 +1194,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/blender-motion-state-inspection/SKILL.md"
       ],
-      "sha256": "41fd44c31a1ee2529081fa8bf9f0a5666ad0699183454e2b22a6bb2addd0d3f3",
+      "sha256": "5710bb437fd102540f4a5ef7c87ec426fd3a79206b62132713d7322830e1f69c",
       "base_sha256": "85f6ad9b0a54de1e4f6ff93ae0d681da25ffcdfe1fc67b9e3261fe1b6da11ee5",
       "files": {
-        "SKILL.md": "41fd44c31a1ee2529081fa8bf9f0a5666ad0699183454e2b22a6bb2addd0d3f3",
-        "knowledge-base/contact-measurement.md": "cd73df3a310afa1bea066b089669c305671f13c7fc62134bc751abec2271e502",
-        "knowledge-base/file-safety.md": "6728565825b5c4a33b8a42a23a6e9cffa026479ade2f01d40467c40d550952de"
+        "SKILL.md": "5710bb437fd102540f4a5ef7c87ec426fd3a79206b62132713d7322830e1f69c",
+        "knowledge-base/my-reference/contact-measurement.md": "932f81148b37259952105b8e89ff6417c3a6bc17f07257fc7bc7c8977606d513",
+        "knowledge-base/my-reference/file-safety.md": "a7cd2069363378510f3f112c78ee1b8e8be6d52913bb1c46faa090fac265e8b8"
       }
     },
     {
@@ -1205,12 +1209,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/manim-video/SKILL.md"
       ],
-      "sha256": "67bd522515500ea2c79322600cb5f6c4b6d1c33efd0ca5d338602b020564b34a",
+      "sha256": "6b5922b167f4e9a6f076de6e8cf7db4aa79ff9f10f38c2517f090554a3c88fe7",
       "base_sha256": "bb890b019664a995ca2bf6c08add444a85099caf4c0085de50e9ad6f62d62d5f",
       "files": {
-        "SKILL.md": "67bd522515500ea2c79322600cb5f6c4b6d1c33efd0ca5d338602b020564b34a",
+        "SKILL.md": "6b5922b167f4e9a6f076de6e8cf7db4aa79ff9f10f38c2517f090554a3c88fe7",
         "assets/network_graph_scene.py": "5d8ef9a5c55b244610a910229d195b10a5bb0b7d7e2add584b9915be6aa8a306",
-        "knowledge-base/accuracy-checks.md": "993a28c4efe4bb429bccc262e5059d2c5ff1dc628e92b4924ae42a74f12b48fc"
+        "knowledge-base/my-reference/accuracy-checks.md": "578a22c0f22d526349d0314f141a274bd1bb94addb2393ca9a1db683a49323f0"
       }
     },
     {
@@ -1220,17 +1224,17 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/remotion-video-creation/SKILL.md"
       ],
-      "sha256": "80c3ab682ab7c8335dc2254471e1ab4098b1da92dc13ebd8c6c709a2f6c04ff6",
+      "sha256": "8232735beea77fcdb395f7f69128b97b7b3b42305ce4d26e5f8b7364458a8866",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "80c3ab682ab7c8335dc2254471e1ab4098b1da92dc13ebd8c6c709a2f6c04ff6",
-        "knowledge-base/frame-checks.md": "6e719a313b069862b4b63cca8c7ffb677e401016fcbc86a1ea9bedc7203dc6dd",
+        "SKILL.md": "8232735beea77fcdb395f7f69128b97b7b3b42305ce4d26e5f8b7364458a8866",
+        "knowledge-base/my-reference/frame-checks.md": "d29c9953dfd24568bf1c6e62bc38564feeb4f4182a28a925aec20bd62320c45c",
         "rules/3d.md": "d5f3f412ba540d10a98f330dea3cd949d4fc4f9a6bf0d9788cf3f2b21a90f3f4",
         "rules/animations.md": "3b2a9055f720fb5da70af86d4d43ab5722b6229f2c3f7c70100972df0fe4863b",
-        "rules/assets.md": "664160a48fe6ef76c9b25ea51b3796d39d371cb3632f380b014492412902ad42",
         "rules/assets/charts-bar-chart.tsx": "6e5e219c596c8515336570a5bc89c233e32e695d5816dec88eb929e798eeea61",
         "rules/assets/text-animations-typewriter.tsx": "92b5f47d6d18387a0aa008ce9dceefd30f673ae5879e16892bd4b4ea97f5dddb",
         "rules/assets/text-animations-word-highlight.tsx": "5dbba688b875baaa62555c7a243f54739e81edbf34148c87048594a210c3ec2c",
+        "rules/assets.md": "664160a48fe6ef76c9b25ea51b3796d39d371cb3632f380b014492412902ad42",
         "rules/audio.md": "06d859b2f463d0e0e823655548e314b59a1d6321377857fca52a09c629170b12",
         "rules/calculate-metadata.md": "b258c788fb3337187245c814f2fd4ddf10f7330ec97cb8117202a0145d4d27a6",
         "rules/can-decode.md": "fb3f9933e45103d72530915b72a844b3454c6acc03289db5efe8f4541b088fad",
@@ -1265,16 +1269,16 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/video-editing/SKILL.md"
       ],
-      "sha256": "945206d14af70edae129b52844dae957e51d44bb2d6e4e9469e3d09235f0f38c",
+      "sha256": "de15371a548d39f6fc63d769b5d8d144c996f51c3f0f7cf6d1e6dd2f9563600e",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "945206d14af70edae129b52844dae957e51d44bb2d6e4e9469e3d09235f0f38c",
+        "SKILL.md": "de15371a548d39f6fc63d769b5d8d144c996f51c3f0f7cf6d1e6dd2f9563600e",
         "assets/fusion/ito-production-v1/README.md": "fbae2d79d7f0ac1bdf0ac5c8b2ffb969f7737321e3e8f87faa5d7d12b9e3181e",
         "assets/fusion/ito-production-v1/provenance.json": "04f255db2e35f3bf062faf183a0ac1cfadede5c5a8b9fbcb1b813b7f600c06c6",
         "assets/fusion/ito-v28/README.md": "b24ba1f873aa5f4bb178719995b0f06af6c6d5a46c5e48daaa79e4d562fff2f1",
         "assets/fusion/ito-v28/provenance.json": "9306a1b61b1c4b1b4c28b2e2a223894558e3dfa8da53b5f884c6e0fcf81c7594",
-        "knowledge-base/precise-cuts.md": "d50eacb39c26153d3eb28f8db4cab0fac3bd6c23749078e918392b1a9c9cc4ff",
-        "knowledge-base/source-handling.md": "60ef1d9e1996d523548766c16ec6f611e1015b43416e2c83de5b2a225b43c695"
+        "knowledge-base/my-reference/source-handling.md": "1e6914665f2ca0eb1b96f6f6e41ef0ff4c926d98f42a167609a1950b7bc2905c",
+        "knowledge-base/rules/re-encode-when-the-cut-point-matters.md": "fc93e04e3cead2341d5db1e55c3be9f8ecc07726df1c15c31ece4fcfb9f21708"
       }
     },
     {
@@ -1284,11 +1288,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-security-hardening/SKILL.md"
       ],
-      "sha256": "25a62858d75ca92443f7830087e64cd497a5e4ce7fea60b690709764d2b92187",
+      "sha256": "c4816c80e492358922f52a64a2fe71ccd26194a8a7493d3d37469d906ac752c1",
       "base_sha256": "0e0895ada90aa8fa085e4257961ebe15f2dff43b843785b1533d4c731186ad81",
       "files": {
-        "SKILL.md": "25a62858d75ca92443f7830087e64cd497a5e4ce7fea60b690709764d2b92187",
-        "knowledge-base/injection-fixture.md": "07ea2bfb88e0af2e44466b6521e1ae8ba0f3833280cd524742c04a5ae362ef68"
+        "SKILL.md": "c4816c80e492358922f52a64a2fe71ccd26194a8a7493d3d37469d906ac752c1",
+        "knowledge-base/my-reference/injection-fixture.md": "136dc4d26e34d5c60ef971f0c1428c580bff310cd86890dc611cc6618872defd"
       }
     },
     {
@@ -1298,11 +1302,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mcp-dependency-review/SKILL.md"
       ],
-      "sha256": "cd72f4968dc3f93322cfe0399b013a3f8f4ef0ced640cdd7d8b110cf8b192125",
+      "sha256": "9b71058b1ba31e9031e32454c4ec809157605968e3328576f0ac54d4031f704e",
       "base_sha256": "766536baa981710a85c8f761675f6a57f58600fff42b23ccf6171606180f4c12",
       "files": {
-        "SKILL.md": "cd72f4968dc3f93322cfe0399b013a3f8f4ef0ced640cdd7d8b110cf8b192125",
-        "knowledge-base/edge-cases.md": "0bfcf34a023213d00a54b2058da5751fa818fe545d692659cbdfa9eb721b89b6"
+        "SKILL.md": "9b71058b1ba31e9031e32454c4ec809157605968e3328576f0ac54d4031f704e",
+        "knowledge-base/my-reference/edge-cases.md": "dc25e29501b89f0cf0799039fba56c85c6369b427fcdcea05921f1cc8fd60a74"
       }
     },
     {
@@ -1332,13 +1336,15 @@
         "https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md"
       ],
       "base_sha256": null,
-      "sha256": "0552f364a5b7a176790e5ce1dd0b17f03503a4ae462f5ff0deda2375597389af",
+      "sha256": "a77b1ba47e5cdfab38ede851180f484eb06ecc7925994521b57cd28df5d7724a",
       "files": {
         "LICENSE": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42",
-        "SKILL.md": "0552f364a5b7a176790e5ce1dd0b17f03503a4ae462f5ff0deda2375597389af",
+        "SKILL.md": "a77b1ba47e5cdfab38ede851180f484eb06ecc7925994521b57cd28df5d7724a",
         "examples/DESIGN.md": "9a14478effd073d9fefc1f0e1084aab299078603d248406f1381462cd5a01c26",
-        "knowledge-base/other-tools.md": "73de71f88c0aae4a376cdabf1a3dbd76c8fd66113a6cebc9bb2af7abf001d6de",
-        "knowledge-base/output-paths.md": "f540e528ffeb3077c706d453e089fd7fe5bc54fc0d34a4c23fd613c56bc5759e",
+        "knowledge-base/rules/design-md-in-the-project-root.md": "92b92b3346104ac4cb03eb6f3c290ed5f5912e6bce031d34a55323aa6dfd70cb",
+        "knowledge-base/rules/generation-notes-for-any-tool.md": "c6116b04ed53423fb285e224e461f9535118dc0d2a1f3426e905f1f67d04cc05",
+        "knowledge-base/rules/hand-off-only-to-connected-tools.md": "969449ba789b6b3af2002c537139c2e3ca080cba224b2c9688ab12bcc47aa5ee",
+        "knowledge-base/rules/screenshot-path-in-live-url-mode.md": "2bf3a71bf89f92296e7167f3eb641456769f05fc83f40d69805b83ed80193064",
         "references/angular.md": "d43ea54ae1fb25d72f4d2ae28df73bf3c16b92d9da35a6638f5aa572ceeff8b3",
         "references/plain-css.md": "a4e7a8efa8d8d7b33a214a4b146263bb029ba4ead478305436e7bb7ebeace80a",
         "references/react-tailwind.md": "9b48abffd0240e7721edaa1526674699fbaaab5838efb5fac0276b7e5efc8e15",

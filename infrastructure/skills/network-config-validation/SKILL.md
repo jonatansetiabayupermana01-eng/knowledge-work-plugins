@@ -5,8 +5,6 @@ description: Review a proposed router or switch configuration or diff before dep
 
 # Network Config Validation
 
-Read [knowledge-base/change-scope.md](knowledge-base/change-scope.md) when comparing addresses across routing contexts, reviewing a partial diff, or checking where a policy applies.
-
 Use this skill to review network configuration before a change window or before
 an automation run touches production devices.
 

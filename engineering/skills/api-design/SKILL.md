@@ -3,10 +3,6 @@ name: api-design
 description: Design REST endpoints, HTTP semantics, pagination, filtering, retries and error responses. Use for "how should this collection paginate?" or "what should POST return?" For mismatched client and server schemas use contract-first.
 ---
 
-Read [knowledge-base/pagination.md](knowledge-base/pagination.md) when a list endpoint is sorted by a field that can repeat, such as a timestamp.
-
-Read [knowledge-base/requests.md](knowledge-base/requests.md) when defining accepted fields, filters or sorts, or a write that callers may retry.
-
 # API Design Patterns
 
 Conventions and best practices for designing consistent, developer-friendly REST APIs.
