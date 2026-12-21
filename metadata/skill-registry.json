@@ -150,16 +150,18 @@
       "status": "restored",
       "path": "data/skills/data-visualization/SKILL.md",
       "source_urls": [],
-      "sha256": "e4dd0c53dd787f6d52bdc6f4a872fe4a5f0161fc97cc75dd73fe5d9cac0516f0",
+      "sha256": "9b7ef9c979df1e35f72e6ddd95d07a83f360c2d3fe79c406bc47bace92b2668b",
       "base_sha256": "b86b30052458c20ebf3105767b15c9293cd31e42b1886175b0ca4cff4cd01a05",
       "archive": "data-integrated-v4.4.1.zip",
       "archive_sha256": "a07a7eb2e99f9a35fcef9df8a2943a8f09796c8b7650b98c00f1fa47c0c6d3dd",
       "files": {
-        "SKILL.md": "e4dd0c53dd787f6d52bdc6f4a872fe4a5f0161fc97cc75dd73fe5d9cac0516f0",
-        "knowledge-base/interactive.md": "9a0a0b155666d062756270d655fe3c597e293f48aaf652d0106f65b32798d987",
-        "knowledge-base/setup.md": "4dbc8320518ba33e91096cd2bd16cd06a92057c5471f005b416a09dd5802d925",
+        "SKILL.md": "9b7ef9c979df1e35f72e6ddd95d07a83f360c2d3fe79c406bc47bace92b2668b",
+        "knowledge-base/interactive.md": "6996cc04f12372fb327c2799d04eaee9f1a43a190e66c07c2e118be8862f712a",
+        "knowledge-base/line-charts.md": "fa9aa91cee4fc1492f78f4783a4597cb8bb234b5dfba4b4c3fdbb48a261af7e4",
+        "knowledge-base/number-format.md": "97022cd526ea6c88acb14a2a9fec6ae4d334c46587306b545b4d948b593c5c69",
+        "knowledge-base/setup.md": "a82c4f764734fdca5ead463d4f3b5ea0050cd3d9d4048e2337729a5601c4971d",
         "knowledge-base/static.md": "2d0d178e0d2df1f62057072b328b3f0c6fc381de583825b0e6d67f788bd55879",
-        "knowledge-base/time-series.md": "d8faae437d8d1234991225df90135df5516a5991d281b8a77785f5b9b63a937b",
+        "knowledge-base/time-series.md": "657db3cc5d38fc58fac5ce215b574511acd111dc1527250baf4ae99145ebc847",
         "scripts/check_export.py": "ed3e62073fde440f3fe671c16a5ff2afb7007a05853908f75d9bc5af19b05e10"
       }
     },

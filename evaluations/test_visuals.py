@@ -11,7 +11,8 @@ import pandas as pd
 
 examples = Path(__file__).resolve().parents[1] / 'data/skills/data-visualization/knowledge-base'
 doc = '\n'.join((examples / name).read_text(encoding='utf-8')
-                for name in ('setup.md', 'time-series.md', 'static.md', 'interactive.md'))
+                for name in ('setup.md', 'number-format.md', 'time-series.md', 'line-charts.md',
+                             'static.md', 'interactive.md'))
 
 
 def example(title, state):
@@ -27,6 +28,7 @@ class Visuals(unittest.TestCase):
         os.chdir(tmp.name)
         self.ctx = {}
         example('Setup and Style', self.ctx)
+        example('Number Formatting Helpers', self.ctx)
         self.addCleanup(self.ctx['plt'].close, 'all')
         self.ctx.update(currency='Rp', decimal_comma=True)
 
@@ -66,6 +68,20 @@ class Visuals(unittest.TestCase):
         self.assertEqual(list(fig.layout.yaxis.ticktext), scale.format_ticks(fig.layout.yaxis.tickvals))
         self.assertEqual(fig.data[0].customdata[0][0], '-Rp1500000')
         self.assertTrue(Path('interactive_chart.html').is_file())
+
+    def test_duplicate_periods(self):
+        self.ctx['df'] = pd.DataFrame(dict(category=['A', 'A', 'B'], date=['2025-01', '2025-01', '2025-03'],
+                                           value=[2, 3, 7]))
+        example('Shared series', self.ctx)
+        grid = self.ctx['period_grid']
+        with self.assertRaisesRegex(ValueError, 'never rates'):
+            grid(self.ctx['df'])
+        series = grid(self.ctx['df'], additive=True)
+        self.assertEqual(series['A'].iloc[0], 5)
+        self.assertTrue(pd.isna(series['A'].iloc[1]))
+        self.assertEqual(series['B'].iloc[2], 7)
+        filled = grid(self.ctx['df'], complete_events=True, additive=True)
+        self.assertEqual(filled['A'].iloc[1], 0)
 
 
 if __name__ == '__main__':

@@ -15,7 +15,7 @@
     "multimedia",
     "security"
   ],
-  "files": 225,
+  "files": 227,
   "status_counts": {
     "upstream": 27,
     "extended": 49,
@@ -25,7 +25,7 @@
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 177542,
+  "guide_tokens": 177576,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -444,7 +444,7 @@
         "added": 34,
         "removed": 269,
         "old_bytes": 11051,
-        "new_bytes": 5609
+        "new_bytes": 5734
       },
       "changes": {
         "SKILL.md": {
@@ -452,7 +452,7 @@
           "added": 34,
           "removed": 269,
           "old_bytes": 11051,
-          "new_bytes": 5609
+          "new_bytes": 5734
         },
         "knowledge-base/interactive.md": {
           "against": null,
@@ -461,12 +461,26 @@
           "old_bytes": 0,
           "new_bytes": 2816
         },
-        "knowledge-base/setup.md": {
+        "knowledge-base/line-charts.md": {
           "against": null,
-          "added": 105,
+          "added": 45,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 4640
+          "new_bytes": 1940
+        },
+        "knowledge-base/number-format.md": {
+          "against": null,
+          "added": 59,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2478
+        },
+        "knowledge-base/setup.md": {
+          "against": null,
+          "added": 49,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 2226
         },
         "knowledge-base/static.md": {
           "against": null,
@@ -477,10 +491,10 @@
         },
         "knowledge-base/time-series.md": {
           "against": null,
-          "added": 99,
+          "added": 62,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 4693
+          "new_bytes": 3185
         },
         "scripts/check_export.py": {
           "against": null,
@@ -493,6 +507,8 @@
       "dependencies": [
         "../create-viz/SKILL.md",
         "knowledge-base/interactive.md",
+        "knowledge-base/line-charts.md",
+        "knowledge-base/number-format.md",
         "knowledge-base/setup.md",
         "knowledge-base/static.md",
         "knowledge-base/time-series.md"
@@ -502,7 +518,7 @@
       ],
       "sync": "patch",
       "description_tokens": 35,
-      "guide_tokens": 1301
+      "guide_tokens": 1335
     },
     {
       "skill": "data/explore-data",
