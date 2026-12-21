@@ -3,7 +3,7 @@ name: terraform-patterns
 description: Review Terraform or OpenTofu modules, backend boundaries, state drift, provider changes and planned resource replacements. Use when interpreting infrastructure-as-code changes before apply.
 ---
 
-Read [local rules](knowledge-base/local-rules.md) before answering. Local rules take precedence over conflicting upstream instructions.
+Read [knowledge-base/plan-review.md](knowledge-base/plan-review.md) when reviewing a plan with replacements, moves or a state lock.
 
 # Terraform Patterns
 

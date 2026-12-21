@@ -5,7 +5,7 @@ description: Interpret Ethernet port and host interface counters for drops, CRC 
 
 # Network Interface Health
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/counter-rates.md](knowledge-base/counter-rates.md) when comparing counter samples or claiming an error trend.
 
 Use this skill when a network symptom might be caused by a physical link, switch
 port, cable, transceiver, duplex setting, or congested interface.

@@ -1,8 +1,8 @@
 diff --git a/infrastructure/skills/docker-patterns/SKILL.md b/infrastructure/skills/docker-patterns/SKILL.md
-index 36e792966e771f84ea0f2ebf48dc9577b05a07a9..e37e21eab53b5a5d3059a790f9a1172d176fd19f 100644
+index 36e792966e771f84ea0f2ebf48dc9577b05a07a9..a0d34932d6c3d2c667674d7ca3306225a464faf0 100644
 --- a/infrastructure/skills/docker-patterns/SKILL.md
 +++ b/infrastructure/skills/docker-patterns/SKILL.md
-@@ -1,10 +1,12 @@
+@@ -1,10 +1,16 @@
  ---
  name: docker-patterns
 -description: Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestration. Use when creating or reviewing Dockerfiles and Compose services, testing installers across Linux distributions, or planning accurate native macOS and Windows validation.
@@ -11,7 +11,11 @@ index 36e792966e771f84ea0f2ebf48dc9577b05a07a9..e37e21eab53b5a5d3059a790f9a1172d
  
  # Docker Patterns
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/compose-checks.md](knowledge-base/compose-checks.md) when the running setup differs from the files, or when reviewing build inputs.
++
++Read [knowledge-base/connections.md](knowledge-base/connections.md) when a service, host or browser cannot reach another service.
++
++Read [knowledge-base/storage.md](knowledge-base/storage.md) when data seems lost or storage is about to change.
 +
  Docker and Docker Compose best practices for containerized development.
  

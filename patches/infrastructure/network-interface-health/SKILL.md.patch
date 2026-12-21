@@ -1,5 +1,5 @@
 diff --git a/infrastructure/skills/network-interface-health/SKILL.md b/infrastructure/skills/network-interface-health/SKILL.md
-index a4f41113a93f4b83bcbdb939c2aa78528a95366f..f0ae960f16b949406adf3a66d84cef9a2b297a4c 100644
+index a4f41113a93f4b83bcbdb939c2aa78528a95366f..1af1b4deaba50baf7bfb38ee1479867ff34129a8 100644
 --- a/infrastructure/skills/network-interface-health/SKILL.md
 +++ b/infrastructure/skills/network-interface-health/SKILL.md
 @@ -1,12 +1,12 @@
@@ -13,7 +13,7 @@ index a4f41113a93f4b83bcbdb939c2aa78528a95366f..f0ae960f16b949406adf3a66d84cef9a
  
  # Network Interface Health
  
-+Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
++Read [knowledge-base/counter-rates.md](knowledge-base/counter-rates.md) when comparing counter samples or claiming an error trend.
 +
  Use this skill when a network symptom might be caused by a physical link, switch
  port, cable, transceiver, duplex setting, or congested interface.

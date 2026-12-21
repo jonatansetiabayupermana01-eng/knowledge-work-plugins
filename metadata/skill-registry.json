@@ -1072,11 +1072,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deployment-patterns/SKILL.md"
       ],
-      "sha256": "8ef6b384fd5ea9bb55e07f1812fc154875cc0c0c8373a475f47d7611beca4622",
+      "sha256": "653cc58fe834915ee49d8f0ec1ab0ae7fe1db83bd38da9f77f42dbb8364886af",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "8ef6b384fd5ea9bb55e07f1812fc154875cc0c0c8373a475f47d7611beca4622",
-        "knowledge-base/local-rules.md": "9081a55ed716933b1ca91ec8150d833a24086a87011de142f7065de660c7ae42"
+        "SKILL.md": "653cc58fe834915ee49d8f0ec1ab0ae7fe1db83bd38da9f77f42dbb8364886af",
+        "knowledge-base/release-plan.md": "04d61fdcbc569d680a7bfe3200213a9b065f9752d8e7fb5637eac8d6abfb3f9d"
       }
     },
     {
@@ -1086,12 +1086,13 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/docker-patterns/SKILL.md"
       ],
-      "sha256": "584535897c88327ffedbb61105f856ab4df39b3350e86aeabf6f98af54b0857b",
+      "sha256": "d45b692c1853ba4dc014ab99b136ecc738f1a574f11f2f2a7e90d071e7c0a2f6",
       "base_sha256": "c0cedeb9b64d4468f5af3bb0a97659c654f0ceb916acbec867a29dc682dd633f",
       "files": {
-        "SKILL.md": "584535897c88327ffedbb61105f856ab4df39b3350e86aeabf6f98af54b0857b",
-        "knowledge-base/compose-checks.md": "d8ae67a7e08541e23e12e3ef583acf5370e3c7dc10dd92869a3aeb2a56fb7455",
-        "knowledge-base/local-rules.md": "1bbbad63a1847f0e56d98af1f7afd2b865fedf27bc3040e28041fb8637b6148e"
+        "SKILL.md": "d45b692c1853ba4dc014ab99b136ecc738f1a574f11f2f2a7e90d071e7c0a2f6",
+        "knowledge-base/compose-checks.md": "47dedcece551e4c1b6749293b3ca1d1b6860d2103cef7a9fdb955a5d7bd9808d",
+        "knowledge-base/connections.md": "f789cfd59894d3c75419236f30019e1b990b3e81c8bdb5f77ff611a1fa2d4a98",
+        "knowledge-base/storage.md": "8689697835b6e88278122ddb149e07a9c6b6ea4bd8c91e834d0c1beab38fbffa"
       }
     },
     {
@@ -1122,17 +1123,18 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/kubernetes-patterns/SKILL.md"
       ],
-      "sha256": "b77f9a1e054558338be126b7d039851c99655dc53796237d68d3ca013e575783",
+      "sha256": "3aa8b6a91713c1bb52986c7efa74ed4a3c5216652e107af0a9473580c2d8e1ee",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "b77f9a1e054558338be126b7d039851c99655dc53796237d68d3ca013e575783",
-        "knowledge-base/local-rules.md": "6a4403f765f3941bab26553b50f94e8f477f7ddb6a0caa0e7f2f891edf043f85",
+        "SKILL.md": "3aa8b6a91713c1bb52986c7efa74ed4a3c5216652e107af0a9473580c2d8e1ee",
+        "knowledge-base/access-and-traffic.md": "83e268e374ce1bd84245e744bcbe088b3fe91c706cc062643de43517d77fc63e",
+        "knowledge-base/config-and-namespaces.md": "40aa75a28544f0a92e418f4c61943c836d731c5f76f4fccec9cf949cda8be84e",
+        "knowledge-base/jobs.md": "8cad6a8db36fcc115fa122c09368aea71ac3ba88b68d8a1972c9b057ff85fda7",
         "references/autoscaling.md": "378c65cfaa0824bb1b9abf70d76a2b2b982a5e5450ee5b74644e12d9e6379826",
         "references/configmaps-and-secrets.md": "e82f08bbcfa68f2da1f04480d44b8c9ff35d11c2b3fddec2837c1242737fbb83",
         "references/deployment-template.md": "2ab132005392e9f3127338b20da500fb63bccb6aeb6aa059ea1006a75698ab49",
         "references/kubectl-debugging.md": "044483bfb543d52d8faedc3fd8fbb57730d0058b3e265bd054b96bfa229a08a7",
         "references/networking.md": "1abcafb696c051e4f239c55c7e8ef8222f80934add7ed0dc277b59231c0410e0",
-        "references/object-checks.md": "5693ec9f3d55c6a8274eeedecf299274ba7e92886a63ff1b9532345cf83f4414",
         "references/rbac.md": "702dded1634966b65a4382e5e7742456de2124356e33b7127787518c3555332b"
       }
     },
@@ -1143,11 +1145,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-config-validation/SKILL.md"
       ],
-      "sha256": "3f0bd03009fc563967be9fa5466d863885dd599275e6c016bc49de04d1c96809",
+      "sha256": "5d92de6543c1acd1f7694a2b5e648d429086b3b803e6882cc674899ec710aef2",
       "base_sha256": "08ba871a685d55e14e0866de27eb98a37ebf91dc2d0d06976c4acb4e99f76550",
       "files": {
-        "SKILL.md": "3f0bd03009fc563967be9fa5466d863885dd599275e6c016bc49de04d1c96809",
-        "knowledge-base/local-rules.md": "d6527d06e3ef0e4bbe1c4ea6e5a9adda8b9e03d5ab7958ffc9bedd3df9be8962"
+        "SKILL.md": "5d92de6543c1acd1f7694a2b5e648d429086b3b803e6882cc674899ec710aef2",
+        "knowledge-base/change-scope.md": "effdfb99f80152f51aaa86ceacf820435f68fc66110d219d8cae74dd84261353"
       }
     },
     {
@@ -1157,11 +1159,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-interface-health/SKILL.md"
       ],
-      "sha256": "db1f74c49a4a133213625136be169827f07ea31065c0737f1b8c3efed1dac51b",
+      "sha256": "4e106447b9057c51ce229f10340b22af1ceb71a101f581985cbf3741bca631ce",
       "base_sha256": "612cd44e1b80e10dd56f9a2296348cb48882fe24e2435654dae3b6447555e0a3",
       "files": {
-        "SKILL.md": "db1f74c49a4a133213625136be169827f07ea31065c0737f1b8c3efed1dac51b",
-        "knowledge-base/local-rules.md": "41f22b7515a7e0863b7f526be015c106275ddae4cb86b32e8ee7c4eb6046f37a"
+        "SKILL.md": "4e106447b9057c51ce229f10340b22af1ceb71a101f581985cbf3741bca631ce",
+        "knowledge-base/counter-rates.md": "8d517b39e1aa0343ff0269b6acd1d486afbec466d7727bab948fe7e937e1ae3d"
       }
     },
     {
@@ -1171,11 +1173,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/terraform-patterns/SKILL.md"
       ],
-      "sha256": "a22cbe5556b0bb4f4f981515ae0dcd5fbf0a4cf551e9e74b490dff9e01e401a7",
+      "sha256": "b035ee5bfa6fde752b50cca487a21103f75462a63659d0d65e6fe67e34cbb8e8",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "a22cbe5556b0bb4f4f981515ae0dcd5fbf0a4cf551e9e74b490dff9e01e401a7",
-        "knowledge-base/local-rules.md": "f385fc80b74c51ba946175a3400a2540f2401b14d995951956170dac13baaec2"
+        "SKILL.md": "b035ee5bfa6fde752b50cca487a21103f75462a63659d0d65e6fe67e34cbb8e8",
+        "knowledge-base/plan-review.md": "8e9ac5805453b861806338c4cc1341375f275a0e9e87b32ce8e673859d68eadc"
       }
     },
     {
