@@ -15,17 +15,17 @@
     "multimedia",
     "security"
   ],
-  "files": 224,
+  "files": 225,
   "status_counts": {
     "upstream": 27,
-    "extended": 48,
-    "patched": 8,
+    "extended": 49,
+    "patched": 7,
     "custom": 3,
     "composed": 7
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 175917,
+  "guide_tokens": 177542,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -1162,12 +1162,13 @@
     {
       "skill": "design/frontend-design-direction",
       "path": "design/skills/frontend-design-direction/SKILL.md",
-      "status": "patched",
-      "registry_status": "adapted",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
-        "affaan-m/ECC/skills/frontend-design-direction/SKILL.md"
+        "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
+        "affaan-m/ECC/skills/frontend-design-direction/scripts/check-evidence.js"
       ],
       "licenses": [
         "MIT"
@@ -1175,25 +1176,27 @@
       "invocation": "auto",
       "description_chars": 248,
       "primary_diff": {
-        "added": 9,
-        "removed": 165,
+        "added": 1,
+        "removed": 3,
         "old_bytes": 8820,
-        "new_bytes": 1679
+        "new_bytes": 8793
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
-          "added": 9,
-          "removed": 165,
+          "added": 1,
+          "removed": 3,
           "old_bytes": 8820,
-          "new_bytes": 1679
+          "new_bytes": 8793
         }
       },
       "dependencies": [],
-      "scripts": [],
-      "sync": "review",
+      "scripts": [
+        "scripts/check-evidence.js"
+      ],
+      "sync": "patch",
       "description_tokens": 50,
-      "guide_tokens": 343
+      "guide_tokens": 1968
     },
     {
       "skill": "design/motion-design",

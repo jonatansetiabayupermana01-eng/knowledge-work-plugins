@@ -360,15 +360,16 @@
     },
     {
       "skill": "design/frontend-design-direction",
-      "status": "adapted",
+      "status": "extended",
       "path": "design/skills/frontend-design-direction/SKILL.md",
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/frontend-design-direction/SKILL.md"
       ],
-      "sha256": "61c8c45b5a38e06c64ec2737774137c5a07cc9728631e8810dbaa7f2679d7d8a",
+      "sha256": "dc34645f8f62bb1953d4ca606cd2b286106cba3d0796f47a921def2769dac538",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "61c8c45b5a38e06c64ec2737774137c5a07cc9728631e8810dbaa7f2679d7d8a"
+        "SKILL.md": "dc34645f8f62bb1953d4ca606cd2b286106cba3d0796f47a921def2769dac538",
+        "scripts/check-evidence.js": "f1cefbb0c2e15ea42b82f1b11d063c54cf949acc12b5574046025c62549b6db6"
       }
     },
     {

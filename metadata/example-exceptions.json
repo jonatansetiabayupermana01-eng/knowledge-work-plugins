@@ -1,4 +1,12 @@
 {
+  "design/skills/frontend-design-direction/SKILL.md": {
+    "db1a72a41f9cc6360b4d321696f43ad336221af6cf7bf18891356fc37d244a47": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
+      "parser": "command-template",
+      "reason": "Angle-bracket command parameters require substitution before bash -n. No commands run."
+    }
+  },
   "engineering/skills/api-design/SKILL.md": {
     "90e2f722c06db89314e04a61cab5f617446dfb34f62788ad962c050a977ae83e": {
       "language": "json",
