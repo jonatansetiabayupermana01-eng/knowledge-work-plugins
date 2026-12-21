@@ -5,7 +5,9 @@ description: Compare recorded agent, prompt or skill trials on matched tasks for
 
 # Agent Eval Skill
 
-Local rules for this project are in [knowledge-base/local-rules.md](knowledge-base/local-rules.md). Read them before answering when they apply. Where they differ from the text below, follow them.
+Read [knowledge-base/run-matching.md](knowledge-base/run-matching.md) when comparing recorded runs, or when no runs exist yet.
+
+Read [knowledge-base/scoring.md](knowledge-base/scoring.md) when computing success rates, time or cost per success.
 
 A lightweight CLI tool for comparing coding agents head-to-head on reproducible tasks. Every "which coding agent is best?" comparison runs on vibes — this tool systematizes it.
 

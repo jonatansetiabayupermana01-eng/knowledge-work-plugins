@@ -10,16 +10,19 @@ tests=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(tests)
 
 
+def kb_text(slug):
+    return '\n'.join(p.read_text() for p in sorted((ROOT/'data/skills'/slug/'knowledge-base').glob('*.md')))
+
+
 class LocalRules(unittest.TestCase):
     def test_loss_and_review(self):
-        path=ROOT/'data/skills/pytorch-patterns/knowledge-base/local-rules.md'
-        text=path.read_text()
-        for term in ['loss denominator','1.4','2.0','overrides','finite gradients','logits directly']:
+        text=kb_text('pytorch-patterns')
+        for term in ['loss denominator','1.4','2.0','CORRECTION','finite gradients','logits directly']:
             self.assertIn(term,text)
         batches=[[1,1,1,1],[3]]
         self.assertEqual(sum(map(sum,batches))/sum(map(len,batches)),1.4)
         self.assertEqual(sum(sum(b)/len(b) for b in batches)/len(batches),2.0)
-        extraction=(ROOT/'data/skills/structured-text-extraction/knowledge-base/local-rules.md').read_text()
+        extraction=kb_text('structured-text-extraction')
         for term in ['Review ambiguous records','redacted excerpts']:
             self.assertIn(term,extraction)
 
@@ -35,7 +38,7 @@ class LocalRules(unittest.TestCase):
                 folder=work/'skills'/slug
                 for term in terms:
                     with self.subTest(term=term):
-                        saved={p:p.read_text() for p in [folder/'SKILL.md',folder/'knowledge-base/local-rules.md']}
+                        saved={p:p.read_text() for p in [folder/'SKILL.md',*sorted((folder/'knowledge-base').glob('*.md'))]}
                         for p,text in saved.items():
                             p.write_text(text.replace(term,'removed'))
                         with self.assertRaises(AssertionError):

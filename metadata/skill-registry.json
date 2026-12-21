@@ -202,12 +202,14 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/pytorch-patterns/SKILL.md"
       ],
-      "sha256": "39a766d56d08c986d40541de5fcbe6cce5b44aa4cd4be52574416ecc298db4d4",
+      "sha256": "a74bfedbc1ab7a4ed0ed0589bcbae683b043ce23db853db3ceede0f6d68f77d3",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "39a766d56d08c986d40541de5fcbe6cce5b44aa4cd4be52574416ecc298db4d4",
-        "knowledge-base/cpu-step.md": "d35f6fd8c6ea09cd0e25f2163eb8c1670eeec5bb8f08dd7bcfe2f23a66d3b0f3",
-        "knowledge-base/local-rules.md": "b40b82866c3daec0f197d015c996257d18037dd09c60cf41e98ab8b3cdee6c1e",
+        "SKILL.md": "a74bfedbc1ab7a4ed0ed0589bcbae683b043ce23db853db3ceede0f6d68f77d3",
+        "knowledge-base/batch-contract.md": "c5cfd38fe7b9ee23373d383ef29a2072eafcc0712883bd5b8817508ece498ff0",
+        "knowledge-base/checkpoints-and-speed.md": "81189d905cbc3ea1809a1bb5987ea8a9c5d78b45440e6e550f271d88edc40d30",
+        "knowledge-base/cpu-step.md": "7db6a3be8121ea4a14a44debc4fadca81efa05585ac98432e26ce9fba6397417",
+        "knowledge-base/validation-loss.md": "56308598ccb5c49c18adc8fb80f672b50ff60ce7da29e4031423cc008bd9c612",
         "references/ecc-pytorch-patterns.md": "168c8740f548414a75f576265ddb03329be98ed57f06c5edaf79c7cd4b6a9cf4"
       }
     },
@@ -255,11 +257,12 @@
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/regex-vs-llm-structured-text/SKILL.md"
       ],
       "base_sha256": null,
-      "sha256": "9d7310334976f06894008d31f2861a9b41848c829233a990d61668494e689c33",
+      "sha256": "a8f34f6489ecd0a6102f786cff72c9f188dd957bba04391635d6c296b0d71a64",
       "files": {
-        "SKILL.md": "9d7310334976f06894008d31f2861a9b41848c829233a990d61668494e689c33",
-        "knowledge-base/local-rules.md": "e3dd5d477046ece433c12bfea76a15909e1712296fa1c7ef97d1726967c80346",
-        "knowledge-base/order-parser.md": "4f69e43cbc44aba0bfb3ad7f8cd562c335b7919d388fa98e656881fb6654efe2",
+        "SKILL.md": "a8f34f6489ecd0a6102f786cff72c9f188dd957bba04391635d6c296b0d71a64",
+        "knowledge-base/order-parser.md": "a1be1d0294ab49751a5ae05e00b052e81c0c0327e9a1b5b393126a1ffa1e5c2b",
+        "knowledge-base/record-checks.md": "d968e7dd56c2cce10dbba77ec9af60b588bec638f1ebaef9d797c3dc4945c44b",
+        "knowledge-base/review-and-sharing.md": "a5e385e3791686897b31bf6a155343d92cafdffc037cb7793a2f8fd5d952b9b2",
         "references/ecc-regex-vs-llm-structured-text.md": "5d7d04591ad656ba7b8064b2fa25e83936f8bd077449dac6cc599b4c41ce662a",
         "scripts/extract_orders.py": "11b0bce056ecd6972ef0603671b2804ffe5dedc994ad15c592e69cc175361bf3"
       }
@@ -1011,11 +1014,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-scholar-evaluation/SKILL.md"
       ],
-      "sha256": "f989ecfef59cfe5b65b67bf5ebe7dd7755f2efdc7dab23d01e29e241181a2d11",
+      "sha256": "799e574ba6172cda19ce0a247f948971f849f592386f73d7696f404c38f48626",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "f989ecfef59cfe5b65b67bf5ebe7dd7755f2efdc7dab23d01e29e241181a2d11",
-        "knowledge-base/local-rules.md": "d02755b88d9d1e3d19172d41412de7e0ea02d29c89007a2f94cddd5c5fccc9c5"
+        "SKILL.md": "799e574ba6172cda19ce0a247f948971f849f592386f73d7696f404c38f48626",
+        "knowledge-base/claim-checks.md": "7ce4ed84f2e0e86a7966f18b75e26770d6db03eef7643178b8ecdadf6e312df3"
       }
     },
     {
@@ -1025,11 +1028,11 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-architecture-audit/SKILL.md"
       ],
-      "sha256": "5042a65c57bff87f6b1e47b932ae6bc67f9c5f91a99daf0dcca2939b8443dc43",
+      "sha256": "84b92968fa3baf1d09c596fcd0e270f103216bc8e5f7000aaeb40943c3b8523c",
       "base_sha256": "64f57e232c3533877403703bc95b3c75df9de23f657899a306f13c703009ff57",
       "files": {
-        "SKILL.md": "5042a65c57bff87f6b1e47b932ae6bc67f9c5f91a99daf0dcca2939b8443dc43",
-        "knowledge-base/local-rules.md": "302892e836fb91a250ddedaf4fbe9a957e4d4cbd8bfd880ed98ceb692ba96216"
+        "SKILL.md": "84b92968fa3baf1d09c596fcd0e270f103216bc8e5f7000aaeb40943c3b8523c",
+        "knowledge-base/trace-comparison.md": "e4c9b7ff546b92fc45cc73f4b09a2e35a31f28509154758616a1a4c226cc6dc8"
       }
     },
     {
@@ -1039,11 +1042,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-eval/SKILL.md"
       ],
-      "sha256": "e007fb7aa0683809b32f488b0103511fd7945ef8c0ea0705b66bf5f50c62508c",
+      "sha256": "fb406c13d7738931b33d6205329d86d720413ca0530fcdbdae720f43b3aea495",
       "base_sha256": "57fa683e356b6f5612bc6d7dc101ae39c126e6edf9a48f4ec53afea3e80d7e5d",
       "files": {
-        "SKILL.md": "e007fb7aa0683809b32f488b0103511fd7945ef8c0ea0705b66bf5f50c62508c",
-        "knowledge-base/local-rules.md": "3357ebb31bb08330e42a77cf743a5adea6535f8bf7c6f199070da0f6b54cdb67"
+        "SKILL.md": "fb406c13d7738931b33d6205329d86d720413ca0530fcdbdae720f43b3aea495",
+        "knowledge-base/run-matching.md": "c0c8e4b4dc5dae3dbe03aaa4a11b4d5d08a48a77241cffc5369abe4f5331552a",
+        "knowledge-base/scoring.md": "8febe0baca2ce1ceb354869ae4dac47aa9503b9c61f1e185f95d7c462893a812"
       }
     },
     {
@@ -1053,11 +1057,12 @@
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/eval-harness/SKILL.md"
       ],
-      "sha256": "bb4d8876318a210297a89b62a4ba72bea726a8827eb4af8c9e343be616e565e1",
+      "sha256": "a32be498aba973cd734e01055f4ccba78d321e72285493a6c073a161589016d9",
       "base_sha256": "3a5339a5a80099a5c9d55da9b6c8e05a690f5befc6f78d779c75dd79d818ca07",
       "files": {
-        "SKILL.md": "bb4d8876318a210297a89b62a4ba72bea726a8827eb4af8c9e343be616e565e1",
-        "knowledge-base/local-rules.md": "0ce3cbdb17a414784ddbca8daba1b6beccb7bc9595f5a01cff2e068aba2940c4"
+        "SKILL.md": "a32be498aba973cd734e01055f4ccba78d321e72285493a6c073a161589016d9",
+        "knowledge-base/case-design.md": "4a26d8b4b84f0259c5cca8fe1b6a332be14a3ca11414725bbf2f78e738158a59",
+        "knowledge-base/grading.md": "f376b39dd52518f8f106a4a132ce560d9f23ab33156115c44271ead96f284772"
       }
     },
     {
