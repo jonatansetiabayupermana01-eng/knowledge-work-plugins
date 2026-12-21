@@ -897,16 +897,15 @@
     },
     {
       "skill": "productivity/planning",
-      "status": "extended",
+      "status": "adapted",
       "path": "productivity/skills/planning/SKILL.md",
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agentic-engineering/SKILL.md"
       ],
-      "sha256": "cae7542652fda25b317d3498e9304fe790de82b4b3fd9b04e3782b98a610b7f2",
+      "sha256": "ea0b21f02b5a22d9eabcbbd9028a8b0ba848d5ac2cd321446b98bb6215f16bbe",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "cae7542652fda25b317d3498e9304fe790de82b4b3fd9b04e3782b98a610b7f2",
-        "knowledge-base/assignment-plans.md": "089919cbfdc0dd21f892f9e2d3abee31e9da092f523ac08d788f866f5c83ea12"
+        "SKILL.md": "ea0b21f02b5a22d9eabcbbd9028a8b0ba848d5ac2cd321446b98bb6215f16bbe"
       }
     },
     {

@@ -22,6 +22,7 @@ Existing plugin directories and skill IDs remain intact. The marketplace ID is `
 
 - The 35 `knowledge-base/local-rules.md` copies of the fork's old guides are replaced by entries in the skill-knowledge-base template. Content the upstream skill already covers, and preferences with no failure behind them, are dropped; `contract-first` keeps no entry. Pointer lines now say when to read each file, without "before answering" or local priority. Conflicts with the upstream text are labelled `CORRECTION`. Carried-over entries are marked Needs a case.
 - `kubernetes-patterns` drops `references/object-checks.md`, a fork-local file reached only through its local rules; the uncovered parts are knowledge-base entries now. `cpu-step.md` and `order-parser.md` get their own pointer lines.
+- `planning` returns to the fork's own text and leaves auto-sync. Its ECC source, agentic-engineering, covers agent engineering work, not personal assignments, and shares no lines with the fork version.
 
 ## 1.3 · 2026-12-20
 

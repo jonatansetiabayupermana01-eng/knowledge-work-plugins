@@ -15,17 +15,17 @@
     "multimedia",
     "security"
   ],
-  "files": 225,
+  "files": 224,
   "status_counts": {
     "upstream": 27,
-    "extended": 49,
-    "patched": 7,
+    "extended": 48,
+    "patched": 8,
     "custom": 3,
     "composed": 7
   },
   "description_tokens": 4495,
   "automatic_description_tokens": 4419,
-  "guide_tokens": 176898,
+  "guide_tokens": 175917,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -2753,8 +2753,8 @@
     {
       "skill": "productivity/planning",
       "path": "productivity/skills/planning/SKILL.md",
-      "status": "extended",
-      "registry_status": "extended",
+      "status": "patched",
+      "registry_status": "adapted",
       "comparison_base": "affaan-m/ECC/skills/agentic-engineering/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -2766,34 +2766,25 @@
       "invocation": "auto",
       "description_chars": 294,
       "primary_diff": {
-        "added": 4,
-        "removed": 4,
+        "added": 10,
+        "removed": 135,
         "old_bytes": 5527,
-        "new_bytes": 5780
+        "new_bytes": 1635
       },
       "changes": {
         "SKILL.md": {
           "against": "affaan-m/ECC/skills/agentic-engineering/SKILL.md",
-          "added": 4,
-          "removed": 4,
+          "added": 10,
+          "removed": 135,
           "old_bytes": 5527,
-          "new_bytes": 5780
-        },
-        "knowledge-base/assignment-plans.md": {
-          "against": null,
-          "added": 41,
-          "removed": 0,
-          "old_bytes": 0,
-          "new_bytes": 1597
+          "new_bytes": 1635
         }
       },
-      "dependencies": [
-        "knowledge-base/assignment-plans.md"
-      ],
+      "dependencies": [],
       "scripts": [],
-      "sync": "patch",
+      "sync": "review",
       "description_tokens": 58,
-      "guide_tokens": 1325
+      "guide_tokens": 344
     },
     {
       "skill": "productivity/start",

@@ -47,7 +47,7 @@ class InstalledGuides(unittest.TestCase):
                     for relative, original in rule['managed'].items():
                         if relative != 'SKILL.md':
                             self.assertEqual(hashlib.sha256((folder/relative).read_bytes()).hexdigest(),lock['files'][original])
-        self.assertTrue({'scholar-evaluation','skill-stocktake','planning','decision-interview',
+        self.assertTrue({'scholar-evaluation','skill-stocktake','decision-interview',
                          'handoff','teach','to-questionnaire'} <= seen)
 
     def test_fork_invocation(self):

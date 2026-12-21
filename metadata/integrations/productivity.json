@@ -17,12 +17,6 @@
       "SKILL.md": "anthropics/knowledge-work-plugins/productivity/skills/memory-management/SKILL.md"
     }
   },
-  "productivity/planning": {
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/agentic-engineering/SKILL.md"
-    },
-    "mode": "patch"
-  },
   "productivity/start": {
     "mode": "copy",
     "managed": {
