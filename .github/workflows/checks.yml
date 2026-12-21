@@ -1,0 +1,52 @@
+name: Repository checks
+
+# Runs every repository check (scripts/check.sh) on each pull request and on
+# pushes to main, with the same dependencies as the monthly upstream sync.
+# Until this existed, pull requests ran only the plugin scan, so a broken
+# data test surfaced at the next monthly sync at the earliest.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install check dependencies
+        run: |
+          python3 -m pip install --quiet pyyaml numpy pandas scikit-learn matplotlib seaborn \
+            pymupdf pillow plotly 'jsonschema>=4.18' joblib
+          npm install --silent --prefix "$RUNNER_TEMP/node" @babel/parser
+          echo "NODE_PATH=$RUNNER_TEMP/node/node_modules" >> "$GITHUB_ENV"
+
+      - name: Run checks
+        run: bash scripts/check.sh
+
+      - name: Audit is up to date
+        run: |
+          if ! git diff --quiet -- metadata/skill-audit.json; then
+            echo "metadata/skill-audit.json is stale. Run scripts/audit.py --write and commit it."
+            git diff --stat -- metadata/skill-audit.json
+            exit 1
+          fi

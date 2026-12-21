@@ -1,4 +1,12 @@
 {
+  "design/skills/frontend-design-direction/SKILL.md": {
+    "db1a72a41f9cc6360b4d321696f43ad336221af6cf7bf18891356fc37d244a47": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
+      "parser": "command-template",
+      "reason": "Angle-bracket command parameters require substitution before bash -n. No commands run."
+    }
+  },
   "engineering/skills/api-design/SKILL.md": {
     "90e2f722c06db89314e04a61cab5f617446dfb34f62788ad962c050a977ae83e": {
       "language": "json",
@@ -165,6 +173,142 @@
       "source": "affaan-m/ECC/skills/terraform-patterns/SKILL.md",
       "parser": "terraform",
       "reason": "This is a general Terraform example outside the single module-rename fixture. Parse as HCL."
+    }
+  },
+  "multimedia/skills/remotion-video-creation/rules/assets.md": {
+    "e7ac04d04a791f2a3c93d306aaa1939283618c15acc45f0ceb096d736a645a45": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/assets.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    }
+  },
+  "multimedia/skills/remotion-video-creation/rules/audio.md": {
+    "e8db7881b13b67b4afa062b2eed6cc8e1b659cd4e8d6a611837d8005587218f7": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/audio.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    },
+    "81a0d89a0c001edb0608ccfe78f50b42773f1c11655f6e1de95eeb96bc3d4964": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/audio.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    },
+    "834221a360f933d5fb4de71678c685940220477dbeb680546f5e65f0490dc54c": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/audio.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    },
+    "5c2f10552d7a1498f2ee7a4f01d8b3c85a0ad2e6c7524851a5639f36002aee06": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/audio.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    },
+    "1874773550ef8b64b0b4c5a634df92e7c6b8b6e959165127d83645181dabf4e2": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/audio.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    },
+    "f914fa567621574fe75c032c9e47ea7fcf138ec2914871960d498e360a48764c": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/audio.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    }
+  },
+  "multimedia/skills/remotion-video-creation/rules/gifs.md": {
+    "9bb7c98d8086b3ebf96451fed389dce8dc42f1cff1295bed3f977ef37ddba345": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/gifs.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    },
+    "37e4f2e018ea19c2f8bcd29662b233ffaa5a412043ce43baa705e7f38308495c": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/gifs.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    },
+    "448f8d8b3923033718061dbe71d078fcb036a52cab12738dc40ab2b11ed7f570": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/gifs.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    }
+  },
+  "multimedia/skills/remotion-video-creation/rules/images.md": {
+    "ca534536a68f5fcabd87a7801370dd103062c053d4f401aa61e6f51f809a3dbd": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/images.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    }
+  },
+  "multimedia/skills/remotion-video-creation/rules/lottie.md": {
+    "11ea48123bde5cf03bff829e2c86ed8a213cb2fd09038bc6265d03c56b0d7a4d": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/lottie.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    }
+  },
+  "multimedia/skills/remotion-video-creation/rules/measuring-text.md": {
+    "0f9d6f95cafe3ef9010c2e2ac5225ba99830352dace7f21646295444bd562413": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/measuring-text.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    },
+    "b57d60ddf0711af8b96562beb0d0f4412d5f15d661b70d665c2b07ea201c9176": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/measuring-text.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    }
+  },
+  "multimedia/skills/remotion-video-creation/rules/sequencing.md": {
+    "be82ffc09eaeb38b912b7fd13673f2f38ba7a8d1e0a87eea122fccee20bff5c6": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/sequencing.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    }
+  },
+  "multimedia/skills/remotion-video-creation/rules/videos.md": {
+    "e2e0484e6850695a6683ddcdb3c1cf561ab7b3d1314a7e708107757610d6bc2f": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    },
+    "21dbf84aa259154fa100dcb024ece277a3e164c9c06b728dc027a5fbfbec5042": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    },
+    "1c663d69a88798fbf4dcc19d388435d5cef1306718733050414ab551a83ccea9": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md",
+      "parser": "component-return",
+      "reason": "The return statement belongs to a component body. Parse with a local return context."
+    },
+    "f3e6c52eefe74a105b7c2f242cdf9c60df5bda7331ba3641f77b3a690c38debf": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
+    },
+    "4cbdb616dca574c2bc28ab335349c6d4e6ce88db1beba855afffe7e4c1db5ad2": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md",
+      "parser": "jsx-siblings",
+      "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
     }
   }
 }

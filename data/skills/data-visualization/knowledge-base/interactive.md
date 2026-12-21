@@ -1,6 +1,6 @@
 # Interactive HTML
 
-Run [setup](setup.md) and [shared styles](time-series.md#shared-series-and-time-axis) first. For trends, compute `series` from the [line example](time-series.md#line-chart-time-series). Scatter plots require `category`, `metric_a` and `metric_b`.
+Run [setup](setup.md) and [shared styles](time-series.md#shared-series-and-time-axis) first. For trends, compute `series` from the [line example](line-charts.md#line-chart-time-series). Scatter plots require `category`, `metric_a` and `metric_b`.
 
 ### Interactive Charts with Plotly
 

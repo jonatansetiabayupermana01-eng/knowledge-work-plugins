@@ -1,0 +1,14 @@
+diff --git a/design/skills/frontend-design-direction/SKILL.md b/design/skills/frontend-design-direction/SKILL.md
+index 6139c73ec7de85b33d62f121cb263f95dfd69f8c..398d802f3081b15881502707445c0f86214d0f62 100644
+--- a/design/skills/frontend-design-direction/SKILL.md
++++ b/design/skills/frontend-design-direction/SKILL.md
+@@ -1,8 +1,6 @@
+ ---
+ name: frontend-design-direction
+-description: Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, components, landing pages, visual tools, or any web UI that needs stronger product-specific design judgment.
+-metadata:
+-  origin: community
++description: Choose a visual direction for a web page, application, or dashboard before implementation or redesign. Use for "propose a visual direction for our dashboard" or a shortlist of layout choices. Leave an audit of an existing screen to design critique.
+ ---
+ 
+ # Frontend Design Direction

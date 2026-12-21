@@ -37,6 +37,13 @@
       "tests/extract-live-url.test.mjs": "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/tests/extract-live-url.test.mjs"
     }
   },
+  "design/frontend-design-direction": {
+    "mode": "patch",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
+      "scripts/check-evidence.js": "affaan-m/ECC/skills/frontend-design-direction/scripts/check-evidence.js"
+    }
+  },
   "design/research-synthesis": {
     "mode": "copy",
     "managed": {

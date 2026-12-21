@@ -1,5 +1,5 @@
 diff --git a/data/skills/data-visualization/SKILL.md b/data/skills/data-visualization/SKILL.md
-index 409cce60f59b463a8386c83cde03dc7e70be93f3..0e822a5e38405e53a379447412b9719cf86045d0 100644
+index 409cce60f59b463a8386c83cde03dc7e70be93f3..17c2920327d97e05f56e138fd9eeb8d95904e655 100644
 --- a/data/skills/data-visualization/SKILL.md
 +++ b/data/skills/data-visualization/SKILL.md
 @@ -1,12 +1,12 @@
@@ -312,8 +312,8 @@ index 409cce60f59b463a8386c83cde03dc7e70be93f3..0e822a5e38405e53a379447412b9719c
 +## Python Visualization Code Patterns
  
 -### Accessibility Checklist
-+1. Run [setup and number formatting](knowledge-base/setup.md) first. Set the unit, currency and separators consistently across charts, tables and hovers.
-+2. Choose [lines and small multiples](knowledge-base/time-series.md), [bars, histograms and heatmaps](knowledge-base/static.md) or [interactive Plotly charts](knowledge-base/interactive.md).
++1. Run [setup](knowledge-base/setup.md) and [number formatting](knowledge-base/number-format.md) first. Set the unit, currency and separators consistently across charts, tables and hovers.
++2. For trends, build the [period grid](knowledge-base/time-series.md), then choose [lines and small multiples](knowledge-base/line-charts.md). Otherwise choose [bars, histograms and heatmaps](knowledge-base/static.md) or [interactive Plotly charts](knowledge-base/interactive.md).
 +3. Keep styles stable across filters. Set cadence from the source. Only fill absent combinations with zero when complete event coverage confirms it. Explicit nulls remain gaps.
  
 -Before sharing a visualization:
