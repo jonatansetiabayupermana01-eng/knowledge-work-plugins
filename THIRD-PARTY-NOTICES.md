@@ -95,6 +95,9 @@ These plugins are listed in the marketplace and installed from their own reposit
 - `financial-advisors`: [anthropics/claude-for-financial-advisors](https://github.com/anthropics/claude-for-financial-advisors/tree/0ceaf1ff51be94415f5e0a8ccae81b5eb20e55b7), Apache-2.0. Listed under this name because `claude-` names are reserved outside Anthropic's own marketplace.
 - `impeccable`: [pbakaus/impeccable](https://github.com/pbakaus/impeccable/tree/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/plugin), Apache-2.0. Its NOTICE.md credits ehmo's platform-design-skills (MIT) and fonts and consent rules used by its browser extension.
 - `taste-skill`: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb), MIT, copyright 2026 Leonxlnx. Example photos carry their own licenses, listed in the repository's credits files.
+- `cli-anything`: [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/cli-anything-plugin), Apache-2.0. The plugin writes and installs code for each application it wraps.
+- `pyramid-principle`: [tyroneross/pyramid-principle](https://github.com/tyroneross/pyramid-principle/tree/313a4db5013bc5263c6a6f8b734ce7ec93858d8a), Apache-2.0, by Tyrone Ross.
+- `logo-design`: [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill/tree/9e92d677c1c4b971c13f492d62d81a3de7d27442), MIT, copyright 2026 kaankiziltug. Its TRADEMARKS.md states that the 1,432 reference logos in the library are their owners' trademarks and are not covered by the MIT license.
 
 Entries below with a subfolder path install only that folder, so the repository's LICENSE and NOTICE files are not part of the installed copy. Their license and copyright are recorded here, with a link to the full text at the pinned commit.
 

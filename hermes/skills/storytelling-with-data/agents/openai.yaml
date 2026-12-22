@@ -1,0 +1,14 @@
+interface:
+  display_name: Storytelling with Data
+  short_description: An independent companion to Anthropic’s Data skills
+  default_prompt: Use $storytelling-with-data to turn this analysis into one decision-ready
+    chart with a clear takeaway and its strongest caveat.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
