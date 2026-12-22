@@ -1,7 +1,9 @@
 """The knowledge-base hook in each plugin, and the knowledge-base layout it reads."""
 import json
+import os
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -26,11 +28,12 @@ class KnowledgeBaseHook(unittest.TestCase):
             self.assertEqual(check_kb.check_budget(kb), [], kb)
 
     def test_each_plugin_ships_the_hook(self):
-        script = (KB / 'inject_rules.py').read_bytes()
+        scripts = {name: (KB / name).read_bytes() for name in ('inject_rules.py', 'kb_trust.py')}
         for plugin in PLUGINS:
             with self.subTest(plugin=plugin):
                 hooks = ROOT / plugin / 'hooks'
-                self.assertEqual((hooks / 'inject_rules.py').read_bytes(), script)
+                for name, script in scripts.items():
+                    self.assertEqual((hooks / name).read_bytes(), script, name)
                 config = json.loads((hooks / 'hooks.json').read_text())
                 commands = [h['command'] for event in ('PreToolUse', 'UserPromptExpansion')
                             for group in config['hooks'][event] for h in group['hooks']]
@@ -40,13 +43,17 @@ class KnowledgeBaseHook(unittest.TestCase):
                     self.assertIn('${CLAUDE_PLUGIN_ROOT}/hooks/inject_rules.py', command)
                 self.assertEqual(config['hooks']['PreToolUse'][0]['matcher'], 'Skill')
 
-    def run_hook(self, plugin, skill):
+    def run_hook(self, plugin, skill, trust_file=None):
         event = {'hook_event_name': 'PreToolUse', 'tool_name': 'Skill',
                  'tool_input': {'skill': f'{plugin}:{skill}'}}
+        # An empty HOME, so a trust file on the machine running the tests cannot change them.
+        env = {'PATH': os.environ.get('PATH', ''), 'HOME': tempfile.mkdtemp()}
+        if trust_file:
+            env['KB_TRUST_FILE'] = str(trust_file)
         out = subprocess.run(
             [sys.executable, '-I', '-B', str(ROOT / plugin / 'hooks/inject_rules.py'),
              '--skills-root', str(ROOT / plugin / 'skills'), '--plugin-name', plugin],
-            input=json.dumps(event), capture_output=True, text=True, check=True).stdout
+            input=json.dumps(event), capture_output=True, text=True, check=True, env=env).stdout
         return json.loads(out)['hookSpecificOutput']['additionalContext'] if out else None
 
     def test_rules_reach_the_model(self):
@@ -57,6 +64,14 @@ class KnowledgeBaseHook(unittest.TestCase):
 
     def test_silent_for_skill_without_knowledge_base(self):
         self.assertIsNone(self.run_hook('data', 'sql-queries'))
+
+    def test_trust_check_withholds_rules_when_it_fails(self):
+        # data/ ships no kb-manifest.json yet, so a configured trust file must fail closed.
+        trust = Path(tempfile.mkdtemp()) / 'trust.json'
+        trust.write_text(json.dumps({'sources': {}}))
+        text = self.run_hook('data', 'pytorch-patterns', trust)
+        self.assertIn('were NOT loaded', text)
+        self.assertNotIn('replaces upstream line', text)
 
 
 if __name__ == '__main__':
