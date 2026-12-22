@@ -252,7 +252,11 @@
       "sha256": "73a052d19cdd5a8e6633297e56a6e54f8c6d217f5d12b203869da73bf6a13f00",
       "base_sha256": "73a052d19cdd5a8e6633297e56a6e54f8c6d217f5d12b203869da73bf6a13f00",
       "files": {
-        "SKILL.md": "73a052d19cdd5a8e6633297e56a6e54f8c6d217f5d12b203869da73bf6a13f00"
+        "SKILL.md": "73a052d19cdd5a8e6633297e56a6e54f8c6d217f5d12b203869da73bf6a13f00",
+        "knowledge-base/my-reference/assumptions-and-test-choice.md": "e75bdde8b29309fe0ad2582cb290c5a7285899ef0407bd0a04d1ac248d6e83b1",
+        "knowledge-base/my-reference/effect-sizes-and-reporting.md": "7ee83c8fab8dc6c3f90b56fd06079391e0cbc9c3e8aec1f1add5a549233e786b",
+        "knowledge-base/my-reference/experimental-design.md": "395f84a3dffa9cd0ce69fccc34bd6570b559ca1444a21b3853086fe5fee42b2c",
+        "knowledge-base/my-reference/power-and-sample-size.md": "2b1300eafa0f62b39529b93ee6c9ee731cc4e8a491b529d1acfaf393d349ae74"
       }
     },
     {
