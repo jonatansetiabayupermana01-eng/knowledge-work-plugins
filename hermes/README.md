@@ -22,7 +22,6 @@ Written for these bots and copied from them on 2026-12-23. Paths under `/opt/dat
 |---|---|---|
 | [edit-from-original](skills/edit-from-original/) | all | Copy the user's original file and edit the copy. |
 | [storytelling-with-data](skills/storytelling-with-data/) | data-scientist | Companion to the Data skills for audience-facing charts. The export check needs a Python with PIL and PyMuPDF. |
-| [taste-minimalist](skills/taste-minimalist/) | visual-designer | Minimalist visual rules. |
 | [riset-terarah](skills/riset-terarah/) | researcher | Focused research with a step budget and one notes file. |
 | [docling-chapter-notes](skills/docling-chapter-notes/) | researcher | Notes from Docling output. |
 | [design-hermes-bot](skills/design-hermes-bot/) | bot-creator | Building a new Hermes bot, with a safety audit. |

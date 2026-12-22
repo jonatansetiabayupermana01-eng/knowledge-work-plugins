@@ -108,4 +108,4 @@ Maintenance patches 03-17 are not applied. Patch 18 is dropped: the verification
 
 ## Known red check
 
-The `scan` check is not required. It fails on entries the policy scanner cannot assess: `mintlify` and `financial-advisors` (the scanner's token request returns HTTP 401), `security-guidance` (too large), `impeccable` (one oversized JSON file) and `taste-skill` (an mp4 file). These failures come from the scanner or the upstream plugins, not from files in this repository.
+The `scan` check is not required. It fails on entries the policy scanner cannot assess: `mintlify`, `financial-advisors`, `cli-anything`, `pyramid-principle` and `logo-design` (the scanner's token request returns HTTP 401), `security-guidance` (too large), `impeccable` (one oversized JSON file) and `taste-skill` (an mp4 file). These failures come from the scanner or the upstream plugins, not from files in this repository.
