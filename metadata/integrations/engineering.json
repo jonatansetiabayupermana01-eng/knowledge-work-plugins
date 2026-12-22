@@ -67,12 +67,6 @@
       "SKILL.md": "mattpocock/skills/skills/engineering/implement/SKILL.md"
     }
   },
-  "engineering/implement-spec": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
-    }
-  },
   "engineering/incident-response": {
     "mode": "copy",
     "managed": {

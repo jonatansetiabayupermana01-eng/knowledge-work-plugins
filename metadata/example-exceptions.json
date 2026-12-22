@@ -325,34 +325,6 @@
       "reason": "Compose YAML, prose, a script and a crontab line in one bash block. No commands run."
     }
   },
-  "security/skills/django-security/SKILL.md": {
-    "91c7920ddaaee5172ec16af259e9929fd90c35ce435d5187d11dafe6fa079aae": {
-      "language": "python",
-      "source": "affaan-m/ECC/skills/django-security/SKILL.md",
-      "parser": "locked-fragment",
-      "reason": "Python settings followed by a Django template and JavaScript in one python block. No commands run."
-    },
-    "83a1f339f719c8c3aaed615795b18d78855e9ccd24bc8e547ecd54e9a7e62f3c": {
-      "language": "python",
-      "source": "affaan-m/ECC/skills/django-security/SKILL.md",
-      "parser": "locked-fragment",
-      "reason": "Python settings followed by .env lines in one python block. No commands run."
-    }
-  },
-  "security/skills/laravel-security/SKILL.md": {
-    "06eb9cf71bbe5a55d6cddaa00f65ba1be9d446ebfc9e94567a6d63a0a39602a5": {
-      "language": "bash",
-      "source": "affaan-m/ECC/skills/laravel-security/SKILL.md",
-      "parser": "locked-fragment",
-      "reason": ".env lines followed by PHP in one bash block. No commands run."
-    },
-    "2a79185e8d8ded945bb1c4a166589cd783c1602f66596b753c05ba804f329adb": {
-      "language": "bash",
-      "source": "affaan-m/ECC/skills/laravel-security/SKILL.md",
-      "parser": "locked-fragment",
-      "reason": ".env lines followed by PHP in one bash block. No commands run."
-    }
-  },
   "design/skills/motion-advanced/SKILL.md": {
     "919d547f58ae7e8dfbbbec0d31b2c3d645016940a2149a6692e1b782a2bf0133": {
       "language": "tsx",

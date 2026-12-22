@@ -416,9 +416,7 @@
       "affaan-m/ECC/skills/codebase-onboarding/SKILL.md"
     ],
     "engineering/implement": [
-      "mattpocock/skills/skills/engineering/implement/SKILL.md"
-    ],
-    "engineering/implement-spec": [
+      "mattpocock/skills/skills/engineering/implement/SKILL.md",
       "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
     ],
     "engineering/incident-response": [
@@ -532,24 +530,14 @@
       "anthropics/knowledge-work-plugins/productivity/skills/update/SKILL.md"
     ],
     "academic-research/scientific-thinking-literature-review": [
-      "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md"
-    ],
-    "academic-research/scientific-db-openalex-database": [
-      "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md"
-    ],
-    "academic-research/scientific-db-pubmed-database": [
-      "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md"
-    ],
-    "academic-research/scientific-db-uspto-database": [
+      "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
+      "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md",
+      "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md",
       "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md"
     ],
-    "academic-research/research": [
-      "mattpocock/skills/skills/engineering/research/SKILL.md"
-    ],
     "academic-research/deep-research": [
-      "affaan-m/ECC/skills/deep-research/SKILL.md"
-    ],
-    "academic-research/research-ops": [
+      "affaan-m/ECC/skills/deep-research/SKILL.md",
+      "mattpocock/skills/skills/engineering/research/SKILL.md",
       "affaan-m/ECC/skills/research-ops/SKILL.md"
     ],
     "academic-research/scholar-evaluation": [
@@ -571,9 +559,7 @@
       "affaan-m/ECC/skills/docker-patterns/SKILL.md"
     ],
     "infrastructure/homelab-network-setup": [
-      "affaan-m/ECC/skills/homelab-network-setup/SKILL.md"
-    ],
-    "infrastructure/homelab-network-readiness": [
+      "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
       "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md"
     ],
     "infrastructure/homelab-pihole-dns": [
@@ -659,15 +645,9 @@
     ],
     "security/security-review": [
       "affaan-m/ECC/skills/security-review/SKILL.md",
-      "affaan-m/ECC/skills/security-review/cloud-infrastructure-security.md"
-    ],
-    "security/django-security": [
-      "affaan-m/ECC/skills/django-security/SKILL.md"
-    ],
-    "security/laravel-security": [
-      "affaan-m/ECC/skills/laravel-security/SKILL.md"
-    ],
-    "security/springboot-security": [
+      "affaan-m/ECC/skills/security-review/cloud-infrastructure-security.md",
+      "affaan-m/ECC/skills/django-security/SKILL.md",
+      "affaan-m/ECC/skills/laravel-security/SKILL.md",
       "affaan-m/ECC/skills/springboot-security/SKILL.md"
     ],
     "design/extract-design-md": [

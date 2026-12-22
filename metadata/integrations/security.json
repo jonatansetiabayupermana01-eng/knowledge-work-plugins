@@ -5,18 +5,6 @@
       "SKILL.md": "affaan-m/ECC/skills/agent-security-hardening/SKILL.md"
     }
   },
-  "security/django-security": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/django-security/SKILL.md"
-    }
-  },
-  "security/laravel-security": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/laravel-security/SKILL.md"
-    }
-  },
   "security/mcp-dependency-review": {
     "mode": "patch",
     "managed": {
@@ -28,12 +16,6 @@
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/security-review/SKILL.md",
       "cloud-infrastructure-security.md": "affaan-m/ECC/skills/security-review/cloud-infrastructure-security.md"
-    }
-  },
-  "security/springboot-security": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/springboot-security/SKILL.md"
     }
   }
 }

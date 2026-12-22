@@ -11,12 +11,6 @@
       "SKILL.md": "affaan-m/ECC/skills/docker-patterns/SKILL.md"
     }
   },
-  "infrastructure/homelab-network-readiness": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md"
-    }
-  },
   "infrastructure/homelab-network-setup": {
     "mode": "copy",
     "managed": {

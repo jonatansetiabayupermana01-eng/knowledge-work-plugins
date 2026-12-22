@@ -20,7 +20,6 @@ claude plugin install infrastructure@work-plugins
 | [deployment-patterns](skills/deployment-patterns/SKILL.md) | Design a deployment strategy, CI/CD promotion flow or recovery plan for a service release. |
 | [docker-patterns](skills/docker-patterns/SKILL.md) | Design or review Dockerfiles and Compose services, or diagnose local container networking, startup and storage issues. |
 | [homelab-network-setup](skills/homelab-network-setup/SKILL.md) | Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes. |
-| [homelab-network-readiness](skills/homelab-network-readiness/SKILL.md) | Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. |
 | [homelab-pihole-dns](skills/homelab-pihole-dns/SKILL.md) | Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home network. |
 | [homelab-vlan-segmentation](skills/homelab-vlan-segmentation/SKILL.md) | Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including switch trunk config, firewall rules, and wireless SSID mapping. |
 | [homelab-wireguard-vpn](skills/homelab-wireguard-vpn/SKILL.md) | WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network from mobile and laptop clients. |
