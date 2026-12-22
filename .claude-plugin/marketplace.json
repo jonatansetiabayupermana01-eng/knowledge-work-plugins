@@ -1526,6 +1526,30 @@
         "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
       },
       "homepage": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "name": "skillspector",
+      "displayName": "SkillSpector",
+      "description": "Review an agent skill before installing it: static risk scan with the SkillSpector CLI plus a source review, ending in APPROVE, CAUTION or REJECT. Third-party plugin by NVIDIA (Apache-2.0).",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/NVIDIA/SkillSpector.git",
+        "sha": "c41a67a6e4a1832d0af964e4880f3f930863f602"
+      },
+      "homepage": "https://github.com/NVIDIA/SkillSpector"
+    },
+    {
+      "name": "skillevaluator",
+      "displayName": "SkillEvaluator",
+      "description": "Validate, score and benchmark agent skills with the SkillEvaluator CLI: static and security checks, overlap search, and live runs with and without the skill. Third-party plugin by NVIDIA (Apache-2.0).",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/NVIDIA/SkillEvaluator.git",
+        "sha": "54511aaf6cc45d29ba01c19478c536e8de55355c"
+      },
+      "homepage": "https://github.com/NVIDIA/SkillEvaluator"
     }
   ]
 }
