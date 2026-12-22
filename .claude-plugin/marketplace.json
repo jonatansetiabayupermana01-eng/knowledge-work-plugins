@@ -517,7 +517,7 @@
         "url": "https://github.com/carta/plugins.git",
         "path": "plugins/carta-cap-table",
         "ref": "main",
-        "sha": "dc79d7f43879cfd412244ea9bb70c5748c5b8f42"
+        "sha": "5e8a948157f5f8d25ea913e122e957d6ef67e8c5"
       },
       "homepage": "https://carta.com"
     },
