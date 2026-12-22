@@ -1526,6 +1526,160 @@
         "sha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
       },
       "homepage": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "name": "skillspector",
+      "displayName": "SkillSpector",
+      "description": "Review an agent skill before installing it: static risk scan with the SkillSpector CLI plus a source review, ending in APPROVE, CAUTION or REJECT. Third-party plugin by NVIDIA (Apache-2.0).",
+      "category": "security",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/NVIDIA/SkillSpector.git",
+        "path": "skills/skill-inspector",
+        "ref": "main",
+        "sha": "507556b02a3025923859f9e6bc3b539d46ef8c4e"
+      },
+      "homepage": "https://github.com/NVIDIA/SkillSpector"
+    },
+    {
+      "name": "skillevaluator",
+      "displayName": "SkillEvaluator",
+      "description": "Validate, score and benchmark agent skills with the SkillEvaluator CLI: static and security checks, overlap search, and live runs with and without the skill. Third-party plugin by NVIDIA (Apache-2.0).",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/NVIDIA/SkillEvaluator.git",
+        "path": "skills/skillevaluator",
+        "ref": "main",
+        "sha": "29deb79c358789b415f474922db81139fb5b1f3e"
+      },
+      "homepage": "https://github.com/NVIDIA/SkillEvaluator"
+    },
+    {
+      "name": "cloudflare-security-audit",
+      "displayName": "Cloudflare Security Audit",
+      "description": "Find vulnerabilities across a real trust boundary: review one diff or pull request, or run a full multi-agent audit with verified findings and a report. Third-party plugin by Cloudflare (MIT).",
+      "category": "security",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cloudflare/security-audit-skill.git",
+        "path": "skills/security-audit",
+        "ref": "main",
+        "sha": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f"
+      },
+      "homepage": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "name": "kdense-statsmodels",
+      "displayName": "K-Dense statsmodels",
+      "description": "Statistical models in Python with statsmodels: OLS, GLM, mixed models, ARIMA/SARIMAX and diagnostics. Third-party skill by K-Dense (MIT).",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills/statsmodels",
+        "ref": "main",
+        "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+      },
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/statsmodels"
+    },
+    {
+      "name": "kdense-shap",
+      "displayName": "K-Dense shap",
+      "description": "Explain machine-learning predictions with SHAP: explainers, maskers, plots and audits. Third-party skill by K-Dense (MIT).",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills/shap",
+        "ref": "main",
+        "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+      },
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/shap"
+    },
+    {
+      "name": "kdense-polars",
+      "displayName": "K-Dense polars",
+      "description": "Fast DataFrames in Python with Polars: expressions, lazy queries and pandas migration. Third-party skill by K-Dense (MIT).",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills/polars",
+        "ref": "main",
+        "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+      },
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/polars"
+    },
+    {
+      "name": "kdense-pymc",
+      "displayName": "K-Dense pymc",
+      "description": "Bayesian modelling with PyMC: priors, sampling, diagnostics and model comparison. Third-party skill by K-Dense (MIT).",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills/pymc",
+        "ref": "main",
+        "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+      },
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/pymc"
+    },
+    {
+      "name": "kdense-networkx",
+      "displayName": "K-Dense networkx",
+      "description": "Graphs and networks in Python with NetworkX: algorithms, analysis and graph I/O. Third-party skill by K-Dense (MIT).",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills/networkx",
+        "ref": "main",
+        "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+      },
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/networkx"
+    },
+    {
+      "name": "kdense-sympy",
+      "displayName": "K-Dense sympy",
+      "description": "Symbolic math in Python with SymPy: algebra, calculus, equation solving and code generation. Third-party skill by K-Dense (MIT).",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+        "path": "skills/sympy",
+        "ref": "main",
+        "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d"
+      },
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/sympy"
+    },
+    {
+      "name": "wshobson-stride-analysis-patterns",
+      "displayName": "wshobson stride-analysis-patterns",
+      "description": "Plan security at design time with STRIDE: list threats per component and data flow before building. Third-party skill by Seth Hobson (MIT).",
+      "category": "security",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wshobson/agents.git",
+        "path": "plugins/security-scanning/skills/stride-analysis-patterns",
+        "ref": "main",
+        "sha": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97"
+      },
+      "homepage": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/stride-analysis-patterns"
+    },
+    {
+      "name": "wshobson-security-requirement-extraction",
+      "displayName": "wshobson security-requirement-extraction",
+      "description": "Turn threat models and business context into security requirements, user stories and test cases. Third-party skill by Seth Hobson (MIT).",
+      "category": "security",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wshobson/agents.git",
+        "path": "plugins/security-scanning/skills/security-requirement-extraction",
+        "ref": "main",
+        "sha": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97"
+      },
+      "homepage": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/security-requirement-extraction"
     }
   ]
 }

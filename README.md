@@ -74,7 +74,19 @@ data/skills/pytorch-patterns/
 | Auto-sync, local patch re-applied | Google Stitch (1) | `extract-design-md` |
 | Not auto-synced: written in this fork | Own text; ECC credited where used (4) | `machine-learning`, `planning`, `prompt-enhancer`, `validate-model` |
 
-`prompt-enhancer` is the owner's own text with no upstream source. `machine-learning`, `validate-model` and `planning` are fork guides that credit ECC material. Until 2026-12-22 seven skills combined several sources (`motion-design`, `commit-and-pr`, `implement`, `literature-review`, `research`, `homelab-network-setup`, `security-review`); each is now split into the upstream skills it drew on, listed in [SKILL-SOURCES.md](SKILL-SOURCES.md). External marketplace entries are not copied into this repository and are not in the table: `impeccable` (pbakaus/impeccable), `taste-skill` (Leonxlnx/taste-skill) and `financial-advisors` (anthropics/claude-for-financial-advisors), each pinned to a commit.
+`prompt-enhancer` is the owner's own text with no upstream source. `machine-learning`, `validate-model` and `planning` are fork guides that credit ECC material. Until 2026-12-22 seven skills combined several sources (`motion-design`, `commit-and-pr`, `implement`, `literature-review`, `research`, `homelab-network-setup`, `security-review`); each is now split into the upstream skills it drew on, listed in [SKILL-SOURCES.md](SKILL-SOURCES.md). External marketplace entries are not copied into this repository and are not in the table: `impeccable` (pbakaus/impeccable), `taste-skill` (Leonxlnx/taste-skill), `financial-advisors` (anthropics/claude-for-financial-advisors), `skillspector` (NVIDIA/SkillSpector, skill `skill-inspector`), `skillevaluator` (NVIDIA/SkillEvaluator, skill `skillevaluator`), `cloudflare-security-audit` (cloudflare/security-audit-skill, skill `security-audit`) and six single-skill entries from K-Dense-AI/scientific-agent-skills (`kdense-statsmodels`, `kdense-shap`, `kdense-polars`, `kdense-pymc`, `kdense-networkx`, `kdense-sympy`) and two STRIDE planning skills from wshobson/agents (`wshobson-stride-analysis-patterns`, `wshobson-security-requirement-extraction`), each pinned to a commit. Security flow: STRIDE skills while planning, `security-review` while writing code, `cloudflare-security-audit` and TruffleHog after. The two NVIDIA skills call a CLI that is installed separately (see External CLIs) and ask before installing it.
+
+### External CLIs
+
+These command-line tools are not skills. Skills here call them when they are on `PATH`; none installs them without asking. Install the pinned version yourself, and update the pin here when you move to a newer release.
+
+| Tool | Pinned release | License | Used by | Install |
+|---|---|---|---|---|
+| TruffleHog (trufflesecurity/trufflehog) | v3.100.2 | AGPL-3.0 | secret scanning beside `security-review` and `cloudflare-security-audit` | `docker run --rm -v "$PWD:/pwd" trufflesecurity/trufflehog:3.100.2 filesystem /pwd`, or the release archive from the v3.100.2 GitHub release, checked against `trufflehog_3.100.2_checksums.txt` |
+| SkillSpector (NVIDIA/SkillSpector) | v2.14.0 | Apache-2.0 | `skillspector:skill-inspector` | `uv tool install --python 3.13 "skillspector==2.14.0"` |
+| SkillEvaluator (NVIDIA/SkillEvaluator) | v1.5.0 | Apache-2.0 | `skillevaluator:skillevaluator` | `uv tool install --python 3.13 "skillevaluator[all]==1.5.0"` |
+
+The two NVIDIA entries are pinned to the commits of these release tags, so skill text and CLI match. The bump workflow moves entry pins to the newest upstream commit; when it does, move the CLI pin to the matching release.
 
 </details>
 

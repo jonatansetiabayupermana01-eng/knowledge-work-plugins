@@ -15,7 +15,7 @@
     "multimedia",
     "security"
   ],
-  "files": 274,
+  "files": 278,
   "status_counts": {
     "upstream": 35,
     "extended": 55,
@@ -815,6 +815,34 @@
           "removed": 0,
           "old_bytes": 10434,
           "new_bytes": 10636
+        },
+        "knowledge-base/my-reference/assumptions-and-test-choice.md": {
+          "against": null,
+          "added": 14,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1577
+        },
+        "knowledge-base/my-reference/effect-sizes-and-reporting.md": {
+          "against": null,
+          "added": 10,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1144
+        },
+        "knowledge-base/my-reference/experimental-design.md": {
+          "against": null,
+          "added": 14,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1511
+        },
+        "knowledge-base/my-reference/power-and-sample-size.md": {
+          "against": null,
+          "added": 14,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1832
         }
       },
       "dependencies": [

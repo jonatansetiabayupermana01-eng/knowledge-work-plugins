@@ -84,6 +84,34 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## K-Dense-AI/scientific-agent-skills
+
+The four `knowledge-base/my-reference/` entries of `statistical-analysis` summarize, in this fork's own words, K-Dense skills `statistical-power`, `statistical-analysis` and `experimental-design` at commit e4e38c16181e688f379e7fbe287a9fae882b447d.
+
+```text
+MIT License
+
+Copyright (c) 2025 K-Dense Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
 ## Adapted guidance in this plugin
 
 - [data/analyze](skills/analyze/SKILL.md) — restored — data-integrated-v4.4.1.zip
@@ -94,3 +122,4 @@ SOFTWARE.
 - [data/validate-model](skills/validate-model/SKILL.md) — extended - [ECC · mle-workflow](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mle-workflow/SKILL.md)
 - [data/structured-text-extraction](skills/structured-text-extraction/SKILL.md) — adapted — [ECC · regex-vs-llm-structured-text](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/regex-vs-llm-structured-text/SKILL.md)
 - [data/validate-data](skills/validate-data/SKILL.md) — extended — [ECC · metric-reconciliation](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/metric-reconciliation/SKILL.md), [ECC · bridge_check.py](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/metric-reconciliation/scripts/bridge_check.py)
+- [data/statistical-analysis](skills/statistical-analysis/SKILL.md) — unchanged guide, four knowledge-base entries summarized from [K-Dense · statistical-power](https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/statistical-power/SKILL.md), [K-Dense · statistical-analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/statistical-analysis/SKILL.md), [K-Dense · experimental-design](https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/experimental-design/SKILL.md)
