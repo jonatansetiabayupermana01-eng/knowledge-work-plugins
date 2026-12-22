@@ -352,7 +352,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/cloudinary-devs/cloudinary-plugin.git",
-        "sha": "821835c5361b2a49493ece36077a50989b13f912"
+        "sha": "f040ca838a6032b4fd835f8f9844862048e28ba8"
       },
       "homepage": "https://cloudinary.com/documentation"
     },
