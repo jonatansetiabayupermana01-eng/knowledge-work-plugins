@@ -627,7 +627,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/twilio/ai.git",
-        "sha": "0deeebc5056035b3c2ad79542d0d2847d89a82ae"
+        "sha": "10beb411cb5ddcecc016a9c740906a4f521cbcde"
       },
       "homepage": "https://www.twilio.com"
     },
