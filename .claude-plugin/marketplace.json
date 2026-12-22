@@ -443,7 +443,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/figma/mcp-server-guide.git",
-        "sha": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3"
+        "sha": "e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e"
       },
       "homepage": "https://github.com/figma/mcp-server-guide"
     },
