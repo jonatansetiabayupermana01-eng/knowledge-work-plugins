@@ -297,7 +297,7 @@
         "url": "https://github.com/zapier/zapier-mcp.git",
         "path": "plugins/zapier",
         "ref": "main",
-        "sha": "54a12277a12c60df51ec16cf4e4ef0b27b166649"
+        "sha": "04f8d6760438b264622a09d4dc07cc6e7a57a917"
       },
       "homepage": "https://github.com/zapier/zapier-mcp/tree/main/plugins/zapier"
     },
