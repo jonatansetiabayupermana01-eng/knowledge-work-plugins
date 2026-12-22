@@ -1652,6 +1652,34 @@
         "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d"
       },
       "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/sympy"
+    },
+    {
+      "name": "wshobson-stride-analysis-patterns",
+      "displayName": "wshobson stride-analysis-patterns",
+      "description": "Plan security at design time with STRIDE: list threats per component and data flow before building. Third-party skill by Seth Hobson (MIT).",
+      "category": "security",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wshobson/agents.git",
+        "path": "plugins/security-scanning/skills/stride-analysis-patterns",
+        "ref": "main",
+        "sha": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97"
+      },
+      "homepage": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/stride-analysis-patterns"
+    },
+    {
+      "name": "wshobson-security-requirement-extraction",
+      "displayName": "wshobson security-requirement-extraction",
+      "description": "Turn threat models and business context into security requirements, user stories and test cases. Third-party skill by Seth Hobson (MIT).",
+      "category": "security",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wshobson/agents.git",
+        "path": "plugins/security-scanning/skills/security-requirement-extraction",
+        "ref": "main",
+        "sha": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97"
+      },
+      "homepage": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/security-requirement-extraction"
     }
   ]
 }
