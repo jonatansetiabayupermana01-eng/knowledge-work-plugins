@@ -924,7 +924,7 @@
         "url": "https://github.com/grafana/ai-marketplace.git",
         "path": "plugins/grafana-cloud-mcp",
         "ref": "main",
-        "sha": "6c28ba1961d502d82301cbd64d2322e6e960477c"
+        "sha": "d14f37987efe7e573ee1352c9b0cf397a8424087"
       },
       "homepage": "https://grafana.com"
     },
