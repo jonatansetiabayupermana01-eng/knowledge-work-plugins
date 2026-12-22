@@ -58,6 +58,14 @@ class KnowledgeBaseHook(unittest.TestCase):
     def test_silent_for_skill_without_knowledge_base(self):
         self.assertIsNone(self.run_hook('data', 'sql-queries'))
 
+    def test_skills_with_a_knowledge_base_have_unique_short_names(self):
+        # The hook serves short names, so a same-named skill in another plugin would get these rules.
+        for skill in SKILLS:
+            with self.subTest(skill=skill.relative_to(ROOT).as_posix()):
+                twins = [p.parents[2].name for p in ROOT.glob(f'*/skills/{skill.name}/SKILL.md')
+                         if p.parent != skill]
+                self.assertEqual(twins, [], f'rename one of them, for example to {skill.parents[1].name}-{skill.name}')
+
     def test_short_skill_name(self):
         # Claude may invoke a plugin skill by its short name; the real test on 2026-12-22 saw it.
         self.assertIn('replaces upstream line', self.run_hook('data', None, 'pytorch-patterns'))
