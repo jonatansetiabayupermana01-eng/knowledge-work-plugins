@@ -96,7 +96,7 @@ The registry, lock and audit cover 99 skills in 12 plugins. `design/extract-desi
 
 ## External marketplace entries
 
-`impeccable` (pbakaus/impeccable, Apache-2.0), `taste-skill` (Leonxlnx/taste-skill, MIT) and `financial-advisors` (anthropics/claude-for-financial-advisors, Apache-2.0) install from their own repositories at a pinned commit. Nothing is copied, so they stay outside the registry, the audit and the token budget. `bump-plugin-shas.yml` moves their pins like the other external entries. See [the source map](SKILL-SOURCES.md) and [notices](THIRD-PARTY-NOTICES.md).
+`impeccable` (pbakaus/impeccable, Apache-2.0), `taste-skill` (Leonxlnx/taste-skill, MIT), `financial-advisors` (anthropics/claude-for-financial-advisors, Apache-2.0), `cli-anything` (HKUDS/CLI-Anything, Apache-2.0), `pyramid-principle` (tyroneross/pyramid-principle, Apache-2.0) and `logo-design` (kaankiziltug/logo-design-skill, MIT) install from their own repositories at a pinned commit. Nothing is copied, so they stay outside the registry, the audit and the token budget. `bump-plugin-shas.yml` moves their pins like the other external entries. See [the source map](SKILL-SOURCES.md) and [notices](THIRD-PARTY-NOTICES.md).
 
 ## Upstream status (2026-12-20)
 

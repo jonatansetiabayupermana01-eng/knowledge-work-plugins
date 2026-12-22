@@ -1528,6 +1528,44 @@
       "homepage": "https://github.com/Leonxlnx/taste-skill"
     },
     {
+      "name": "cli-anything",
+      "displayName": "CLI-Anything",
+      "description": "Builds stateful command-line interfaces for desktop applications with the cli-anything harness. Third-party plugin by HKUDS (Apache-2.0). It writes and installs code, so check each generated CLI before use.",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HKUDS/CLI-Anything.git",
+        "path": "cli-anything-plugin",
+        "ref": "main",
+        "sha": "34f519533bc175d2fe287ab8316b0dd99bb9cc43"
+      },
+      "homepage": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "name": "pyramid-principle",
+      "displayName": "Pyramid Principle",
+      "description": "Structures writing with the Pyramid Principle: big idea, short form, long form, presentations, audit, refinement and source checks. Third-party plugin by Tyrone Ross (Apache-2.0).",
+      "category": "design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tyroneross/pyramid-principle.git",
+        "sha": "313a4db5013bc5263c6a6f8b734ce7ec93858d8a"
+      },
+      "homepage": "https://github.com/tyroneross/pyramid-principle"
+    },
+    {
+      "name": "logo-design",
+      "displayName": "Logo Design",
+      "description": "Designs, critiques and delivers logos from brief to SVG files and guidelines, with a reference library of classified logos. Third-party plugin by kaankiziltug (MIT; the library logos are their owners' trademarks).",
+      "category": "design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kaankiziltug/logo-design-skill.git",
+        "sha": "9e92d677c1c4b971c13f492d62d81a3de7d27442"
+      },
+      "homepage": "https://github.com/kaankiziltug/logo-design-skill"
+    },
+    {
       "name": "skillspector",
       "displayName": "SkillSpector",
       "description": "Review an agent skill before installing it: static risk scan with the SkillSpector CLI plus a source review, ending in APPROVE, CAUTION or REJECT. Third-party plugin by NVIDIA (Apache-2.0).",

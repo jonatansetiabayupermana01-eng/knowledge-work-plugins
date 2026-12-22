@@ -1,12 +1,14 @@
 {
   "name": "design",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Accelerate design workflows — critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs.",
   "author": {
     "name": "Anthropic"
   },
   "dependencies": [
     "impeccable",
-    "taste-skill"
+    "taste-skill",
+    "pyramid-principle",
+    "logo-design"
   ]
 }

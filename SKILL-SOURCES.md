@@ -93,6 +93,9 @@ Listed in the marketplace, installed from the source repository at the pinned co
 | financial-advisors | [anthropics/claude-for-financial-advisors @ 0ceaf1f](https://github.com/anthropics/claude-for-financial-advisors/tree/0ceaf1ff51be94415f5e0a8ccae81b5eb20e55b7) | Apache-2.0 |
 | impeccable | [pbakaus/impeccable @ 46fe6de](https://github.com/pbakaus/impeccable/tree/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/plugin) | Apache-2.0 |
 | taste-skill | [Leonxlnx/taste-skill @ bada7b7](https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb) | MIT |
+| cli-anything | [HKUDS/CLI-Anything @ 34f5195](https://github.com/HKUDS/CLI-Anything/tree/34f519533bc175d2fe287ab8316b0dd99bb9cc43/cli-anything-plugin) | Apache-2.0 |
+| pyramid-principle | [tyroneross/pyramid-principle @ 313a4db](https://github.com/tyroneross/pyramid-principle/tree/313a4db5013bc5263c6a6f8b734ce7ec93858d8a) | Apache-2.0 |
+| logo-design | [kaankiziltug/logo-design-skill @ 9e92d67](https://github.com/kaankiziltug/logo-design-skill/tree/9e92d677c1c4b971c13f492d62d81a3de7d27442) | MIT; library logos are trademarks of their owners |
 
 ## Deferred upstream candidates
 
