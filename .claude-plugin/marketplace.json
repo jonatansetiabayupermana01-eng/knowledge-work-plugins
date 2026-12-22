@@ -363,7 +363,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Nimbleway/agent-skills.git",
-        "sha": "fdb077c7220ae19bddfc2a35cf6eb70cbf4577ef"
+        "sha": "d7b750a4877dca4717fdcfaf1b5dce59cec9e8c7"
       },
       "homepage": "https://docs.nimbleway.com/integrations/agent-skills/plugin-installation"
     },
