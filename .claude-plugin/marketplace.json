@@ -431,7 +431,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/gitroomhq/postiz-agent.git",
-        "sha": "945d825ae1a73ab9679be7110e475f81f724db69"
+        "sha": "b6e9573bae1eaf36361a122b80730a6170477b9c"
       },
       "homepage": "https://postiz.com/agent"
     },
