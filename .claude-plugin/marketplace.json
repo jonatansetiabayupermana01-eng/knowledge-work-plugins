@@ -962,7 +962,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/b12io/b12-claude-plugin.git",
-        "sha": "84940a256f1adf7ce414d4c73289cf0e74b29133"
+        "sha": "0516357d9209966b410252cde90886a18a93a59e"
       },
       "homepage": "https://github.com/b12io/b12-claude-plugin"
     },
