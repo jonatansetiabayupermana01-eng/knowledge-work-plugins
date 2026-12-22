@@ -15,11 +15,11 @@ Start with the installed skill. The [maintenance guide](MAINTENANCE.md) lists up
 
 | Plugin | Skills |
 |---|---|
-| [academic-research](academic-research/README.md) | scientific-thinking-literature-review, scientific-db-openalex-database, scientific-db-pubmed-database, scientific-db-uspto-database, research, deep-research, research-ops, scholar-evaluation |
+| [academic-research](academic-research/README.md) | scientific-thinking-literature-review, deep-research, scholar-evaluation |
 | [ai-engineering](ai-engineering/README.md) | agent-architecture-audit, agent-eval, eval-harness |
-| [infrastructure](infrastructure/README.md) | deployment-patterns, docker-patterns, homelab-network-setup, homelab-network-readiness, homelab-pihole-dns, homelab-vlan-segmentation, homelab-wireguard-vpn, kubernetes-patterns, network-config-validation, network-interface-health, terraform-patterns |
+| [infrastructure](infrastructure/README.md) | deployment-patterns, docker-patterns, homelab-network-setup, homelab-pihole-dns, homelab-vlan-segmentation, homelab-wireguard-vpn, kubernetes-patterns, network-config-validation, network-interface-health, terraform-patterns |
 | [multimedia](multimedia/README.md) | blender-motion-state-inspection, manim-video, remotion-video-creation, video-editing |
-| [security](security/README.md) | agent-security-hardening, mcp-dependency-review, security-review, django-security, laravel-security, springboot-security |
+| [security](security/README.md) | agent-security-hardening, mcp-dependency-review, security-review |
 
 **Changed upstream plugins.** Existing plugin directories and skill IDs stay intact. These plugins gained or updated skills:
 
@@ -28,12 +28,12 @@ Start with the installed skill. The [maintenance guide](MAINTENANCE.md) lists up
 | [cowork-plugin-management](cowork-plugin-management/README.md) | writing-for-agents, retro, skill-stocktake | create-cowork-plugin |
 | [data](data/README.md) | machine-learning, validate-model, pytorch-patterns, recsys-pipeline-architect, structured-text-extraction | validate-data, analyze, create-viz, data-visualization, statistical-analysis |
 | [design](design/README.md) | frontend-design-direction, motion-foundations, motion-patterns, motion-advanced, extract-design-md | accessibility-review |
-| [engineering](engineering/README.md) | api-design, benchmark, contract-first, database-migrations, mcp-server-patterns, prototype, python-testing, pr, conventional-commit-review, implement, implement-spec | documentation, architecture, code-review, debug, deploy-checklist, system-design, testing-strategy |
+| [engineering](engineering/README.md) | api-design, benchmark, contract-first, database-migrations, mcp-server-patterns, prototype, python-testing, pr, conventional-commit-review, implement | documentation, architecture, code-review, debug, deploy-checklist, system-design, testing-strategy |
 | [enterprise-search](enterprise-search/README.md) | — | search, search-strategy |
 | [product-management](product-management/README.md) | wayfinder | sprint-planning, write-spec |
 | [productivity](productivity/README.md) | decision-interview, handoff, planning, teach, to-questionnaire, prompt-enhancer | — |
 
-**Using the additions.** Ask for a draft commit message or PR, or extract structured records from text. To explain a gap between reports, use `validate-data`. To run a manual workflow, use `/engineering:implement`, `/engineering:implement-spec`, `/cowork-plugin-management:retro` or `/cowork-plugin-management:skill-stocktake`. The plugins work independently of any external orchestrator.
+**Using the additions.** Ask for a draft commit message or PR, or extract structured records from text. To explain a gap between reports, use `validate-data`. To run a manual workflow, use `/engineering:implement`, `/cowork-plugin-management:retro` or `/cowork-plugin-management:skill-stocktake`. The plugins work independently of any external orchestrator.
 
 **Data plugin.** Compared with upstream:
 
@@ -54,20 +54,20 @@ data/skills/pytorch-patterns/
 
 **Sources and credits.** Added and extended skills adapt material from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [ECC](https://github.com/affaan-m/ECC), both under the MIT License, and `extract-design-md` is modified from [Google Stitch](https://github.com/google-labs-code/stitch-skills) under Apache-2.0. The marketplace also lists Impeccable (Apache-2.0), Taste Skill (MIT) and Anthropic's financial advisors plugin as external entries pinned to a commit. [SKILL-SOURCES.md](SKILL-SOURCES.md) maps every changed skill to the pinned upstream file it draws on, and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) holds the licenses and credits. The original authors do not endorse this fork. See also the [changelog](CHANGELOG.md) and the [checks](evaluations/README.md).
 
-**Updates.** A monthly workflow ([upstream-sync](.github/workflows/upstream-sync.yml)) updates 105 of the 109 skills from their sources and opens a draft pull request. Nothing is merged without review. [MAINTENANCE.md](MAINTENANCE.md#auto-sync) lists every skill by group.
+**Updates.** A monthly workflow ([upstream-sync](.github/workflows/upstream-sync.yml)) updates 95 of the 99 skills from their sources and opens a draft pull request. Nothing is merged without review. [MAINTENANCE.md](MAINTENANCE.md#auto-sync) lists every skill by group.
 
-- **Auto-sync, copied as is (50):** 27 Anthropic skills and 23 ECC and Matt Pocock skills that are identical to upstream. The 23 replaced seven combined skills on 2026-12-22; `implement`, `research` and `deep-research` also have a `knowledge-base/` folder.
+- **Auto-sync, copied as is (40):** 27 Anthropic skills and 13 ECC and Matt Pocock skills that are identical to upstream. They replaced seven combined skills on 2026-12-22; where two of them overlapped, the smaller one was folded into the other as `knowledge-base/my-reference/` entries. `security-review`, `scientific-thinking-literature-review`, `homelab-network-setup`, `implement` and `deep-research` carry such entries.
 - **Auto-sync, local patch re-applied (55):** 35 ECC and Matt Pocock skills, 19 Anthropic skills changed here and `extract-design-md` from Stitch. The local changes are stored as patches and applied again on top of the new upstream text. A skill whose patch conflicts, or whose checks fail after the update, stays unchanged and is named in the pull request for a manual merge.
 - **Not auto-synced (4):** `prompt-enhancer`, `machine-learning` and `validate-model` are written here; `planning` keeps the fork text because its ECC source is a different skill.
 
 <details>
-<summary>Every skill by update group and source (109)</summary>
+<summary>Every skill by update group and source (99)</summary>
 
 | Update | Source | Skills |
 |---|---|---|
 | Auto-sync, copied as is | Anthropic (27) | `build-dashboard`, `competitive-brief`, `cowork-plugin-customizer`, `design-critique`, `design-handoff`, `design-system`, `digest`, `explore-data`, `incident-response`, `knowledge-synthesis`, `memory-management`, `metrics-review`, `product-brainstorming`, `research-synthesis`, `roadmap-update`, `source-management`, `sql-queries`, `stakeholder-update`, `standup`, `start`, `synthesize-research`, `task-management`, `tech-debt`, `update`, `user-research`, `ux-copy`, `write-query` |
-| Auto-sync, copied as is | ECC (19) | `conventional-commit-review`, `deep-research`, `django-security`, `homelab-network-readiness`, `homelab-network-setup`, `homelab-pihole-dns`, `homelab-vlan-segmentation`, `homelab-wireguard-vpn`, `laravel-security`, `motion-advanced`, `motion-foundations`, `motion-patterns`, `research-ops`, `scientific-db-openalex-database`, `scientific-db-pubmed-database`, `scientific-db-uspto-database`, `scientific-thinking-literature-review`, `security-review`, `springboot-security` |
-| Auto-sync, copied as is | Matt Pocock (4) | `implement`, `implement-spec`, `pr`, `research` |
+| Auto-sync, copied as is | ECC (11) | `conventional-commit-review`, `deep-research`, `homelab-network-setup`, `homelab-pihole-dns`, `homelab-vlan-segmentation`, `homelab-wireguard-vpn`, `motion-advanced`, `motion-foundations`, `motion-patterns`, `scientific-thinking-literature-review`, `security-review` |
+| Auto-sync, copied as is | Matt Pocock (2) | `implement`, `pr` |
 | Auto-sync, local patch re-applied | Anthropic (19) | `accessibility-review`, `analyze`, `architecture`, `code-review`, `create-cowork-plugin`, `create-viz`, `data-context-extractor`, `data-visualization`, `debug`, `deploy-checklist`, `documentation`, `search`, `search-strategy`, `sprint-planning`, `statistical-analysis`, `system-design`, `testing-strategy`, `validate-data`, `write-spec` |
 | Auto-sync, local patch re-applied | ECC (27) | `agent-architecture-audit`, `agent-eval`, `agent-security-hardening`, `api-design`, `benchmark`, `blender-motion-state-inspection`, `contract-first`, `database-migrations`, `deployment-patterns`, `docker-patterns`, `eval-harness`, `frontend-design-direction`, `kubernetes-patterns`, `manim-video`, `mcp-dependency-review`, `mcp-server-patterns`, `network-config-validation`, `network-interface-health`, `python-testing`, `pytorch-patterns`, `recsys-pipeline-architect`, `remotion-video-creation`, `scholar-evaluation`, `skill-stocktake`, `structured-text-extraction`, `terraform-patterns`, `video-editing` |
 | Auto-sync, local patch re-applied | Matt Pocock (8) | `decision-interview`, `handoff`, `prototype`, `retro`, `teach`, `to-questionnaire`, `wayfinder`, `writing-for-agents` |

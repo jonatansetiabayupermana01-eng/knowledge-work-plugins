@@ -159,6 +159,5 @@ The plugin will ask you for this information interactively if it's not configure
 | [pr](skills/pr/SKILL.md) | Use when writing a PR body. |
 | [conventional-commit-review](skills/conventional-commit-review/SKILL.md) | Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and length. |
 | [implement](skills/implement/SKILL.md) | Manual only. `/engineering:implement` · Implement a piece of work based on a spec or set of tickets. |
-| [implement-spec](skills/implement-spec/SKILL.md) | Manual only. `/engineering:implement-spec` · Implement the result of /to-spec and /to-tickets in code. |
 
 See [source credits](THIRD-PARTY-NOTICES.md).

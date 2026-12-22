@@ -5,41 +5,11 @@
       "SKILL.md": "affaan-m/ECC/skills/deep-research/SKILL.md"
     }
   },
-  "academic-research/research": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "mattpocock/skills/skills/engineering/research/SKILL.md"
-    }
-  },
-  "academic-research/research-ops": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/research-ops/SKILL.md"
-    }
-  },
   "academic-research/scholar-evaluation": {
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/scientific-thinking-scholar-evaluation/SKILL.md"
     },
     "mode": "patch"
-  },
-  "academic-research/scientific-db-openalex-database": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md"
-    }
-  },
-  "academic-research/scientific-db-pubmed-database": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md"
-    }
-  },
-  "academic-research/scientific-db-uspto-database": {
-    "mode": "copy",
-    "managed": {
-      "SKILL.md": "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md"
-    }
   },
   "academic-research/scientific-thinking-literature-review": {
     "mode": "copy",

@@ -11,7 +11,7 @@ python3 -I -B -m unittest discover -s evaluations -p 'test_*.py'
 
 ## What the checks cover
 
-- The registry checks every file under the 109 registered skill directories, including scripts and references, plus the six MCP manifests. A changed file requires review and a new SHA-256 in [the registry](../metadata/skill-registry.json). Hashes detect drift against the checked-in registry. They do not authenticate its publisher.
+- The registry checks every file under the 99 registered skill directories, including scripts and references, plus the six MCP manifests. A changed file requires review and a new SHA-256 in [the registry](../metadata/skill-registry.json). Hashes detect drift against the checked-in registry. They do not authenticate its publisher.
 - Python and JSON examples are parsed across all skill statuses. YAML is loaded safely, shell snippets go through syntax checks and the TSX example uses a local Babel parser when available. Dialect fragments receive delimiter checks only. The HCL check covers the illustrated module move. HTML, CSS and JavaScript examples are outside this check. Read the reported skips.
 - [Data history](../provenance/README.md) reconstructs three files from the original local update. The smoke tests cover PDF placeholders and grouped ML runs. The unit tests cover archive contents, changes under optimized Python, CSV data quality, model replay, schema examples, chart labels and export edge cases.
 - The chart test runs selected Python snippets from the local visualization guide. It generates files in a temporary directory. Run it only after reviewing changes to the guide.

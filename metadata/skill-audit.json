@@ -15,16 +15,16 @@
     "multimedia",
     "security"
   ],
-  "files": 275,
+  "files": 274,
   "status_counts": {
-    "upstream": 47,
-    "extended": 53,
+    "upstream": 35,
+    "extended": 55,
     "patched": 6,
     "custom": 3
   },
-  "description_tokens": 5423,
-  "automatic_description_tokens": 5340,
-  "guide_tokens": 227329,
+  "description_tokens": 4923,
+  "automatic_description_tokens": 4856,
+  "guide_tokens": 204811,
   "long_descriptions": [
     "data/data-context-extractor"
   ],
@@ -33,16 +33,6 @@
       "design/research-synthesis",
       "product-management/synthesize-research",
       0.372
-    ],
-    [
-      "engineering/implement",
-      "engineering/implement-spec",
-      0.333
-    ],
-    [
-      "security/django-security",
-      "security/laravel-security",
-      0.48
     ]
   ],
   "skills": [
@@ -1860,7 +1850,8 @@
       "comparison_base": "mattpocock/skills/skills/engineering/implement/SKILL.md",
       "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "origins": [
-        "mattpocock/skills/skills/engineering/implement/SKILL.md"
+        "mattpocock/skills/skills/engineering/implement/SKILL.md",
+        "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
       ],
       "licenses": [
         "MIT"
@@ -1874,6 +1865,13 @@
         "new_bytes": 699
       },
       "changes": {
+        "knowledge-base/my-reference/multi-ticket-specs.md": {
+          "against": null,
+          "added": 17,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1228
+        },
         "knowledge-base/my-reference/tdd-fallback.md": {
           "against": null,
           "added": 17,
@@ -1894,34 +1892,6 @@
       "sync": "copy",
       "description_tokens": 14,
       "guide_tokens": 173
-    },
-    {
-      "skill": "engineering/implement-spec",
-      "path": "engineering/skills/implement-spec/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "mattpocock/skills/skills/engineering/implement-spec/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
-      "origins": [
-        "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "manual",
-      "description_chars": 57,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 2985,
-        "new_bytes": 2985
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 16,
-      "guide_tokens": 672
     },
     {
       "skill": "engineering/incident-response",
@@ -3079,12 +3049,15 @@
     {
       "skill": "academic-research/scientific-thinking-literature-review",
       "path": "academic-research/skills/scientific-thinking-literature-review/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
-        "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md"
+        "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
+        "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md",
+        "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md",
+        "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md"
       ],
       "licenses": [
         "MIT"
@@ -3097,132 +3070,34 @@
         "old_bytes": 5227,
         "new_bytes": 5227
       },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 57,
-      "guide_tokens": 1308
-    },
-    {
-      "skill": "academic-research/scientific-db-openalex-database",
-      "path": "academic-research/skills/scientific-db-openalex-database/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "origins": [
-        "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 296,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 6881,
-        "new_bytes": 6881
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 67,
-      "guide_tokens": 1958
-    },
-    {
-      "skill": "academic-research/scientific-db-pubmed-database",
-      "path": "academic-research/skills/scientific-db-pubmed-database/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "origins": [
-        "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 251,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 4827,
-        "new_bytes": 4827
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 52,
-      "guide_tokens": 1432
-    },
-    {
-      "skill": "academic-research/scientific-db-uspto-database",
-      "path": "academic-research/skills/scientific-db-uspto-database/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "origins": [
-        "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 248,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 6331,
-        "new_bytes": 6331
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 48,
-      "guide_tokens": 1606
-    },
-    {
-      "skill": "academic-research/research",
-      "path": "academic-research/skills/research/SKILL.md",
-      "status": "extended",
-      "registry_status": "extended",
-      "comparison_base": "mattpocock/skills/skills/engineering/research/SKILL.md",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
-      "origins": [
-        "mattpocock/skills/skills/engineering/research/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 238,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 832,
-        "new_bytes": 832
-      },
       "changes": {
-        "knowledge-base/rules/use-built-in-web-tools-first.md": {
+        "knowledge-base/my-reference/openalex.md": {
           "against": null,
-          "added": 13,
+          "added": 19,
           "removed": 0,
           "old_bytes": 0,
-          "new_bytes": 747
+          "new_bytes": 1471
+        },
+        "knowledge-base/my-reference/pubmed.md": {
+          "against": null,
+          "added": 17,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1486
+        },
+        "knowledge-base/my-reference/uspto.md": {
+          "against": null,
+          "added": 17,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1392
         }
       },
       "dependencies": [],
       "scripts": [],
       "sync": "copy",
-      "description_tokens": 49,
-      "guide_tokens": 192
+      "description_tokens": 57,
+      "guide_tokens": 1308
     },
     {
       "skill": "academic-research/deep-research",
@@ -3232,7 +3107,9 @@
       "comparison_base": "affaan-m/ECC/skills/deep-research/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
-        "affaan-m/ECC/skills/deep-research/SKILL.md"
+        "affaan-m/ECC/skills/deep-research/SKILL.md",
+        "mattpocock/skills/skills/engineering/research/SKILL.md",
+        "affaan-m/ECC/skills/research-ops/SKILL.md"
       ],
       "licenses": [
         "MIT"
@@ -3246,6 +3123,20 @@
         "new_bytes": 6057
       },
       "changes": {
+        "knowledge-base/my-reference/evidence-lanes.md": {
+          "against": null,
+          "added": 15,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1008
+        },
+        "knowledge-base/my-reference/primary-sources-and-notes.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 895
+        },
         "knowledge-base/rules/use-built-in-web-tools-first.md": {
           "against": null,
           "added": 14,
@@ -3261,34 +3152,6 @@
       "sync": "copy",
       "description_tokens": 81,
       "guide_tokens": 1596
-    },
-    {
-      "skill": "academic-research/research-ops",
-      "path": "academic-research/skills/research-ops/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "affaan-m/ECC/skills/research-ops/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "origins": [
-        "affaan-m/ECC/skills/research-ops/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 204,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 3605,
-        "new_bytes": 3605
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 37,
-      "guide_tokens": 833
     },
     {
       "skill": "academic-research/scholar-evaluation",
@@ -3579,12 +3442,13 @@
     {
       "skill": "infrastructure/homelab-network-setup",
       "path": "infrastructure/skills/homelab-network-setup/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
-        "affaan-m/ECC/skills/homelab-network-setup/SKILL.md"
+        "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
+        "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md"
       ],
       "licenses": [
         "MIT"
@@ -3597,40 +3461,20 @@
         "old_bytes": 4432,
         "new_bytes": 4432
       },
-      "changes": {},
+      "changes": {
+        "knowledge-base/my-reference/readiness.md": {
+          "against": null,
+          "added": 18,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1786
+        }
+      },
       "dependencies": [],
       "scripts": [],
       "sync": "copy",
       "description_tokens": 63,
       "guide_tokens": 1195
-    },
-    {
-      "skill": "infrastructure/homelab-network-readiness",
-      "path": "infrastructure/skills/homelab-network-readiness/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "origins": [
-        "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 374,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 7782,
-        "new_bytes": 7782
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 79,
-      "guide_tokens": 1829
     },
     {
       "skill": "infrastructure/homelab-pihole-dns",
@@ -4261,13 +4105,16 @@
     {
       "skill": "security/security-review",
       "path": "security/skills/security-review/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/security-review/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
         "affaan-m/ECC/skills/security-review/SKILL.md",
-        "affaan-m/ECC/skills/security-review/cloud-infrastructure-security.md"
+        "affaan-m/ECC/skills/security-review/cloud-infrastructure-security.md",
+        "affaan-m/ECC/skills/django-security/SKILL.md",
+        "affaan-m/ECC/skills/laravel-security/SKILL.md",
+        "affaan-m/ECC/skills/springboot-security/SKILL.md"
       ],
       "licenses": [
         "MIT"
@@ -4280,96 +4127,34 @@
         "old_bytes": 20736,
         "new_bytes": 20736
       },
-      "changes": {},
+      "changes": {
+        "knowledge-base/my-reference/django.md": {
+          "against": null,
+          "added": 18,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1563
+        },
+        "knowledge-base/my-reference/laravel.md": {
+          "against": null,
+          "added": 20,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1718
+        },
+        "knowledge-base/my-reference/spring-boot.md": {
+          "against": null,
+          "added": 22,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 1561
+        }
+      },
       "dependencies": [],
       "scripts": [],
       "sync": "copy",
       "description_tokens": 27,
       "guide_tokens": 5433
-    },
-    {
-      "skill": "security/django-security",
-      "path": "security/skills/django-security/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "affaan-m/ECC/skills/django-security/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "origins": [
-        "affaan-m/ECC/skills/django-security/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 256,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 17222,
-        "new_bytes": 17222
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 41,
-      "guide_tokens": 4618
-    },
-    {
-      "skill": "security/laravel-security",
-      "path": "security/skills/laravel-security/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "affaan-m/ECC/skills/laravel-security/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "origins": [
-        "affaan-m/ECC/skills/laravel-security/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 259,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 26827,
-        "new_bytes": 26827
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 55,
-      "guide_tokens": 7277
-    },
-    {
-      "skill": "security/springboot-security",
-      "path": "security/skills/springboot-security/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
-      "comparison_base": "affaan-m/ECC/skills/springboot-security/SKILL.md",
-      "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
-      "origins": [
-        "affaan-m/ECC/skills/springboot-security/SKILL.md"
-      ],
-      "licenses": [
-        "MIT"
-      ],
-      "invocation": "auto",
-      "description_chars": 254,
-      "primary_diff": {
-        "added": 0,
-        "removed": 0,
-        "old_bytes": 8133,
-        "new_bytes": 8133
-      },
-      "changes": {},
-      "dependencies": [],
-      "scripts": [],
-      "sync": "copy",
-      "description_tokens": 56,
-      "guide_tokens": 2101
     },
     {
       "skill": "design/extract-design-md",

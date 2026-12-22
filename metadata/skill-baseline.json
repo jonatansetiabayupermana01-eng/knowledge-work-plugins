@@ -2,8 +2,8 @@
   "snapshot": "83d6b333806148cd578fdd648a76f4726f7abc4f",
   "tokenizer": "anthropics/anthropic-tokenizer-typescript/4d75e64d32fe5cd2b5a24d954242f9fab12e8b4b/claude.json",
   "guide_tokens": 114899,
-  "description_tokens": 5423,
-  "automatic_description_tokens": 5340,
+  "description_tokens": 4923,
+  "automatic_description_tokens": 4856,
   "lexical_review": [
     [
       "design/research-synthesis",
@@ -16,29 +16,9 @@
       81,
       1596
     ],
-    "academic-research/research": [
-      49,
-      192
-    ],
-    "academic-research/research-ops": [
-      37,
-      833
-    ],
     "academic-research/scholar-evaluation": [
       36,
       436
-    ],
-    "academic-research/scientific-db-openalex-database": [
-      67,
-      1958
-    ],
-    "academic-research/scientific-db-pubmed-database": [
-      52,
-      1432
-    ],
-    "academic-research/scientific-db-uspto-database": [
-      48,
-      1606
     ],
     "academic-research/scientific-thinking-literature-review": [
       57,
@@ -228,10 +208,6 @@
       14,
       173
     ],
-    "engineering/implement-spec": [
-      16,
-      672
-    ],
     "engineering/incident-response": [
       56,
       1299
@@ -295,10 +271,6 @@
     "infrastructure/docker-patterns": [
       37,
       513
-    ],
-    "infrastructure/homelab-network-readiness": [
-      79,
-      1829
     ],
     "infrastructure/homelab-network-setup": [
       63,
@@ -428,14 +400,6 @@
       32,
       427
     ],
-    "security/django-security": [
-      41,
-      4618
-    ],
-    "security/laravel-security": [
-      55,
-      7277
-    ],
     "security/mcp-dependency-review": [
       49,
       513
@@ -443,10 +407,6 @@
     "security/security-review": [
       27,
       5433
-    ],
-    "security/springboot-security": [
-      56,
-      2101
     ]
   }
 }

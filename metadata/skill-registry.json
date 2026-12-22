@@ -612,29 +612,17 @@
       "status": "extended",
       "path": "engineering/skills/implement/SKILL.md",
       "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/implement/SKILL.md"
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/implement/SKILL.md",
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/implement-spec/SKILL.md"
       ],
       "sha256": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
       "base_sha256": null,
       "manual": true,
       "files": {
         "SKILL.md": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
+        "knowledge-base/my-reference/multi-ticket-specs.md": "b99d714f411a6535857f55093190bce57ca2e5ee6b59b72d0554d910471a6507",
         "knowledge-base/my-reference/tdd-fallback.md": "86ca7f155dbe9e92ba616c83872734fe15b2f51707dec460ced3d0d1b1ec0c95",
         "knowledge-base/rules/leave-commits-to-the-user.md": "6e186a05e8a218fca267dea9e4941bf0a3ec80c1587c26fa8f7c6945d53481a9"
-      }
-    },
-    {
-      "skill": "engineering/implement-spec",
-      "status": "unchanged",
-      "path": "engineering/skills/implement-spec/SKILL.md",
-      "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/implement-spec/SKILL.md"
-      ],
-      "sha256": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
-      "base_sha256": null,
-      "manual": true,
-      "files": {
-        "SKILL.md": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0"
       }
     },
     {
@@ -1034,68 +1022,21 @@
     },
     {
       "skill": "academic-research/scientific-thinking-literature-review",
-      "status": "unchanged",
+      "status": "extended",
       "path": "academic-research/skills/scientific-thinking-literature-review/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-literature-review/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-literature-review/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-openalex-database/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-pubmed-database/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-uspto-database/SKILL.md"
       ],
       "sha256": "66d6aae4c290dd41bc541f4ff8dc26dcc391da7e1f271133cda36914cc25cc32",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "66d6aae4c290dd41bc541f4ff8dc26dcc391da7e1f271133cda36914cc25cc32"
-      }
-    },
-    {
-      "skill": "academic-research/scientific-db-openalex-database",
-      "status": "unchanged",
-      "path": "academic-research/skills/scientific-db-openalex-database/SKILL.md",
-      "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-openalex-database/SKILL.md"
-      ],
-      "sha256": "4a15e81704db628e135785e588aa7962045ad77487c00c5819be312245cd5efe",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "4a15e81704db628e135785e588aa7962045ad77487c00c5819be312245cd5efe"
-      }
-    },
-    {
-      "skill": "academic-research/scientific-db-pubmed-database",
-      "status": "unchanged",
-      "path": "academic-research/skills/scientific-db-pubmed-database/SKILL.md",
-      "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-pubmed-database/SKILL.md"
-      ],
-      "sha256": "5b4c406c73b0fdee3dbbc352fd7d51ee28702d589ea44f3229402fb513354a54",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "5b4c406c73b0fdee3dbbc352fd7d51ee28702d589ea44f3229402fb513354a54"
-      }
-    },
-    {
-      "skill": "academic-research/scientific-db-uspto-database",
-      "status": "unchanged",
-      "path": "academic-research/skills/scientific-db-uspto-database/SKILL.md",
-      "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-uspto-database/SKILL.md"
-      ],
-      "sha256": "aeb87193dbafc68b5218612e4845ae3d6c3a040203ff8a625ed98661255fef58",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "aeb87193dbafc68b5218612e4845ae3d6c3a040203ff8a625ed98661255fef58"
-      }
-    },
-    {
-      "skill": "academic-research/research",
-      "status": "extended",
-      "path": "academic-research/skills/research/SKILL.md",
-      "source_urls": [
-        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/research/SKILL.md"
-      ],
-      "sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
-        "knowledge-base/rules/use-built-in-web-tools-first.md": "b14773f2396fb6cd99589f10720614639b0608a3d516a5af54b1df73a66b4e86"
+        "SKILL.md": "66d6aae4c290dd41bc541f4ff8dc26dcc391da7e1f271133cda36914cc25cc32",
+        "knowledge-base/my-reference/openalex.md": "c8ab4da8595fa1e951cae2e52efdd3cf6cc1f1dd5c72285480ae0b0174143d44",
+        "knowledge-base/my-reference/pubmed.md": "b54240a825b8cb4e76155f145982528347b170b76cf980687816ee88816c0b38",
+        "knowledge-base/my-reference/uspto.md": "fa5cd4d0dfa38b8d390afee7a819441cba008e367909de141bb363455bb83b30"
       }
     },
     {
@@ -1103,26 +1044,17 @@
       "status": "extended",
       "path": "academic-research/skills/deep-research/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deep-research/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deep-research/SKILL.md",
+        "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/research/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/research-ops/SKILL.md"
       ],
       "sha256": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319",
       "base_sha256": null,
       "files": {
         "SKILL.md": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319",
+        "knowledge-base/my-reference/evidence-lanes.md": "4636251ca14df4847075db0ea15202ff221ecf0ca94106bfaa22ac09a0387b05",
+        "knowledge-base/my-reference/primary-sources-and-notes.md": "c8615542c52e2564e9215b177e1cdb025b46709ec7732c1202d0f139ff2c537e",
         "knowledge-base/rules/use-built-in-web-tools-first.md": "38a04f3396f5c680f958d23e07b1ed466eef10d2ac99943bce821cd6d3d71501"
-      }
-    },
-    {
-      "skill": "academic-research/research-ops",
-      "status": "unchanged",
-      "path": "academic-research/skills/research-ops/SKILL.md",
-      "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/research-ops/SKILL.md"
-      ],
-      "sha256": "114d0e5480ce3ad263316c639ce0c401396e1d9fbec3cf15b3c962ae16f376db",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "114d0e5480ce3ad263316c639ce0c401396e1d9fbec3cf15b3c962ae16f376db"
       }
     },
     {
@@ -1215,28 +1147,17 @@
     },
     {
       "skill": "infrastructure/homelab-network-setup",
-      "status": "unchanged",
+      "status": "extended",
       "path": "infrastructure/skills/homelab-network-setup/SKILL.md",
       "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-setup/SKILL.md"
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-setup/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-readiness/SKILL.md"
       ],
       "sha256": "8104e87516857c7f773da9aba0dd13b61c3e490913adb4555d036614a9a937be",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "8104e87516857c7f773da9aba0dd13b61c3e490913adb4555d036614a9a937be"
-      }
-    },
-    {
-      "skill": "infrastructure/homelab-network-readiness",
-      "status": "unchanged",
-      "path": "infrastructure/skills/homelab-network-readiness/SKILL.md",
-      "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-readiness/SKILL.md"
-      ],
-      "sha256": "22ca735343716f296daa024c57128ceb6d5c38d54b3edb3045f6a9ef376a61f8",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "22ca735343716f296daa024c57128ceb6d5c38d54b3edb3045f6a9ef376a61f8"
+        "SKILL.md": "8104e87516857c7f773da9aba0dd13b61c3e490913adb4555d036614a9a937be",
+        "knowledge-base/my-reference/readiness.md": "fbc13a81c9747a4fe928fe8b33dfab68fd59519c15ab0cd30b89dd5b4c0fc6a6"
       }
     },
     {
@@ -1466,56 +1387,23 @@
     },
     {
       "skill": "security/security-review",
-      "status": "unchanged",
+      "status": "extended",
       "path": "security/skills/security-review/SKILL.md",
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/SKILL.md",
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/cloud-infrastructure-security.md"
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/cloud-infrastructure-security.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/django-security/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/laravel-security/SKILL.md",
+        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/springboot-security/SKILL.md"
       ],
       "sha256": "b9e8fec532aee270df810f980eb9b9f5a929bd5c0150c2b907e363e316252903",
       "base_sha256": null,
       "files": {
         "SKILL.md": "b9e8fec532aee270df810f980eb9b9f5a929bd5c0150c2b907e363e316252903",
-        "cloud-infrastructure-security.md": "e673fcbdde189944dfb87618817d823a730054af0f0370c4798cfee887105581"
-      }
-    },
-    {
-      "skill": "security/django-security",
-      "status": "unchanged",
-      "path": "security/skills/django-security/SKILL.md",
-      "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/django-security/SKILL.md"
-      ],
-      "sha256": "9bee68f0fd5ae193693745c1fdc99b6335d30f9b113aebe171fe3d675cf5ad8e",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "9bee68f0fd5ae193693745c1fdc99b6335d30f9b113aebe171fe3d675cf5ad8e"
-      }
-    },
-    {
-      "skill": "security/laravel-security",
-      "status": "unchanged",
-      "path": "security/skills/laravel-security/SKILL.md",
-      "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/laravel-security/SKILL.md"
-      ],
-      "sha256": "1300ff41c52cef3f868f651427aa331971c48a53fe1492e0024d0ae0468d3198",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "1300ff41c52cef3f868f651427aa331971c48a53fe1492e0024d0ae0468d3198"
-      }
-    },
-    {
-      "skill": "security/springboot-security",
-      "status": "unchanged",
-      "path": "security/skills/springboot-security/SKILL.md",
-      "source_urls": [
-        "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/springboot-security/SKILL.md"
-      ],
-      "sha256": "566ecf928bf76812d15efd62e2f00841652e1618f0a97d8dda93e1c247a162c5",
-      "base_sha256": null,
-      "files": {
-        "SKILL.md": "566ecf928bf76812d15efd62e2f00841652e1618f0a97d8dda93e1c247a162c5"
+        "cloud-infrastructure-security.md": "e673fcbdde189944dfb87618817d823a730054af0f0370c4798cfee887105581",
+        "knowledge-base/my-reference/django.md": "8f38206b3bf4e056f28b500bc609e6e23387119c5306a4264455f6a15f2fc714",
+        "knowledge-base/my-reference/laravel.md": "07ddd96bb81a41a8bf7d4052d79c6c10f58dc98394b98268d18769984341261b",
+        "knowledge-base/my-reference/spring-boot.md": "9aa7238a98691b766b582cfdf7f63f452507ddca09cc74d4d3132852d88662be"
       }
     },
     {
