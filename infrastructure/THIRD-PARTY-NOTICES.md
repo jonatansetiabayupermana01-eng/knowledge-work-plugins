@@ -58,7 +58,7 @@ SOFTWARE.
 
 ## HumanLayer
 
-Matt Pocock’s PR guide credits Dex Horthy and HumanLayer for the [show-me template](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md). The commit-and-pr skill adapts its evidence-first presentation.
+Matt Pocock’s PR guide credits Dex Horthy and HumanLayer for the [show-me template](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md). The engineering `pr` skill copies that guide with its CREDITS.md.
 
 ```text
 MIT License
@@ -88,7 +88,11 @@ SOFTWARE.
 
 - [infrastructure/deployment-patterns](skills/deployment-patterns/SKILL.md) — adapted - [ECC · deployment-patterns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deployment-patterns/SKILL.md)
 - [infrastructure/docker-patterns](skills/docker-patterns/SKILL.md) — adapted - [ECC · docker-patterns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/docker-patterns/SKILL.md)
-- [infrastructure/homelab-network-setup](skills/homelab-network-setup/SKILL.md) — adapted - [ECC · homelab-network-setup](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-setup/SKILL.md), [ECC · homelab-network-readiness](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-readiness/SKILL.md), [ECC · homelab-pihole-dns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-pihole-dns/SKILL.md), [ECC · homelab-vlan-segmentation](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-vlan-segmentation/SKILL.md), [ECC · homelab-wireguard-vpn](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-wireguard-vpn/SKILL.md)
+- [infrastructure/homelab-network-setup](skills/homelab-network-setup/SKILL.md) — copied - [ECC · homelab-network-setup](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-setup/SKILL.md)
+- [infrastructure/homelab-network-readiness](skills/homelab-network-readiness/SKILL.md) — copied - [ECC · homelab-network-readiness](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-network-readiness/SKILL.md)
+- [infrastructure/homelab-pihole-dns](skills/homelab-pihole-dns/SKILL.md) — copied - [ECC · homelab-pihole-dns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-pihole-dns/SKILL.md)
+- [infrastructure/homelab-vlan-segmentation](skills/homelab-vlan-segmentation/SKILL.md) — copied - [ECC · homelab-vlan-segmentation](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-vlan-segmentation/SKILL.md)
+- [infrastructure/homelab-wireguard-vpn](skills/homelab-wireguard-vpn/SKILL.md) — copied - [ECC · homelab-wireguard-vpn](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/homelab-wireguard-vpn/SKILL.md)
 - [infrastructure/kubernetes-patterns](skills/kubernetes-patterns/SKILL.md) — adapted - [ECC · kubernetes-patterns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/kubernetes-patterns/SKILL.md)
 - [infrastructure/network-config-validation](skills/network-config-validation/SKILL.md) — adapted - [ECC · network-config-validation](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-config-validation/SKILL.md)
 - [infrastructure/network-interface-health](skills/network-interface-health/SKILL.md) — adapted - [ECC · network-interface-health](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/network-interface-health/SKILL.md)

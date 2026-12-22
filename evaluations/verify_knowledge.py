@@ -63,6 +63,11 @@ for (const [text, component, file] of texts) {
 def check_fragment(entry, lang, code, f):
     mode = entry['parser']
     require(entry['reason'].strip() and lang == entry['language'], f)
+    if mode == 'locked-fragment':
+        # Upstream block mixing languages or loose snippets; no parser applies.
+        # The digest still fails the check when the block changes.
+        skipped[f'{lang} (locked fragment, not parsed)'] += 1
+        return
     if (lang, mode) == ('tsx', 'component-return'):
         tsx_batch.append([code, True, str(f)])
         return
@@ -215,10 +220,15 @@ for name in scope:
                 require((src,block) not in seen, 'Duplicate exception '+src)
                 seen.add((src,block))
                 check_fragment(note, lang, code, f)
-            if f.relative_to(root).as_posix() == 'product-management/skills/wayfinder/SKILL.md':
-                # Only this exact template row contains a link variable.
-                template = '- [<closed ticket title>](link): <one-line gist of the answer>'
-                require(content.splitlines().count(template) == 1, 'Wayfinder template changed')
+            # Upstream report templates whose only links are placeholders.
+            for template in {
+                'product-management/skills/wayfinder/SKILL.md':
+                    ['- [<closed ticket title>](link): <one-line gist of the answer>'],
+                'academic-research/skills/deep-research/SKILL.md':
+                    ['- Key point ([Source Name](url))', '- Supporting data ([Source Name](url))',
+                     '1. [Title](url) — [one-line summary]'],
+            }.get(f.relative_to(root).as_posix(), []):
+                require(content.splitlines().count(template) == 1, 'Link template changed: ' + template)
                 content = content.replace(template, '', 1)
             for url in re.findall(r'\]\(([^)]+)\)', content):
                 if url.startswith(('https:', 'http:', '#', 'mailto:')):

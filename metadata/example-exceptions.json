@@ -310,5 +310,89 @@
       "parser": "jsx-siblings",
       "reason": "Multiple JSX examples are shown side by side. Add a fragment around the siblings for parsing."
     }
+  },
+  "infrastructure/skills/homelab-wireguard-vpn/SKILL.md": {
+    "f7320e80dbf22748b6220b0333ffdbfb20fec232006e9186bc6e80df9e45809e": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "WireGuard client config (INI) shown inside a bash block after the key commands. No commands run."
+    },
+    "3e2adcac8f3a9821b5e7d797289d38951bf49f4cd5ec9481df9d4a2b20db4453": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "Compose YAML, prose, a script and a crontab line in one bash block. No commands run."
+    }
+  },
+  "security/skills/django-security/SKILL.md": {
+    "91c7920ddaaee5172ec16af259e9929fd90c35ce435d5187d11dafe6fa079aae": {
+      "language": "python",
+      "source": "affaan-m/ECC/skills/django-security/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "Python settings followed by a Django template and JavaScript in one python block. No commands run."
+    },
+    "83a1f339f719c8c3aaed615795b18d78855e9ccd24bc8e547ecd54e9a7e62f3c": {
+      "language": "python",
+      "source": "affaan-m/ECC/skills/django-security/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "Python settings followed by .env lines in one python block. No commands run."
+    }
+  },
+  "security/skills/laravel-security/SKILL.md": {
+    "06eb9cf71bbe5a55d6cddaa00f65ba1be9d446ebfc9e94567a6d63a0a39602a5": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/laravel-security/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": ".env lines followed by PHP in one bash block. No commands run."
+    },
+    "2a79185e8d8ded945bb1c4a166589cd783c1602f66596b753c05ba804f329adb": {
+      "language": "bash",
+      "source": "affaan-m/ECC/skills/laravel-security/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": ".env lines followed by PHP in one bash block. No commands run."
+    }
+  },
+  "design/skills/motion-advanced/SKILL.md": {
+    "919d547f58ae7e8dfbbbec0d31b2c3d645016940a2149a6692e1b782a2bf0133": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/motion-advanced/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "Loose TSX snippets: declarations followed by JSX elements with no enclosing component, or two alternative contexts side by side. Not one parseable module."
+    },
+    "8a6d6802472d6785c4d3451e55348f4da93d335d1a7c6887a4cdb90777e07c87": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/motion-advanced/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "Loose TSX snippets: declarations followed by JSX elements with no enclosing component, or two alternative contexts side by side. Not one parseable module."
+    },
+    "5cca7c6ab9e18c308a133d15da40186c6b7f09415d64a8325908cd4f5d476eb4": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/motion-advanced/SKILL.md",
+      "parser": "component-return",
+      "reason": "Component body excerpt that ends in a return statement; parsed with return allowed outside a function."
+    }
+  },
+  "design/skills/motion-foundations/SKILL.md": {
+    "2cfbd504d48aa012d4ccf177707590243150601aafc0c6f598762f9f4f5ae326": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/motion-foundations/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "Loose TSX snippets: declarations followed by JSX elements with no enclosing component, or two alternative contexts side by side. Not one parseable module."
+    }
+  },
+  "design/skills/motion-patterns/SKILL.md": {
+    "4889a2ba741daa9554392944a9bcfde6628205d1cea60319c16bd911eefd7463": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/motion-patterns/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "Loose TSX snippets: declarations followed by JSX elements with no enclosing component, or two alternative contexts side by side. Not one parseable module."
+    },
+    "c2516398a4e6ff56b09f421dda80b7f8b518f1e3a5a6a8c85e3771c55dc88d9c": {
+      "language": "tsx",
+      "source": "affaan-m/ECC/skills/motion-patterns/SKILL.md",
+      "parser": "locked-fragment",
+      "reason": "Loose TSX snippets: declarations followed by JSX elements with no enclosing component, or two alternative contexts side by side. Not one parseable module."
+    }
   }
 }

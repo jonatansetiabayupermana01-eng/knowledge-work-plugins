@@ -11,6 +11,36 @@
       "SKILL.md": "affaan-m/ECC/skills/docker-patterns/SKILL.md"
     }
   },
+  "infrastructure/homelab-network-readiness": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md"
+    }
+  },
+  "infrastructure/homelab-network-setup": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/homelab-network-setup/SKILL.md"
+    }
+  },
+  "infrastructure/homelab-pihole-dns": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/homelab-pihole-dns/SKILL.md"
+    }
+  },
+  "infrastructure/homelab-vlan-segmentation": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/homelab-vlan-segmentation/SKILL.md"
+    }
+  },
+  "infrastructure/homelab-wireguard-vpn": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md"
+    }
+  },
   "infrastructure/kubernetes-patterns": {
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/kubernetes-patterns/SKILL.md",

@@ -1,26 +1,17 @@
 ---
 name: implement
-description: Implement an explicitly selected spec or set of tickets in the current workspace, test the changes and review the resulting diff.
+description: "Implement a piece of work based on a spec or set of tickets."
 disable-model-invocation: true
-argument-hint: "<spec, ticket IDs or acceptance criteria>"
 ---
 
-# Implement a spec
+Implement the work described by the user in the spec or tickets.
 
-Work from the supplied spec or accessible tickets. Text pasted by the user is sufficient. If a ticket ID is ambiguous, resolve its project and title before editing.
+If the user passes a ticket reference, fetch it (and its spec, if any) from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
 
-## Map the work
+Call the Skill tool with "tdd" where possible, at pre-agreed seams.
 
-Read project instructions, inspect the current changes and preserve unrelated work. For each requested outcome, identify an observable acceptance check and any prerequisite. Start with an unblocked item. If a dependency is unavailable or circular, record the blocker and continue independent work.
+Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
-For example, when a report needs a new CSV field, settle its name and missing-value rule before changing the writer. A separate typo fix can proceed while the field contract is unresolved.
+Once done, commit your work to the current branch.
 
-## Implement and verify
-
-1. Follow [testing-strategy](../testing-strategy/SKILL.md). For a behavior change, reproduce the failure or add a focused test. Confirm the failure reaches the intended assertion.
-2. Make the smallest change that meets the criterion. Rerun the check, refactor if useful and recheck. Use the result to decide which dependent item can proceed.
-3. Run the applicable project checks against the combined changes. Inspect the diff using [code-review](../code-review/SKILL.md). Fix confirmed regressions and rerun the affected tests.
-
-## Report
-
-Map each ticket or criterion to changed files, evidence and remaining gaps. Distinguish a local test result from deployed behavior. Leave commits, pushes, PRs and tracker updates to explicit user instructions.
+Then call the Skill tool with "code-review" to review all commits made in this session. Commit any fixes on top.

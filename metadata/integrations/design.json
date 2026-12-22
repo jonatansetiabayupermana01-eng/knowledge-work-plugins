@@ -44,6 +44,24 @@
       "scripts/check-evidence.js": "affaan-m/ECC/skills/frontend-design-direction/scripts/check-evidence.js"
     }
   },
+  "design/motion-advanced": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/motion-advanced/SKILL.md"
+    }
+  },
+  "design/motion-foundations": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/motion-foundations/SKILL.md"
+    }
+  },
+  "design/motion-patterns": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/motion-patterns/SKILL.md"
+    }
+  },
   "design/research-synthesis": {
     "mode": "copy",
     "managed": {

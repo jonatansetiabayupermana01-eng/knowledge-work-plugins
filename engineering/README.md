@@ -156,7 +156,9 @@ The plugin will ask you for this information interactively if it's not configure
 | [system-design](skills/system-design/SKILL.md) | Design systems, services, and architectures. |
 | [tech-debt](skills/tech-debt/SKILL.md) | Identify, categorize, and prioritize technical debt. |
 | [testing-strategy](skills/testing-strategy/SKILL.md) | Design a test plan and verify the change before a pull request. |
-| [commit-and-pr](skills/commit-and-pr/SKILL.md) | Draft a commit message or pull request from the appropriate Git diff. |
-| [implement](skills/implement/SKILL.md) | Manual only. `/engineering:implement` · Implement a specification or ticket with tests and local review. |
+| [pr](skills/pr/SKILL.md) | Use when writing a PR body. |
+| [conventional-commit-review](skills/conventional-commit-review/SKILL.md) | Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and length. |
+| [implement](skills/implement/SKILL.md) | Manual only. `/engineering:implement` · Implement a piece of work based on a spec or set of tickets. |
+| [implement-spec](skills/implement-spec/SKILL.md) | Manual only. `/engineering:implement-spec` · Implement the result of /to-spec and /to-tickets in code. |
 
 See [source credits](THIRD-PARTY-NOTICES.md).
