@@ -43,9 +43,9 @@ class KnowledgeBaseHook(unittest.TestCase):
                     self.assertIn('${CLAUDE_PLUGIN_ROOT}/hooks/inject_rules.py', command)
                 self.assertEqual(config['hooks']['PreToolUse'][0]['matcher'], 'Skill')
 
-    def run_hook(self, plugin, skill, trust_file=None):
+    def run_hook(self, plugin, skill, trust_file=None, name=None):
         event = {'hook_event_name': 'PreToolUse', 'tool_name': 'Skill',
-                 'tool_input': {'skill': f'{plugin}:{skill}'}}
+                 'tool_input': {'skill': name or f'{plugin}:{skill}'}}
         # An empty HOME, so a trust file on the machine running the tests cannot change them.
         env = {'PATH': os.environ.get('PATH', ''), 'HOME': tempfile.mkdtemp()}
         if trust_file:
@@ -64,6 +64,19 @@ class KnowledgeBaseHook(unittest.TestCase):
 
     def test_silent_for_skill_without_knowledge_base(self):
         self.assertIsNone(self.run_hook('data', 'sql-queries'))
+
+    def test_skills_with_a_knowledge_base_have_unique_short_names(self):
+        # The hook serves short names, so a same-named skill in another plugin would get these rules.
+        for skill in SKILLS:
+            with self.subTest(skill=skill.relative_to(ROOT).as_posix()):
+                twins = [p.parents[2].name for p in ROOT.glob(f'*/skills/{skill.name}/SKILL.md')
+                         if p.parent != skill]
+                self.assertEqual(twins, [], f'rename one of them, for example to {skill.parents[1].name}-{skill.name}')
+
+    def test_short_skill_name(self):
+        # Claude may invoke a plugin skill by its short name; the real test on 2026-12-22 saw it.
+        self.assertIn('replaces upstream line', self.run_hook('data', None, name='pytorch-patterns'))
+        self.assertIsNone(self.run_hook('data', None, name='design:pytorch-patterns'))
 
     def test_trust_check_withholds_rules_when_it_fails(self):
         # data/ ships no kb-manifest.json yet, so a configured trust file must fail closed.
