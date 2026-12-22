@@ -936,7 +936,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/grasp-ai/grasp-mcp-plugin.git",
-        "sha": "41e742e87956a8921acb88f73fef06b4c3ec8d5d"
+        "sha": "ce0ca481b9bcd742c4237982f8e032dbc5082c95"
       },
       "homepage": "https://www.grasp-ai.com/"
     },
