@@ -990,7 +990,7 @@
         "url": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations.git",
         "path": "claude",
         "ref": "main",
-        "sha": "1172d9ceac8acda0b722f8d16ce8b27422a11906"
+        "sha": "b24ef2a307801d59b4174e4fd7b018d8ca3985fc"
       },
       "homepage": "https://docs.tinyfish.ai"
     },
