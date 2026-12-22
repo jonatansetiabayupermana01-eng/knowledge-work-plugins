@@ -43,7 +43,7 @@
   "data/machine-learning": {
     "mode": "reference",
     "managed": {
-      "SKILL.md": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+      "SKILL.md": "suroto-kuncoro/work-plugins/data/skills/machine-learning/SKILL.md",
       "references/ecc-mle-workflow.md": "affaan-m/ECC/skills/mle-workflow/SKILL.md"
     }
   },
@@ -88,7 +88,7 @@
   "data/validate-model": {
     "mode": "local",
     "managed": {
-      "SKILL.md": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md"
+      "SKILL.md": "suroto-kuncoro/work-plugins/data/skills/validate-model/SKILL.md"
     }
   },
   "data/write-query": {

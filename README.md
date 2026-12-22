@@ -7,7 +7,7 @@ Plugins that turn Claude into a specialist for your role, team, and company. Bui
 
 ## About this fork
 
-This is a community fork of [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), maintained by [jonatansetiabayupermana01-eng](https://github.com/jonatansetiabayupermana01-eng). The rest of this README follows the upstream README. This section lists what differs here. The note above describes the upstream repository; this fork also carries the plugins and skill changes below.
+This is a community fork of [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), maintained by [suroto-kuncoro](https://github.com/suroto-kuncoro). The rest of this README follows the upstream README. This section lists what differs here. The note above describes the upstream repository; this fork also carries the plugins and skill changes below.
 
 Start with the installed skill. The [maintenance guide](MAINTENANCE.md) lists upstream sources, required local rules and examples loaded only when needed. The [audit](metadata/skill-audit.json) tracks changes by file.
 
@@ -125,7 +125,7 @@ Install plugins from [claude.com/plugins](https://claude.com/plugins/).
 
 ```bash
 # Add the marketplace first
-claude plugin marketplace add jonatansetiabayupermana01-eng/knowledge-work-plugins
+claude plugin marketplace add suroto-kuncoro/work-plugins
 
 # Then install a specific plugin
 claude plugin install sales@work-plugins
