@@ -40,9 +40,9 @@ class KnowledgeBaseHook(unittest.TestCase):
                     self.assertIn('${CLAUDE_PLUGIN_ROOT}/hooks/inject_rules.py', command)
                 self.assertEqual(config['hooks']['PreToolUse'][0]['matcher'], 'Skill')
 
-    def run_hook(self, plugin, skill):
+    def run_hook(self, plugin, skill, name=None):
         event = {'hook_event_name': 'PreToolUse', 'tool_name': 'Skill',
-                 'tool_input': {'skill': f'{plugin}:{skill}'}}
+                 'tool_input': {'skill': name or f'{plugin}:{skill}'}}
         out = subprocess.run(
             [sys.executable, '-I', '-B', str(ROOT / plugin / 'hooks/inject_rules.py'),
              '--skills-root', str(ROOT / plugin / 'skills'), '--plugin-name', plugin],
@@ -57,6 +57,11 @@ class KnowledgeBaseHook(unittest.TestCase):
 
     def test_silent_for_skill_without_knowledge_base(self):
         self.assertIsNone(self.run_hook('data', 'sql-queries'))
+
+    def test_short_skill_name(self):
+        # Claude may invoke a plugin skill by its short name; the real test on 2026-12-22 saw it.
+        self.assertIn('replaces upstream line', self.run_hook('data', None, 'pytorch-patterns'))
+        self.assertIsNone(self.run_hook('data', None, 'design:pytorch-patterns'))
 
 
 if __name__ == '__main__':
