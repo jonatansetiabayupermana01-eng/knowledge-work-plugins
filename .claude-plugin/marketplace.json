@@ -820,7 +820,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/datarobot-oss/datarobot-agent-skills.git",
-        "sha": "53a4dacc6b55f4fe3ab4840829ebf2d1ea1477dc"
+        "sha": "efb9f0a2ea8c6ea190486d75d4824b56b927a7ce"
       },
       "homepage": "https://datarobot.com"
     },
