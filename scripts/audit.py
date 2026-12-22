@@ -118,7 +118,7 @@ def audit(fetch=False):
                 match=next((x for x in links if raw[x]==data),None)
             if match and raw[match]==data:continue
             changes[name]={'against':match,**delta(raw[match] if match else b'',data)}
-        status=('custom' if repo.startswith('jonatansetiabayupermana01-eng/') else
+        status=('custom' if repo.startswith('suroto-kuncoro/') else
                 'composed' if entry['status']=='adapted' and len(entry['source_urls'])>1 else
                 'upstream' if not changes else 'extended' if entry['status']=='extended' else 'patched')
         row=dict(skill=key,path=entry['path'],status=status,registry_status=entry['status'],

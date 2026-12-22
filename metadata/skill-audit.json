@@ -570,16 +570,16 @@
       "path": "data/skills/machine-learning/SKILL.md",
       "status": "custom",
       "registry_status": "extended",
-      "comparison_base": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+      "comparison_base": "suroto-kuncoro/work-plugins/data/skills/machine-learning/SKILL.md",
       "commit": "0a5c5c05677c70c3add9caa817c2514121769417",
       "origins": [
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+        "suroto-kuncoro/work-plugins/data/skills/machine-learning/SKILL.md",
         "affaan-m/ECC/skills/mle-workflow/SKILL.md",
         "affaan-m/ECC/skills/ml-adoption-playbook/SKILL.md",
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/models.md",
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/runner.md",
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/splits.md",
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py"
+        "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/models.md",
+        "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/runner.md",
+        "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/splits.md",
+        "suroto-kuncoro/work-plugins/data/skills/machine-learning/scripts/compare.py"
       ],
       "licenses": [
         "Apache-2.0",
@@ -595,7 +595,7 @@
       },
       "changes": {
         "SKILL.md": {
-          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+          "against": "suroto-kuncoro/work-plugins/data/skills/machine-learning/SKILL.md",
           "added": 11,
           "removed": 6,
           "old_bytes": 2189,
@@ -616,14 +616,14 @@
           "new_bytes": 1120
         },
         "references/models.md": {
-          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/models.md",
+          "against": "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/models.md",
           "added": 4,
           "removed": 0,
           "old_bytes": 2532,
           "new_bytes": 2650
         },
         "scripts/compare.py": {
-          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py",
+          "against": "suroto-kuncoro/work-plugins/data/skills/machine-learning/scripts/compare.py",
           "added": 18,
           "removed": 5,
           "old_bytes": 11756,
@@ -955,14 +955,14 @@
       "path": "data/skills/validate-model/SKILL.md",
       "status": "custom",
       "registry_status": "extended",
-      "comparison_base": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md",
+      "comparison_base": "suroto-kuncoro/work-plugins/data/skills/validate-model/SKILL.md",
       "commit": "0a5c5c05677c70c3add9caa817c2514121769417",
       "origins": [
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md",
+        "suroto-kuncoro/work-plugins/data/skills/validate-model/SKILL.md",
         "affaan-m/ECC/skills/mle-workflow/SKILL.md",
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md",
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/replay.md",
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py"
+        "suroto-kuncoro/work-plugins/data/skills/validate-model/references/audit.md",
+        "suroto-kuncoro/work-plugins/data/skills/validate-model/references/replay.md",
+        "suroto-kuncoro/work-plugins/data/skills/validate-model/scripts/replay.py"
       ],
       "licenses": [
         "Apache-2.0",
@@ -978,7 +978,7 @@
       },
       "changes": {
         "SKILL.md": {
-          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md",
+          "against": "suroto-kuncoro/work-plugins/data/skills/validate-model/SKILL.md",
           "added": 4,
           "removed": 4,
           "old_bytes": 1810,
@@ -992,14 +992,14 @@
           "new_bytes": 838
         },
         "references/audit.md": {
-          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md",
+          "against": "suroto-kuncoro/work-plugins/data/skills/validate-model/references/audit.md",
           "added": 4,
           "removed": 0,
           "old_bytes": 2571,
           "new_bytes": 2663
         },
         "scripts/replay.py": {
-          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py",
+          "against": "suroto-kuncoro/work-plugins/data/skills/validate-model/scripts/replay.py",
           "added": 22,
           "removed": 1,
           "old_bytes": 11116,
@@ -4249,10 +4249,10 @@
       "path": "productivity/skills/prompt-enhancer/SKILL.md",
       "status": "custom",
       "registry_status": "original",
-      "comparison_base": "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md",
+      "comparison_base": "suroto-kuncoro/work-plugins/productivity/skills/prompt-enhancer/SKILL.md",
       "commit": "99c6822e26936163e96b509afedf8f915f8890e6",
       "origins": [
-        "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md"
+        "suroto-kuncoro/work-plugins/productivity/skills/prompt-enhancer/SKILL.md"
       ],
       "licenses": [
         "Apache-2.0"
@@ -4267,7 +4267,7 @@
       },
       "changes": {
         "SKILL.md": {
-          "against": "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md",
+          "against": "suroto-kuncoro/work-plugins/productivity/skills/prompt-enhancer/SKILL.md",
           "added": 1,
           "removed": 1,
           "old_bytes": 4341,

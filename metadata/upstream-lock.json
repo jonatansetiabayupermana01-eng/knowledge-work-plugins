@@ -18,7 +18,7 @@
       "commit": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
       "license": "MIT"
     },
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins": {
+    "suroto-kuncoro/work-plugins": {
       "commit": "0a5c5c05677c70c3add9caa817c2514121769417",
       "license": "Apache-2.0"
     },
@@ -154,15 +154,15 @@
     "anthropics/knowledge-work-plugins/productivity/skills/update/SKILL.md": "27dbb2c732a9140ea3f01da6cdf7e533df5e75e9614c80e7e356c8f39c959799",
     "humanlayer/skills/LICENSE": "5f13c18ea00ea5c1384f41745feeca774079164f7f59a92e4ac0899ad217b26f",
     "humanlayer/skills/plugins/show-me/skills/show-me/SKILL.md": "434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md": "1512911499380652a5b38ec5da9a749985cdb46ebbd8d7517f296e5701699588",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/models.md": "4967269ae3d2279c12940e91d2929073af7e325b5ae2abbdaf43c9899c28131b",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/runner.md": "e5ff91bb3a22a97816f2176f85fca6e55b5d4e7555cb218aa9dcf87a3fc254ab",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/splits.md": "7ece9d048ff6529670b8fcbef0aa9a5356a0ab0bde3cdfae88852fdd4ce07d94",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py": "8aed60bf4c1cc1b3a8b07ac4b993230e45d9a06aafb45e11a57266a9c0a43983",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md": "d56ff3089712ca4694eb60fb1c7c349fe52ea4bb018b1e025610d8a68898f6c0",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md": "31f8a236871b4d877d79bd8c49470131af54c575b85a324e1790a4ec03a1c542",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/replay.md": "97bbee5b7caf8fd772492ab8c633613b060c3fdf47c8ba873acbb49dc02afdb2",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py": "5da1a818c16f1cec4c14819d9c8010cc47bd2d5cdd23edf9deebf3a9b81b6b36",
+    "suroto-kuncoro/work-plugins/data/skills/machine-learning/SKILL.md": "1512911499380652a5b38ec5da9a749985cdb46ebbd8d7517f296e5701699588",
+    "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/models.md": "4967269ae3d2279c12940e91d2929073af7e325b5ae2abbdaf43c9899c28131b",
+    "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/runner.md": "e5ff91bb3a22a97816f2176f85fca6e55b5d4e7555cb218aa9dcf87a3fc254ab",
+    "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/splits.md": "7ece9d048ff6529670b8fcbef0aa9a5356a0ab0bde3cdfae88852fdd4ce07d94",
+    "suroto-kuncoro/work-plugins/data/skills/machine-learning/scripts/compare.py": "8aed60bf4c1cc1b3a8b07ac4b993230e45d9a06aafb45e11a57266a9c0a43983",
+    "suroto-kuncoro/work-plugins/data/skills/validate-model/SKILL.md": "d56ff3089712ca4694eb60fb1c7c349fe52ea4bb018b1e025610d8a68898f6c0",
+    "suroto-kuncoro/work-plugins/data/skills/validate-model/references/audit.md": "31f8a236871b4d877d79bd8c49470131af54c575b85a324e1790a4ec03a1c542",
+    "suroto-kuncoro/work-plugins/data/skills/validate-model/references/replay.md": "97bbee5b7caf8fd772492ab8c633613b060c3fdf47c8ba873acbb49dc02afdb2",
+    "suroto-kuncoro/work-plugins/data/skills/validate-model/scripts/replay.py": "5da1a818c16f1cec4c14819d9c8010cc47bd2d5cdd23edf9deebf3a9b81b6b36",
     "mattpocock/skills/LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "mattpocock/skills/skills/engineering/code-review/SKILL.md": "a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81",
     "mattpocock/skills/skills/engineering/codebase-design/SKILL.md": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
@@ -192,7 +192,7 @@
     "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/examples/DESIGN.md": "9a14478effd073d9fefc1f0e1084aab299078603d248406f1381462cd5a01c26",
     "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/scripts/extract-live-url.mjs": "6b84892bf7799d22609d0a02e4aae4b5faac45556dd1ad2822c0536c47565576",
     "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/tests/extract-live-url.test.mjs": "5965befd8b917255bd13baf6486c6a86239b9b739a6c2976d4f90f720f33a292",
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "bdd05f8a4bb7d251bb7ad4ed384d600c8feaf63a75f1e890db3fc4c1b2960c6f",
+    "suroto-kuncoro/work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "bdd05f8a4bb7d251bb7ad4ed384d600c8feaf63a75f1e890db3fc4c1b2960c6f",
     "mattpocock/skills/skills/productivity/writing-for-agents/SKILL-MECHANICS.md": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059",
     "affaan-m/ECC/skills/manim-video/assets/network_graph_scene.py": "5d8ef9a5c55b244610a910229d195b10a5bb0b7d7e2add584b9915be6aa8a306",
     "mattpocock/skills/skills/productivity/teach/LEARNING-RECORD-FORMAT.md": "30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf",
@@ -296,13 +296,13 @@
       "anthropics/knowledge-work-plugins/data/skills/explore-data/SKILL.md"
     ],
     "data/machine-learning": [
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/SKILL.md",
+      "suroto-kuncoro/work-plugins/data/skills/machine-learning/SKILL.md",
       "affaan-m/ECC/skills/mle-workflow/SKILL.md",
       "affaan-m/ECC/skills/ml-adoption-playbook/SKILL.md",
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/models.md",
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/runner.md",
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/references/splits.md",
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/machine-learning/scripts/compare.py"
+      "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/models.md",
+      "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/runner.md",
+      "suroto-kuncoro/work-plugins/data/skills/machine-learning/references/splits.md",
+      "suroto-kuncoro/work-plugins/data/skills/machine-learning/scripts/compare.py"
     ],
     "data/pytorch-patterns": [
       "affaan-m/ECC/skills/pytorch-patterns/SKILL.md"
@@ -325,11 +325,11 @@
       "affaan-m/ECC/skills/metric-reconciliation/scripts/bridge_check.py"
     ],
     "data/validate-model": [
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/SKILL.md",
+      "suroto-kuncoro/work-plugins/data/skills/validate-model/SKILL.md",
       "affaan-m/ECC/skills/mle-workflow/SKILL.md",
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/audit.md",
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/references/replay.md",
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/data/skills/validate-model/scripts/replay.py"
+      "suroto-kuncoro/work-plugins/data/skills/validate-model/references/audit.md",
+      "suroto-kuncoro/work-plugins/data/skills/validate-model/references/replay.md",
+      "suroto-kuncoro/work-plugins/data/skills/validate-model/scripts/replay.py"
     ],
     "data/write-query": [
       "anthropics/knowledge-work-plugins/data/skills/write-query/SKILL.md"
@@ -662,11 +662,11 @@
       "google-labs-code/stitch-skills/plugins/stitch-design/skills/extract-design-md/tests/extract-live-url.test.mjs"
     ],
     "productivity/prompt-enhancer": [
-      "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md"
+      "suroto-kuncoro/work-plugins/productivity/skills/prompt-enhancer/SKILL.md"
     ]
   },
   "revisions": {
-    "jonatansetiabayupermana01-eng/knowledge-work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "99c6822e26936163e96b509afedf8f915f8890e6",
+    "suroto-kuncoro/work-plugins/productivity/skills/prompt-enhancer/SKILL.md": "99c6822e26936163e96b509afedf8f915f8890e6",
     "affaan-m/ECC/skills/verification-loop/SKILL.md": "794513ac4b188d2bca645a9e44e258c89c8ba92e"
   }
 }
