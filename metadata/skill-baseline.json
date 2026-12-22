@@ -2,8 +2,8 @@
   "snapshot": "83d6b333806148cd578fdd648a76f4726f7abc4f",
   "tokenizer": "anthropics/anthropic-tokenizer-typescript/4d75e64d32fe5cd2b5a24d954242f9fab12e8b4b/claude.json",
   "guide_tokens": 114899,
-  "description_tokens": 4495,
-  "automatic_description_tokens": 4419,
+  "description_tokens": 5423,
+  "automatic_description_tokens": 5340,
   "lexical_review": [
     [
       "design/research-synthesis",
@@ -12,6 +12,50 @@
     ]
   ],
   "skills": {
+    "academic-research/deep-research": [
+      81,
+      1596
+    ],
+    "academic-research/research": [
+      49,
+      192
+    ],
+    "academic-research/research-ops": [
+      37,
+      833
+    ],
+    "academic-research/scholar-evaluation": [
+      36,
+      436
+    ],
+    "academic-research/scientific-db-openalex-database": [
+      67,
+      1958
+    ],
+    "academic-research/scientific-db-pubmed-database": [
+      52,
+      1432
+    ],
+    "academic-research/scientific-db-uspto-database": [
+      48,
+      1606
+    ],
+    "academic-research/scientific-thinking-literature-review": [
+      57,
+      1308
+    ],
+    "ai-engineering/agent-architecture-audit": [
+      35,
+      315
+    ],
+    "ai-engineering/agent-eval": [
+      44,
+      464
+    ],
+    "ai-engineering/eval-harness": [
+      39,
+      387
+    ],
     "cowork-plugin-management/cowork-plugin-customizer": [
       51,
       2318
@@ -108,13 +152,25 @@
       48,
       1509
     ],
+    "design/extract-design-md": [
+      53,
+      5089
+    ],
     "design/frontend-design-direction": [
       50,
       343
     ],
-    "design/motion-design": [
-      52,
-      311
+    "design/motion-advanced": [
+      75,
+      5214
+    ],
+    "design/motion-foundations": [
+      71,
+      2718
+    ],
+    "design/motion-patterns": [
+      71,
+      3691
     ],
     "design/research-synthesis": [
       53,
@@ -144,13 +200,13 @@
       55,
       1101
     ],
-    "engineering/commit-and-pr": [
-      31,
-      471
-    ],
     "engineering/contract-first": [
       45,
       450
+    ],
+    "engineering/conventional-commit-review": [
+      46,
+      1135
     ],
     "engineering/database-migrations": [
       47,
@@ -169,8 +225,12 @@
       467
     ],
     "engineering/implement": [
-      23,
-      369
+      14,
+      173
+    ],
+    "engineering/implement-spec": [
+      16,
+      672
     ],
     "engineering/incident-response": [
       56,
@@ -179,6 +239,10 @@
     "engineering/mcp-server-patterns": [
       43,
       481
+    ],
+    "engineering/pr": [
+      7,
+      1109
     ],
     "engineering/prototype": [
       56,
@@ -223,6 +287,66 @@
     "enterprise-search/source-management": [
       33,
       1467
+    ],
+    "infrastructure/deployment-patterns": [
+      44,
+      442
+    ],
+    "infrastructure/docker-patterns": [
+      37,
+      513
+    ],
+    "infrastructure/homelab-network-readiness": [
+      79,
+      1829
+    ],
+    "infrastructure/homelab-network-setup": [
+      63,
+      1195
+    ],
+    "infrastructure/homelab-pihole-dns": [
+      76,
+      2661
+    ],
+    "infrastructure/homelab-vlan-segmentation": [
+      86,
+      3029
+    ],
+    "infrastructure/homelab-wireguard-vpn": [
+      56,
+      3050
+    ],
+    "infrastructure/kubernetes-patterns": [
+      35,
+      474
+    ],
+    "infrastructure/network-config-validation": [
+      27,
+      409
+    ],
+    "infrastructure/network-interface-health": [
+      27,
+      407
+    ],
+    "infrastructure/terraform-patterns": [
+      36,
+      431
+    ],
+    "multimedia/blender-motion-state-inspection": [
+      38,
+      666
+    ],
+    "multimedia/manim-video": [
+      24,
+      492
+    ],
+    "multimedia/remotion-video-creation": [
+      39,
+      652
+    ],
+    "multimedia/video-editing": [
+      42,
+      560
     ],
     "product-management/competitive-brief": [
       47,
@@ -276,6 +400,10 @@
       58,
       344
     ],
+    "productivity/prompt-enhancer": [
+      58,
+      1056
+    ],
     "productivity/start": [
       55,
       1344
@@ -296,93 +424,29 @@
       56,
       1359
     ],
-    "academic-research/literature-review": [
-      45,
-      654
-    ],
-    "academic-research/research": [
-      41,
-      496
-    ],
-    "academic-research/scholar-evaluation": [
-      36,
-      436
-    ],
-    "ai-engineering/agent-architecture-audit": [
-      35,
-      315
-    ],
-    "ai-engineering/agent-eval": [
-      44,
-      464
-    ],
-    "ai-engineering/eval-harness": [
-      39,
-      387
-    ],
-    "infrastructure/deployment-patterns": [
-      44,
-      442
-    ],
-    "infrastructure/docker-patterns": [
-      37,
-      513
-    ],
-    "infrastructure/homelab-network-setup": [
-      61,
-      547
-    ],
-    "infrastructure/kubernetes-patterns": [
-      35,
-      474
-    ],
-    "infrastructure/network-config-validation": [
-      27,
-      409
-    ],
-    "infrastructure/network-interface-health": [
-      27,
-      407
-    ],
-    "infrastructure/terraform-patterns": [
-      36,
-      431
-    ],
-    "multimedia/blender-motion-state-inspection": [
-      38,
-      666
-    ],
-    "multimedia/manim-video": [
-      24,
-      492
-    ],
-    "multimedia/remotion-video-creation": [
-      39,
-      652
-    ],
-    "multimedia/video-editing": [
-      42,
-      560
-    ],
     "security/agent-security-hardening": [
       32,
       427
+    ],
+    "security/django-security": [
+      41,
+      4618
+    ],
+    "security/laravel-security": [
+      55,
+      7277
     ],
     "security/mcp-dependency-review": [
       49,
       513
     ],
     "security/security-review": [
-      49,
-      644
+      27,
+      5433
     ],
-    "design/extract-design-md": [
-      53,
-      5089
-    ],
-    "productivity/prompt-enhancer": [
-      58,
-      1056
+    "security/springboot-security": [
+      56,
+      2101
     ]
   }
 }

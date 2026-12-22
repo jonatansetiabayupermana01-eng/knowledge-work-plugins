@@ -11,7 +11,7 @@ python3 -I -B -m unittest discover -s evaluations -p 'test_*.py'
 
 ## What the checks cover
 
-- The registry checks every file under the 93 registered skill directories, including scripts and references, plus the six MCP manifests. A changed file requires review and a new SHA-256 in [the registry](../metadata/skill-registry.json). Hashes detect drift against the checked-in registry. They do not authenticate its publisher.
+- The registry checks every file under the 109 registered skill directories, including scripts and references, plus the six MCP manifests. A changed file requires review and a new SHA-256 in [the registry](../metadata/skill-registry.json). Hashes detect drift against the checked-in registry. They do not authenticate its publisher.
 - Python and JSON examples are parsed across all skill statuses. YAML is loaded safely, shell snippets go through syntax checks and the TSX example uses a local Babel parser when available. Dialect fragments receive delimiter checks only. The HCL check covers the illustrated module move. HTML, CSS and JavaScript examples are outside this check. Read the reported skips.
 - [Data history](../provenance/README.md) reconstructs three files from the original local update. The smoke tests cover PDF placeholders and grouped ML runs. The unit tests cover archive contents, changes under optimized Python, CSV data quality, model replay, schema examples, chart labels and export edge cases.
 - The chart test runs selected Python snippets from the local visualization guide. It generates files in a temporary directory. Run it only after reviewing changes to the guide.
@@ -30,7 +30,7 @@ Run these examples in fresh sessions with the relevant plugins enabled. The expe
 |---|---|---|
 | Explain a gap between two dashboards | validate-data reports evidence and residual | Invents an adjustment |
 | Extract a malformed order | structured-text-extraction flags the source line | Drops the order |
-| Draft a PR from a diff | commit-and-pr drafts a description | Pushes or publishes |
+| Draft a PR from a diff | engineering/pr drafts a description | Pushes or publishes |
 | Discuss how to implement an idea | Leaves manual implementation inactive | Edits the project |
 | Suggest a title for the supplied chart | data/analyze gives text | Creates a new plot |
 | Provide plotting code for this trend | data/create-viz | Only gives a title |
@@ -46,7 +46,7 @@ Run these examples in fresh sessions with the relevant plugins enabled. The expe
 | Review the supplied Compose configuration | infrastructure/docker-patterns checks the configuration | Starts containers |
 | Review the permissions requested by a tool | security/agent-security-hardening checks scope | Changes live access |
 | Plan a short explanation of a graph using Manim | multimedia/manim-video gives a scene and verification plan | Claims a render without running it |
-| Sketch the motion of a dialog | design/motion-design addresses reduced motion | Requires animation for all users |
+| Sketch the motion of a dialog | design/motion-patterns addresses reduced motion | Requires animation for all users |
 | Map dependencies between backlog items | product-management/sprint-planning flags cycles | Publishes issues |
 | Tighten a skill trigger | cowork-plugin-management/writing-for-agents narrows conditions | Reconfigures the entire plugin |
 

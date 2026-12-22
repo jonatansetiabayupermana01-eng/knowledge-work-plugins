@@ -62,7 +62,7 @@ The design extract-design-md skill is modified from [Stitch extract-design-md](h
 
 ## HumanLayer
 
-Matt Pocock’s PR guide credits Dex Horthy and HumanLayer for the [show-me template](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md). The commit-and-pr skill adapts its evidence-first presentation.
+Matt Pocock’s PR guide credits Dex Horthy and HumanLayer for the [show-me template](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md). The engineering `pr` skill copies that guide with its CREDITS.md.
 
 ```text
 MIT License
@@ -92,5 +92,7 @@ SOFTWARE.
 
 - [design/accessibility-review](skills/accessibility-review/SKILL.md) — extended - [ECC · accessibility](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/accessibility/SKILL.md)
 - [design/frontend-design-direction](skills/frontend-design-direction/SKILL.md) — adapted - [ECC · frontend-design-direction](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/frontend-design-direction/SKILL.md)
-- [design/motion-design](skills/motion-design/SKILL.md) — adapted - [ECC · motion-foundations](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-foundations/SKILL.md), [ECC · motion-patterns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-patterns/SKILL.md), [ECC · motion-advanced](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-advanced/SKILL.md)
+- [design/motion-foundations](skills/motion-foundations/SKILL.md) — copied - [ECC · motion-foundations](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-foundations/SKILL.md)
+- [design/motion-patterns](skills/motion-patterns/SKILL.md) — copied - [ECC · motion-patterns](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-patterns/SKILL.md)
+- [design/motion-advanced](skills/motion-advanced/SKILL.md) — copied - [ECC · motion-advanced](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/motion-advanced/SKILL.md)
 - [design/extract-design-md](skills/extract-design-md/SKILL.md) — extended - [Stitch · extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/10b1e077b1f59054af29a3bce87988741f4784e3/plugins/stitch-design/skills/extract-design-md/SKILL.md)

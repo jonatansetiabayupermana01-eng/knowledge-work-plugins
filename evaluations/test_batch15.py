@@ -39,7 +39,10 @@ class InstalledGuides(unittest.TestCase):
                 with self.subTest(skill=key):
                     seen.add(slug)
                     self.assertEqual(lock['skills'][key][0],source)
-                    self.assertEqual(rule['mode'], 'patch')
+                    # copy: verbatim upstream (the split guides); patch: upstream plus a stored patch.
+                    self.assertIn(rule['mode'], ('copy', 'patch'))
+                    if rule['mode'] == 'copy':
+                        self.assertFalse((ROOT / 'patches' / plugin / slug).exists(), key)
                     self.assert_pointers(folder)
                     a,b,rel=source.split('/',2)
                     repo=a+'/'+b

@@ -58,7 +58,7 @@ SOFTWARE.
 
 ## HumanLayer
 
-Matt Pocock’s PR guide credits Dex Horthy and HumanLayer for the [show-me template](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md). The commit-and-pr skill adapts its evidence-first presentation.
+Matt Pocock’s PR guide credits Dex Horthy and HumanLayer for the [show-me template](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md). The engineering `pr` skill copies that guide with its CREDITS.md.
 
 ```text
 MIT License
@@ -88,4 +88,7 @@ SOFTWARE.
 
 - [security/agent-security-hardening](skills/agent-security-hardening/SKILL.md) — adapted - [ECC · agent-security-hardening](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/agent-security-hardening/SKILL.md)
 - [security/mcp-dependency-review](skills/mcp-dependency-review/SKILL.md) — adapted - [ECC · mcp-dependency-review](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/mcp-dependency-review/SKILL.md)
-- [security/security-review](skills/security-review/SKILL.md) — adapted - [ECC · security-review](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/SKILL.md), [ECC · django-security](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/django-security/SKILL.md), [ECC · laravel-security](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/laravel-security/SKILL.md), [ECC · springboot-security](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/springboot-security/SKILL.md)
+- [security/security-review](skills/security-review/SKILL.md) — copied - [ECC · security-review](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/SKILL.md), [ECC · security-review/cloud-infrastructure-security.md](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/security-review/cloud-infrastructure-security.md)
+- [security/django-security](skills/django-security/SKILL.md) — copied - [ECC · django-security](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/django-security/SKILL.md)
+- [security/laravel-security](skills/laravel-security/SKILL.md) — copied - [ECC · laravel-security](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/laravel-security/SKILL.md)
+- [security/springboot-security](skills/springboot-security/SKILL.md) — copied - [ECC · springboot-security](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/springboot-security/SKILL.md)

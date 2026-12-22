@@ -29,6 +29,12 @@
     },
     "mode": "patch"
   },
+  "engineering/conventional-commit-review": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "affaan-m/ECC/skills/conventional-commit-review/SKILL.md"
+    }
+  },
   "engineering/database-migrations": {
     "managed": {
       "SKILL.md": "affaan-m/ECC/skills/database-migrations/SKILL.md",
@@ -55,6 +61,18 @@
       "SKILL.md": "anthropics/knowledge-work-plugins/engineering/skills/documentation/SKILL.md"
     }
   },
+  "engineering/implement": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/engineering/implement/SKILL.md"
+    }
+  },
+  "engineering/implement-spec": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
+    }
+  },
   "engineering/incident-response": {
     "mode": "copy",
     "managed": {
@@ -68,6 +86,13 @@
     "mode": "patch",
     "auxiliary": {
       "engineering/docs/capability-surface-selection.md": "affaan-m/ECC/docs/capability-surface-selection.md"
+    }
+  },
+  "engineering/pr": {
+    "mode": "copy",
+    "managed": {
+      "SKILL.md": "mattpocock/skills/skills/engineering/pr/SKILL.md",
+      "CREDITS.md": "mattpocock/skills/skills/engineering/pr/CREDITS.md"
     }
   },
   "engineering/prototype": {

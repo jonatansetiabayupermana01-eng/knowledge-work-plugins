@@ -244,7 +244,9 @@
     "affaan-m/ECC/skills/remotion-video-creation/rules/transcribe-captions.md": "c3324f7dc728cdb8d6a28ff664581b6a7ec2f1bae10727316b2b596d77d3df62",
     "affaan-m/ECC/skills/remotion-video-creation/rules/transitions.md": "1b105c06bb968f9ea03678178047da59b82a216e7a879b96d8ec821a8b6dea1e",
     "affaan-m/ECC/skills/remotion-video-creation/rules/trimming.md": "9f71fc28200d18a4e75e727cc81506ee30b4e6bf73ca735686dfd55f4bcaee70",
-    "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md": "6c663a2325df97483c123cc7f26c4db3eca3fcd38135bf7719d2969ce942c489"
+    "affaan-m/ECC/skills/remotion-video-creation/rules/videos.md": "6c663a2325df97483c123cc7f26c4db3eca3fcd38135bf7719d2969ce942c489",
+    "mattpocock/skills/skills/engineering/pr/CREDITS.md": "a7a087127665d7298a72280ef6e19c41ad8404523712a788c8dc3ab414bc2497",
+    "affaan-m/ECC/skills/security-review/cloud-infrastructure-security.md": "e673fcbdde189944dfb87618817d823a730054af0f0370c4798cfee887105581"
   },
   "skills": {
     "cowork-plugin-management/cowork-plugin-customizer": [
@@ -349,9 +351,13 @@
       "affaan-m/ECC/skills/frontend-design-direction/SKILL.md",
       "affaan-m/ECC/skills/frontend-design-direction/scripts/check-evidence.js"
     ],
-    "design/motion-design": [
-      "affaan-m/ECC/skills/motion-foundations/SKILL.md",
-      "affaan-m/ECC/skills/motion-patterns/SKILL.md",
+    "design/motion-foundations": [
+      "affaan-m/ECC/skills/motion-foundations/SKILL.md"
+    ],
+    "design/motion-patterns": [
+      "affaan-m/ECC/skills/motion-patterns/SKILL.md"
+    ],
+    "design/motion-advanced": [
       "affaan-m/ECC/skills/motion-advanced/SKILL.md"
     ],
     "design/research-synthesis": [
@@ -381,10 +387,13 @@
       "affaan-m/ECC/skills/postgres-patterns/SKILL.md",
       "affaan-m/ECC/skills/python-patterns/SKILL.md"
     ],
-    "engineering/commit-and-pr": [
+    "engineering/pr": [
       "mattpocock/skills/skills/engineering/pr/SKILL.md",
-      "affaan-m/ECC/skills/conventional-commit-review/SKILL.md",
+      "mattpocock/skills/skills/engineering/pr/CREDITS.md",
       "humanlayer/skills/plugins/show-me/skills/show-me/SKILL.md"
+    ],
+    "engineering/conventional-commit-review": [
+      "affaan-m/ECC/skills/conventional-commit-review/SKILL.md"
     ],
     "engineering/contract-first": [
       "affaan-m/ECC/skills/contract-first/SKILL.md"
@@ -407,7 +416,9 @@
       "affaan-m/ECC/skills/codebase-onboarding/SKILL.md"
     ],
     "engineering/implement": [
-      "mattpocock/skills/skills/engineering/implement/SKILL.md",
+      "mattpocock/skills/skills/engineering/implement/SKILL.md"
+    ],
+    "engineering/implement-spec": [
       "mattpocock/skills/skills/engineering/implement-spec/SKILL.md"
     ],
     "engineering/incident-response": [
@@ -520,15 +531,25 @@
     "productivity/update": [
       "anthropics/knowledge-work-plugins/productivity/skills/update/SKILL.md"
     ],
-    "academic-research/literature-review": [
-      "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md",
-      "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md",
-      "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md",
+    "academic-research/scientific-thinking-literature-review": [
+      "affaan-m/ECC/skills/scientific-thinking-literature-review/SKILL.md"
+    ],
+    "academic-research/scientific-db-openalex-database": [
+      "affaan-m/ECC/skills/scientific-db-openalex-database/SKILL.md"
+    ],
+    "academic-research/scientific-db-pubmed-database": [
+      "affaan-m/ECC/skills/scientific-db-pubmed-database/SKILL.md"
+    ],
+    "academic-research/scientific-db-uspto-database": [
       "affaan-m/ECC/skills/scientific-db-uspto-database/SKILL.md"
     ],
     "academic-research/research": [
-      "mattpocock/skills/skills/engineering/research/SKILL.md",
-      "affaan-m/ECC/skills/deep-research/SKILL.md",
+      "mattpocock/skills/skills/engineering/research/SKILL.md"
+    ],
+    "academic-research/deep-research": [
+      "affaan-m/ECC/skills/deep-research/SKILL.md"
+    ],
+    "academic-research/research-ops": [
       "affaan-m/ECC/skills/research-ops/SKILL.md"
     ],
     "academic-research/scholar-evaluation": [
@@ -550,10 +571,18 @@
       "affaan-m/ECC/skills/docker-patterns/SKILL.md"
     ],
     "infrastructure/homelab-network-setup": [
-      "affaan-m/ECC/skills/homelab-network-setup/SKILL.md",
-      "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md",
-      "affaan-m/ECC/skills/homelab-pihole-dns/SKILL.md",
-      "affaan-m/ECC/skills/homelab-vlan-segmentation/SKILL.md",
+      "affaan-m/ECC/skills/homelab-network-setup/SKILL.md"
+    ],
+    "infrastructure/homelab-network-readiness": [
+      "affaan-m/ECC/skills/homelab-network-readiness/SKILL.md"
+    ],
+    "infrastructure/homelab-pihole-dns": [
+      "affaan-m/ECC/skills/homelab-pihole-dns/SKILL.md"
+    ],
+    "infrastructure/homelab-vlan-segmentation": [
+      "affaan-m/ECC/skills/homelab-vlan-segmentation/SKILL.md"
+    ],
+    "infrastructure/homelab-wireguard-vpn": [
       "affaan-m/ECC/skills/homelab-wireguard-vpn/SKILL.md"
     ],
     "infrastructure/kubernetes-patterns": [
@@ -630,8 +659,15 @@
     ],
     "security/security-review": [
       "affaan-m/ECC/skills/security-review/SKILL.md",
-      "affaan-m/ECC/skills/django-security/SKILL.md",
-      "affaan-m/ECC/skills/laravel-security/SKILL.md",
+      "affaan-m/ECC/skills/security-review/cloud-infrastructure-security.md"
+    ],
+    "security/django-security": [
+      "affaan-m/ECC/skills/django-security/SKILL.md"
+    ],
+    "security/laravel-security": [
+      "affaan-m/ECC/skills/laravel-security/SKILL.md"
+    ],
+    "security/springboot-security": [
       "affaan-m/ECC/skills/springboot-security/SKILL.md"
     ],
     "design/extract-design-md": [

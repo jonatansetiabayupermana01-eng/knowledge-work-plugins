@@ -58,7 +58,7 @@ SOFTWARE.
 
 ## HumanLayer
 
-Matt Pocock’s PR guide credits Dex Horthy and HumanLayer for the [show-me template](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md). The commit-and-pr skill adapts its evidence-first presentation.
+Matt Pocock’s PR guide credits Dex Horthy and HumanLayer for the [show-me template](https://github.com/humanlayer/skills/blob/4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329/plugins/show-me/skills/show-me/SKILL.md). The engineering `pr` skill copies that guide with its CREDITS.md.
 
 ```text
 MIT License
@@ -86,6 +86,11 @@ SOFTWARE.
 
 ## Adapted guidance in this plugin
 
-- [academic-research/literature-review](skills/literature-review/SKILL.md) — adapted - [ECC · scientific-thinking-literature-review](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-literature-review/SKILL.md), [ECC · scientific-db-openalex-database](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-openalex-database/SKILL.md), [ECC · scientific-db-pubmed-database](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-pubmed-database/SKILL.md), [ECC · scientific-db-uspto-database](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-uspto-database/SKILL.md)
-- [academic-research/research](skills/research/SKILL.md) — adapted - [Matt · research](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/research/SKILL.md), [ECC · deep-research](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deep-research/SKILL.md), [ECC · research-ops](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/research-ops/SKILL.md)
+- [academic-research/scientific-thinking-literature-review](skills/scientific-thinking-literature-review/SKILL.md) — copied - [ECC · scientific-thinking-literature-review](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-literature-review/SKILL.md)
+- [academic-research/scientific-db-openalex-database](skills/scientific-db-openalex-database/SKILL.md) — copied - [ECC · scientific-db-openalex-database](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-openalex-database/SKILL.md)
+- [academic-research/scientific-db-pubmed-database](skills/scientific-db-pubmed-database/SKILL.md) — copied - [ECC · scientific-db-pubmed-database](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-pubmed-database/SKILL.md)
+- [academic-research/scientific-db-uspto-database](skills/scientific-db-uspto-database/SKILL.md) — copied - [ECC · scientific-db-uspto-database](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-db-uspto-database/SKILL.md)
+- [academic-research/research](skills/research/SKILL.md) — copied, with knowledge base - [Matt · research](https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/research/SKILL.md)
+- [academic-research/deep-research](skills/deep-research/SKILL.md) — copied, with knowledge base - [ECC · deep-research](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deep-research/SKILL.md)
+- [academic-research/research-ops](skills/research-ops/SKILL.md) — copied - [ECC · research-ops](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/research-ops/SKILL.md)
 - [academic-research/scholar-evaluation](skills/scholar-evaluation/SKILL.md) — adapted - [ECC · scientific-thinking-scholar-evaluation](https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/scientific-thinking-scholar-evaluation/SKILL.md)

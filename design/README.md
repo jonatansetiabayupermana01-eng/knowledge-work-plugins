@@ -142,7 +142,9 @@ See [CONNECTORS.md](CONNECTORS.md) for the full list of supported integrations.
 | [design-system](skills/design-system/SKILL.md) | Audit, document, or extend your design system. |
 | [extract-design-md](skills/extract-design-md/SKILL.md) | Extract a DESIGN.md design system from frontend source code or a live website URL. |
 | [frontend-design-direction](skills/frontend-design-direction/SKILL.md) | Choose a visual direction for a web page, application, or dashboard before implementation or redesign. |
-| [motion-design](skills/motion-design/SKILL.md) | Design or implement web interface motion for state changes, transitions, dragging, and gestures. |
+| [motion-foundations](skills/motion-foundations/SKILL.md) | Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react. |
+| [motion-patterns](skills/motion-patterns/SKILL.md) | Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layout — built on motion-foundations tokens and springs. |
+| [motion-advanced](skills/motion-advanced/SKILL.md) | Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and the full API decision tree. |
 | [research-synthesis](skills/research-synthesis/SKILL.md) | Synthesize user research into themes, insights, and recommendations. |
 | [user-research](skills/user-research/SKILL.md) | Plan, conduct, and synthesize user research. |
 | [ux-copy](skills/ux-copy/SKILL.md) | Write or review UX copy — microcopy, error messages, empty states, CTAs. |
