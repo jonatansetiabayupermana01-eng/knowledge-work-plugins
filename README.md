@@ -56,7 +56,7 @@ data/skills/pytorch-patterns/
 
 **Updates.** A monthly workflow ([upstream-sync](.github/workflows/upstream-sync.yml)) updates 105 of the 109 skills from their sources and opens a draft pull request. Nothing is merged without review. [MAINTENANCE.md](MAINTENANCE.md#auto-sync) lists every skill by group.
 
-- **Auto-sync, copied as is (50):** 27 Anthropic skills and 23 ECC and Matt Pocock skills that are identical to upstream. The 23 replaced seven combined skills on 2026-12-22; `implement` also has a `knowledge-base/` folder.
+- **Auto-sync, copied as is (50):** 27 Anthropic skills and 23 ECC and Matt Pocock skills that are identical to upstream. The 23 replaced seven combined skills on 2026-12-22; `implement`, `research` and `deep-research` also have a `knowledge-base/` folder.
 - **Auto-sync, local patch re-applied (55):** 35 ECC and Matt Pocock skills, 19 Anthropic skills changed here and `extract-design-md` from Stitch. The local changes are stored as patches and applied again on top of the new upstream text. A skill whose patch conflicts, or whose checks fail after the update, stays unchanged and is named in the pull request for a manual merge.
 - **Not auto-synced (4):** `prompt-enhancer`, `machine-learning` and `validate-model` are written here; `planning` keeps the fork text because its ECC source is a different skill.
 

@@ -15,10 +15,10 @@
     "multimedia",
     "security"
   ],
-  "files": 273,
+  "files": 275,
   "status_counts": {
-    "upstream": 49,
-    "extended": 51,
+    "upstream": 47,
+    "extended": 53,
     "patched": 6,
     "custom": 3
   },
@@ -3191,8 +3191,8 @@
     {
       "skill": "academic-research/research",
       "path": "academic-research/skills/research/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "mattpocock/skills/skills/engineering/research/SKILL.md",
       "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "origins": [
@@ -3209,7 +3209,15 @@
         "old_bytes": 832,
         "new_bytes": 832
       },
-      "changes": {},
+      "changes": {
+        "knowledge-base/rules/use-built-in-web-tools-first.md": {
+          "against": null,
+          "added": 13,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 747
+        }
+      },
       "dependencies": [],
       "scripts": [],
       "sync": "copy",
@@ -3219,8 +3227,8 @@
     {
       "skill": "academic-research/deep-research",
       "path": "academic-research/skills/deep-research/SKILL.md",
-      "status": "upstream",
-      "registry_status": "unchanged",
+      "status": "extended",
+      "registry_status": "extended",
       "comparison_base": "affaan-m/ECC/skills/deep-research/SKILL.md",
       "commit": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
       "origins": [
@@ -3237,7 +3245,15 @@
         "old_bytes": 6057,
         "new_bytes": 6057
       },
-      "changes": {},
+      "changes": {
+        "knowledge-base/rules/use-built-in-web-tools-first.md": {
+          "against": null,
+          "added": 14,
+          "removed": 0,
+          "old_bytes": 0,
+          "new_bytes": 654
+        }
+      },
       "dependencies": [
         "url"
       ],

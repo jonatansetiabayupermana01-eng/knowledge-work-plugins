@@ -1086,7 +1086,7 @@
     },
     {
       "skill": "academic-research/research",
-      "status": "unchanged",
+      "status": "extended",
       "path": "academic-research/skills/research/SKILL.md",
       "source_urls": [
         "https://github.com/mattpocock/skills/blob/349eb107553f051004ac8fb48323ba4e0e804193/skills/engineering/research/SKILL.md"
@@ -1094,12 +1094,13 @@
       "sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33"
+        "SKILL.md": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
+        "knowledge-base/rules/use-built-in-web-tools-first.md": "b14773f2396fb6cd99589f10720614639b0608a3d516a5af54b1df73a66b4e86"
       }
     },
     {
       "skill": "academic-research/deep-research",
-      "status": "unchanged",
+      "status": "extended",
       "path": "academic-research/skills/deep-research/SKILL.md",
       "source_urls": [
         "https://github.com/affaan-m/ECC/blob/5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9/skills/deep-research/SKILL.md"
@@ -1107,7 +1108,8 @@
       "sha256": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319",
       "base_sha256": null,
       "files": {
-        "SKILL.md": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319"
+        "SKILL.md": "ca02a97ff8cd794c55a1313ab423a6a165fdf2ce59059a73e08f7cfd957b5319",
+        "knowledge-base/rules/use-built-in-web-tools-first.md": "38a04f3396f5c680f958d23e07b1ed466eef10d2ac99943bce821cd6d3d71501"
       }
     },
     {
