@@ -20,6 +20,7 @@ Written for these bots and copied from them on 2026-12-23. Paths under `/opt/dat
 
 | Skill | Bot | Note |
 |---|---|---|
+| [aturan-bersama](skills/aturan-bersama/) | all except doc-editor | Rules shared by every bot (permissions, evidence, Slack files, host tools, notebooks, design systems). Each SOUL.md points to it in one line. |
 | [edit-from-original](skills/edit-from-original/) | all | Copy the user's original file and edit the copy. |
 | [storytelling-with-data](skills/storytelling-with-data/) | data-scientist | Companion to the Data skills for audience-facing charts. The export check needs a Python with PIL and PyMuPDF. |
 | [riset-terarah](skills/riset-terarah/) | researcher | Focused research with a step budget and one notes file. |
