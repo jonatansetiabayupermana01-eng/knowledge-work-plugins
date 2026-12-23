@@ -1437,7 +1437,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/render-oss/render-plugin-claude-code.git",
-        "sha": "d7ecf826c5971eb7dfdb5aed79fa838a8d67ff46"
+        "sha": "13f38ff27d4e9b04de3d20cf33c4cacdc8c6e014"
       },
       "homepage": "https://render.com"
     },
