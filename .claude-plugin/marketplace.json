@@ -1467,7 +1467,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/GovTribe/claude-plugin.git",
-        "sha": "41cb943db7f96e33f0255f46c882742cb92cb909"
+        "sha": "42d88ddc5f4f29147eafff881065f1e9f860c280"
       },
       "homepage": "https://govtribe.com"
     },
