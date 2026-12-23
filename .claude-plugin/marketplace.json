@@ -1106,7 +1106,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Unity-Technologies/unity-agent-plugin.git",
-        "sha": "81b6079e465246dbca42987469e80b71c2cca9d2"
+        "sha": "c2eab5cfcc8a55234e43e3d7935742c1e4032710"
       },
       "homepage": "https://unity.com"
     },
