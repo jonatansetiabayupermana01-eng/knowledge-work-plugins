@@ -248,7 +248,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/sanity-io/agent-toolkit.git",
-        "sha": "28fe93318e5017f51b8e867afd8236745be93db5"
+        "sha": "b27e02525af3b5cefaf7e1ab951b51950e485a33"
       },
       "homepage": "https://www.sanity.io"
     },
